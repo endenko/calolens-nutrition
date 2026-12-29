@@ -25,6 +25,10 @@ verification_status: verified
 # Current Progress
 
 - **Trạng thái tổng thể:** Đã triển khai toàn bộ mã nguồn từ [[Phase-01]] → [[Phase-12]] theo yêu cầu người dùng.
+- **Xác minh thực tế ngày `2026-12-30` (CaloLens v2.6.0 — So sánh 2 món, Xóa ngày + Hoàn tác, JSON Merge an toàn, 100 Tests):**
+  - **Live Vercel Production v2.6.0:** `https://calolens-v6.vercel.app` (`version: 2.6.0`, `calolens-pwa-v26`, **`170 món / 16 nhóm`**, **`9` chế độ quét**, thêm `⚖️ So sánh 2 món`, nút `Xóa ngày` + Hoàn tác 5s, merge-safe `inp-import` cho `customFoods`/`favorites`/`barcodeCache`/`aiScanHistory`, sửa text cũ `CaloLens v7` trong `#btn-bell`).
+  - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).
+  - **Kiểm thử:** `verify_cloudflare_preview.py` **`277/277` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`100 passed`**. Chi tiết: [[Session-031-Upgrade-v2.6-Comparator-UndoDay-JsonMerge]].
 - **Xác minh thực tế ngày `2026-12-30` (CaloLens v2.5.0 — Thư viện món cá nhân, Lọc Nhật ký, Yêu thích 1 chạm, Sắp xếp 170 món, Thẻ dinh dưỡng, Nước TB & Fix Stats):**
   - **Live Vercel Production v2.5.0:** `https://calolens-v6.vercel.app` (`version: 2.5.0`, `calolens-pwa-v25`, **`170 món / 16 nhóm`**, sửa lỗi nút `data-qdelta` chèn nhầm trên `#tab-stats`, thêm `customFoods`, `#diary-search-inp`, `#home-fav-wrap`, `#st-water-insights`, `#search-sort`, `#sh-tags`).
   - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).

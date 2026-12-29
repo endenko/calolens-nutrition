@@ -370,7 +370,7 @@
 <body>
 <div class="stage">
   <div class="stage-bar">
-    <span><strong>CaloLens v2.5</strong> · Thư viện món cá nhân · Lọc Nhật ký · Sắp xếp 170 món · Thẻ dinh dưỡng · Nước TB</span>
+    <span><strong>CaloLens v2.6</strong> · So sánh 2 món · Xóa ngày + Hoàn tác · JSON merge an toàn · 170 món</span>
     <button class="stage-btn" id="btn-fullscreen" type="button">Toàn màn hình</button>
     <button class="stage-btn" id="btn-theme-top" type="button">Dark / Light</button>
   </div>
@@ -383,7 +383,7 @@
       <!-- TAB 1: HOME -->
       <section class="screen active" id="tab-home">
         <div class="app-top">
-          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.5</span></div>
+          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.6</span></div>
           <div style="display:flex;gap:8px">
             <button class="icon-btn" id="btn-theme" type="button" title="Đổi giao diện">🌓</button>
             <button class="icon-btn" id="btn-bell" type="button" title="Trạng thái AI & Thông báo">🔔<span class="dot"></span></button>
@@ -516,7 +516,10 @@
           <button class="cat-chip" data-df="dinner" type="button">🌙 Tối</button>
           <button class="cat-chip" data-df="snack" type="button">🍎 Phụ</button>
         </div>
-        <input class="search-input" id="diary-search-inp" type="search" placeholder="🔎 Lọc món trong nhật ký ngày này..." style="padding:9px 12px;font-size:12.5px;margin-bottom:8px" />
+        <div style="display:flex;gap:6px;align-items:center;margin-bottom:8px">
+          <input class="search-input" id="diary-search-inp" type="search" placeholder="🔎 Lọc món trong nhật ký ngày này..." style="padding:9px 12px;font-size:12.5px;margin-bottom:0;flex:1" />
+          <button class="stage-btn" id="btn-clear-day" type="button" style="display:none;color:var(--danger);white-space:nowrap;flex-shrink:0">Xóa ngày</button>
+        </div>
         <div id="diary-meals"></div>
       </section>
 
@@ -534,13 +537,14 @@
           <button class="mode-chip" data-mode="barcode" type="button">║▌ Mã vạch</button>
           <button class="mode-chip" data-mode="recipe" type="button">🍳 Công thức</button>
           <button class="mode-chip" data-mode="search" type="button">🔎 170 món</button>
+          <button class="mode-chip" data-mode="compare" type="button">⚖️ So sánh</button>
           <button class="mode-chip" data-mode="manual" type="button">🧾 OCR / Nhãn</button>
         </div>
 
         <!-- CAMERA VIEWFINDER (MOCKUP 2) -->
         <div id="scan-pane-camera">
           <div class="honest-note">
-            <strong>AI nhận diện thật trên máy (v2.5 · q4 ~57 MB):</strong> Chụp/chọn ảnh → có thể <strong>↻ Xoay 90° / ✂ Cắt vuông 1:1</strong> để rõ món hơn → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong>. <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
+            <strong>AI nhận diện thật trên máy (v2.6 · q4 ~57 MB):</strong> Chụp/chọn ảnh → có thể <strong>↻ Xoay 90° / ✂ Cắt vuông 1:1</strong> để rõ món hơn → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong>. <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
           </div>
           <div class="cam-shell">
             <div class="cam-top-bar">
@@ -753,6 +757,28 @@
             </select>
           </div>
           <div id="search-results"></div>
+        </div>
+
+        <!-- SIDE-BY-SIDE FOOD COMPARATOR (v2.6) -->
+        <div id="scan-pane-compare" style="display:none">
+          <div class="card">
+            <h3 style="margin:0 0 4px;font-size:16px">⚖️ So sánh 2 món ăn</h3>
+            <p style="margin:0 0 8px;font-size:11.5px;color:var(--muted)">So sánh tất định từ 170 món (giá trị thiếu giữ <code>—</code>, không ép về <code>0</code>).</p>
+            <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px">
+              <button class="cat-chip" data-cmp-tpl="vn_pho_bo,vn_bun_bo_hue" type="button">Phở bò vs Bún bò Huế</button>
+              <button class="cat-chip" data-cmp-tpl="vn_com_tam_suon_trung,vn_com_ga" type="button">Cơm tấm vs Cơm gà</button>
+              <button class="cat-chip" data-cmp-tpl="vn_tra_sua,vn_ca_phe_sua_da" type="button">Trà sữa vs Cà phê sữa</button>
+            </div>
+            <div class="form-grid" style="margin-bottom:8px">
+              <div><label class="form-lbl" for="cmp-a">Món A</label><select class="f-input" id="cmp-a" style="font-size:12px"></select></div>
+              <div><label class="form-lbl" for="cmp-b">Món B</label><select class="f-input" id="cmp-b" style="font-size:12px"></select></div>
+            </div>
+            <div class="seg-row" style="grid-template-columns:1fr 1fr;margin:0 0 8px">
+              <button class="seg-btn active" id="cmp-mode-100" type="button">Trên 100 g</button>
+              <button class="seg-btn" id="cmp-mode-srv" type="button">1 khẩu phần mặc định</button>
+            </div>
+            <div id="cmp-result"></div>
+          </div>
         </div>
 
         <!-- MANUAL / NUTRITION LABEL ENTRY + BILINGUAL OCR PARSER (v1.0) -->
@@ -1386,7 +1412,7 @@ document.getElementById("btn-fullscreen").onclick = () => {
 document.getElementById("btn-bell").onclick = () => {
   const ms = modelStatusCache?.active?.provider || "unconfigured";
   openInfo("Thông báo & Trạng thái AI", `
-    <p><strong>CaloLens v7</strong> — Nền tảng Edge CDN phục vụ ảnh <code>.webp</code> thật, bản đồ độ sâu <strong>Depth Anything V2</strong> &amp; API xác thực ảnh (không lưu ảnh cá nhân lên server).</p>
+    <p><strong>CaloLens v2.6</strong> — Nền tảng Edge CDN phục vụ ảnh <code>.webp</code> thật, bản đồ độ sâu <strong>Depth Anything V2</strong>, AI nhận diện trên máy <strong>ONNX Food-101 q4</strong> &amp; API xác thực ảnh (không lưu ảnh cá nhân lên server).</p>
     <p>• <strong>Dữ liệu dinh dưỡng:</strong> 170 món Việt / 16 nhóm (<code>0.7.0-pending-review</code>), tính toán deterministic.<br/>
     • <strong>AI Lab (5 model Apache-2.0):</strong> VietTung04 ViT-L-16, nateraw/food, Grounding DINO Tiny, Depth Anything V2 Small &amp; SmolVLM2 (đã loại trung thực).<br/>
     • <strong>Mô hình VLM cloud:</strong> <code>${esc(ms)}</code> (chưa gắn <code>GEMINI_API_KEY</code>; khuyến nghị <code>gemini-3.5-flash-lite</code>).</p>
@@ -1420,12 +1446,14 @@ function setScanMode(mode) {
   document.getElementById("scan-pane-barcode").style.display = mode === "barcode" ? "block" : "none";
   document.getElementById("scan-pane-recipe").style.display = mode === "recipe" ? "block" : "none";
   document.getElementById("scan-pane-search").style.display = mode === "search" ? "block" : "none";
+  document.getElementById("scan-pane-compare").style.display = mode === "compare" ? "block" : "none";
   document.getElementById("scan-pane-manual").style.display = mode === "manual" ? "block" : "none";
   if (mode !== "camera") stopLiveCamera();
   if (mode !== "barcode") stopBarcodeCamera();
   if (mode === "ailab" && aiLabData) renderAiLab();
   if (mode === "beforeafter") renderBeforeAfter();
   if (mode === "recipe") renderRecipe();
+  if (mode === "compare") renderCompare();
 }
 document.querySelectorAll(".mode-chip").forEach((c) => { c.onclick = () => setScanMode(c.dataset.mode); });
 
@@ -2311,6 +2339,8 @@ function renderDiary() {
     </div>`);
   }
   const el = document.getElementById("diary-meals");
+  const clrDayBtn = document.getElementById("btn-clear-day");
+  if (clrDayBtn) clrDayBtn.style.display = items.length ? "inline-flex" : "none";
   if (out.length) {
     el.innerHTML = out.join("");
     el.querySelectorAll("[data-edit]").forEach((row) => { row.onclick = () => openEditMeal(Number(row.dataset.edit)); });
@@ -2343,6 +2373,27 @@ document.getElementById("d-next").onclick = () => { selectedDate = shiftDate(sel
 document.getElementById("d-picker").onchange = (e) => { if (e.target.value) { selectedDate = e.target.value; renderAll(); } };
 const _diarySearchInp = document.getElementById("diary-search-inp");
 if (_diarySearchInp) _diarySearchInp.addEventListener("input", renderDiary);
+const _clrDayBtn = document.getElementById("btn-clear-day");
+if (_clrDayBtn) _clrDayBtn.onclick = () => {
+  const prev = [...(state.logs[selectedDate] || [])];
+  if (!prev.length) return;
+  const iso = selectedDate;
+  delete state.logs[iso];
+  saveState(); renderAll();
+  const t = document.getElementById("toast");
+  if (!t) return;
+  t.innerHTML = `Đã xóa ${prev.length} món ngày ${esc(iso)} <button id="btn-undo-day" type="button" style="margin-left:8px;background:var(--lime);color:var(--forest);border:none;border-radius:8px;padding:3px 9px;font-weight:800;cursor:pointer">Hoàn tác</button>`;
+  t.classList.add("show");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => t.classList.remove("show"), 5000);
+  const ub = document.getElementById("btn-undo-day");
+  if (ub) ub.onclick = () => {
+    state.logs[iso] = prev;
+    saveState(); renderAll();
+    t.classList.remove("show");
+    toast("Đã hoàn tác toàn bộ ngày " + iso);
+  };
+};
 
 function calcStreak() {
   let streak = 0;
@@ -3386,13 +3437,24 @@ document.getElementById("inp-import").onchange = (e) => {
         }
         mergedLogs[iso] = cur;
       }
+      const mergedCustom = [...(state.customFoods || [])];
+      const cfNames = new Set(mergedCustom.map((x) => String(x.name_vi || "").toLowerCase()));
+      for (const cf of (Array.isArray(parsed.customFoods) ? parsed.customFoods : [])) {
+        const k = String(cf?.name_vi || "").toLowerCase();
+        if (k && !cfNames.has(k)) { mergedCustom.push(cf); cfNames.add(k); }
+      }
+      const mergedFavs = Array.from(new Set([...(state.favorites || []), ...(Array.isArray(parsed.favorites) ? parsed.favorites : [])]));
       state = {
         ...defaultState(), ...state, ...parsed,
         macros: { ...defaultState().macros, ...(parsed.macros || state.macros) },
         logs: mergedLogs,
         water: { ...state.water, ...(parsed.water || {}) },
+        customFoods: mergedCustom.slice(0, 30),
+        barcodeCache: { ...(state.barcodeCache || {}), ...(parsed.barcodeCache && typeof parsed.barcodeCache === "object" ? parsed.barcodeCache : {}) },
+        aiScanHistory: (Array.isArray(parsed.aiScanHistory) ? [...(state.aiScanHistory || []), ...parsed.aiScanHistory] : (state.aiScanHistory || [])).slice(0, 8),
+        favorites: mergedFavs,
       };
-      saveState(); syncProfileInputs(); renderAll(); toast(`Đã khôi phục (thêm ${added} bản ghi mới, chống trùng)!`);
+      saveState(); syncProfileInputs(); renderAll(); renderRecentBarcodes(); renderAiScanHistory(); toast(`Đã khôi phục (thêm ${added} bản ghi mới, chống trùng)!`);
     } catch { toast("File JSON không hợp lệ"); }
   };
   r.readAsText(file); e.target.value = "";
@@ -3405,8 +3467,8 @@ document.getElementById("btn-force-refresh").onclick = async () => {
     setTimeout(() => location.reload(), 600);
   } catch { location.reload(); }
 };
-document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.5", `
-  <p><strong>1. 8 chế độ quét &amp; nhập món:</strong> Chụp ảnh QC cục bộ, 10 ảnh mẫu Việt thật, AI Lab (5 model Apache-2.0 + Depth V2), Trước/Sau, Quét mã vạch live, Công thức, Tìm 170 món, OCR nhãn song ngữ.</p>
+document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.6", `
+  <p><strong>1. 9 chế độ quét &amp; nhập món:</strong> Chụp ảnh QC cục bộ + Xoay/Cắt 1:1 + AI ONNX <code>q4</code>, 10 ảnh mẫu Việt thật, AI Lab (5 model + Depth V2), Trước/Sau, Quét mã vạch (có cache offline), Công thức, Tìm &amp; sắp xếp 170 món, <strong>So sánh 2 món</strong>, OCR nhãn TT-BYT.</p>
   <p><strong>2. Thống kê &amp; Theo dõi dài hạn:</strong> Biểu đồ Tuần/Tháng/Năm, ngưỡng vi chất WHO (chỉ tính ngày có dữ liệu), biểu đồ xu hướng cân nặng &amp; BMI tham khảo phi y tế.</p>
   <p><strong>3. Trợ lý dinh dưỡng (dữ liệu thật):</strong> Trả lời trực tiếp từ nhật ký &amp; catalog 170 món, không bịa AI.</p>
   <p><strong>4. Báo cáo &amp; An toàn dữ liệu:</strong> Xuất báo cáo in/PDF, sao chép thực đơn tuần, CSV Excel UTF-8, sao lưu JSON chống trùng và nhắc uống nước cục bộ.</p>
@@ -4531,7 +4593,69 @@ async function boot() {
   const initTab = qp.get("tab");
   const initMode = qp.get("mode");
   if (initTab && ["home", "diary", "scan", "stats", "profile"].includes(initTab)) switchTab(initTab);
-  if (initTab === "scan" && initMode && ["camera", "demo", "ailab", "beforeafter", "barcode", "recipe", "search", "manual"].includes(initMode)) setScanMode(initMode);
+  if (initTab === "scan" && initMode && ["camera", "demo", "ailab", "beforeafter", "barcode", "recipe", "search", "compare", "manual"].includes(initMode)) setScanMode(initMode);
+  initCompareControls();
+}
+let cmpMode = "per100";
+function initCompareControls() {
+  const sa = document.getElementById("cmp-a");
+  const sb = document.getElementById("cmp-b");
+  if (!sa || !sb || !allFoods.length) return;
+  const opts = allFoods.map((f) => `<option value="${esc(f.food_id)}">${esc(f.name_vi)}</option>`).join("");
+  sa.innerHTML = opts; sb.innerHTML = opts;
+  sa.value = allFoods.some((f) => f.food_id === "vn_pho_bo") ? "vn_pho_bo" : allFoods[0].food_id;
+  sb.value = allFoods.some((f) => f.food_id === "vn_bun_bo_hue") ? "vn_bun_bo_hue" : (allFoods[1]?.food_id || allFoods[0].food_id);
+  sa.onchange = renderCompare;
+  sb.onchange = renderCompare;
+  document.getElementById("cmp-mode-100").onclick = () => { cmpMode = "per100"; document.getElementById("cmp-mode-100").classList.add("active"); document.getElementById("cmp-mode-srv").classList.remove("active"); renderCompare(); };
+  document.getElementById("cmp-mode-srv").onclick = () => { cmpMode = "serving"; document.getElementById("cmp-mode-srv").classList.add("active"); document.getElementById("cmp-mode-100").classList.remove("active"); renderCompare(); };
+  document.querySelectorAll("[data-cmp-tpl]").forEach((b) => {
+    b.onclick = () => {
+      const [idA, idB] = b.dataset.cmpTpl.split(",");
+      if (allFoods.some((f) => f.food_id === idA)) sa.value = idA;
+      if (allFoods.some((f) => f.food_id === idB)) sb.value = idB;
+      renderCompare();
+    };
+  });
+}
+function renderCompare() {
+  const sa = document.getElementById("cmp-a");
+  const sb = document.getElementById("cmp-b");
+  const out = document.getElementById("cmp-result");
+  if (!sa || !sb || !out || !allFoods.length) return;
+  const fa = allFoods.find((f) => f.food_id === sa.value) || allFoods[0];
+  const fb = allFoods.find((f) => f.food_id === sb.value) || allFoods[0];
+  const ga = cmpMode === "per100" ? 100 : (fa.serving_units?.[0] ? Number(fa.serving_units[0].grams_per_unit) : 100);
+  const gb = cmpMode === "per100" ? 100 : (fb.serving_units?.[0] ? Number(fb.serving_units[0].grams_per_unit) : 100);
+  const val = (f, g, k) => {
+    const raw = f.nutrients_per_100g?.[k];
+    return isNum(raw) ? Math.round(((Number(raw) * g) / 100) * 10) / 10 : null;
+  };
+  const rows = [
+    ["Calories (kcal)", "calories_kcal", "low"],
+    ["Đạm (g)", "protein_g", "high"],
+    ["Tinh bột (g)", "carbs_g", "none"],
+    ["Chất béo (g)", "fat_g", "none"],
+    ["Chất xơ (g)", "fiber_g", "high"],
+    ["Đường (g)", "sugar_g", "low"],
+    ["Natri (mg)", "sodium_mg", "low"],
+  ];
+  const fmt = (v) => (v === null ? "—" : v.toLocaleString("vi-VN"));
+  out.innerHTML = `<table class="ai-tbl">
+    <thead><tr><th>Chỉ số</th><th>${esc(fa.name_vi)}<div style="font-size:9.5px;font-weight:400">${ga}g</div></th><th>${esc(fb.name_vi)}<div style="font-size:9.5px;font-weight:400">${gb}g</div></th></tr></thead>
+    <tbody>${rows.map(([lbl, k, pref]) => {
+      const a = val(fa, ga, k), b = val(fb, gb, k);
+      const winA = a !== null && b !== null && a !== b && ((pref === "high" && a > b) || (pref === "low" && a < b));
+      const winB = a !== null && b !== null && a !== b && ((pref === "high" && b > a) || (pref === "low" && b < a));
+      return `<tr><td>${lbl}</td><td class="num" style="${winA ? "color:var(--primary);font-weight:800" : ""}">${fmt(a)}${winA ? " ✓" : ""}</td><td class="num" style="${winB ? "color:var(--primary);font-weight:800" : ""}">${fmt(b)}${winB ? " ✓" : ""}</td></tr>`;
+    }).join("")}</tbody>
+  </table>
+  <div style="display:flex;gap:6px;margin-top:8px">
+    <button class="lime-btn" id="cmp-add-a" type="button" style="flex:1;min-height:36px;font-size:12px">+ ${esc(fa.name_vi)}</button>
+    <button class="stage-btn" id="cmp-add-b" type="button" style="flex:1;min-height:36px;font-size:12px">+ ${esc(fb.name_vi)}</button>
+  </div>`;
+  document.getElementById("cmp-add-a").onclick = () => openAddSheet(fa);
+  document.getElementById("cmp-add-b").onclick = () => openAddSheet(fb);
 }
 boot();
 </script>

@@ -114,7 +114,7 @@ PRIVACY_HTML = r"""<!DOCTYPE html>
 <body>
 <div class="wrap">
   <h1>Chính sách quyền riêng tư — CaloLens</h1>
-  <div class="meta">Cập nhật lần cuối: 2026-12-30 · Phiên bản ứng dụng: v2.5.0 · Package Android: <code>com.calolens.app</code></div>
+  <div class="meta">Cập nhật lần cuối: 2026-12-30 · Phiên bản ứng dụng: v2.6.0 · Package Android: <code>com.calolens.app</code></div>
   <div class="box"><strong>Tóm tắt nhanh:</strong> CaloLens ưu tiên lưu trữ ngoại tuyến (Offline-first). Toàn bộ nhật ký ăn uống, cân nặng, nước uống và tùy chọn cá nhân hiện được lưu <strong>cục bộ trên thiết bị của bạn</strong> (<code>localStorage</code>). Ứng dụng không bán dữ liệu, không gắn quảng cáo và không theo dõi hành vi bên thứ ba.</div>
 
   <h2>1. Dữ liệu chúng tôi xử lý</h2>
@@ -143,7 +143,7 @@ PRIVACY_HTML = r"""<!DOCTYPE html>
 </html>
 """
 
-SW_JS = r"""const CACHE = "calolens-pwa-v25";
+SW_JS = r"""const CACHE = "calolens-pwa-v26";
 const SHELL = [
   "/", "/privacy", "/manifest.webmanifest", "/icon.svg",
   "/icon-192.png", "/icon-512.png", "/icon-512-maskable.png",
@@ -860,7 +860,7 @@ export default async function handler(req, res) {
     return sendJson(res, {
       status: "ok",
       service: "CaloLens v2.0 (On-Device ONNX AI + Network-First SW + ZXing Barcode + Gemini Hook)",
-      version: "2.5.0",
+      version: "2.6.0",
       environment: "vercel-production",
       seed_schema_version: SCHEMA_VERSION,
       foods_total: FOODS.length,
