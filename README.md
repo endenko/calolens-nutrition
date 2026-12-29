@@ -1,4 +1,4 @@
-# CaloLens — AI Nutrition & Food Scanner (v2.2.0)
+# CaloLens — AI Nutrition & Food Scanner (v2.5.0)
 
 > **"Chụp món ăn, hiểu dinh dưỡng."**
 
@@ -8,8 +8,8 @@ CaloLens là ứng dụng theo dõi dinh dưỡng tích hợp AI, ưu tiên ẩm
 
 | Kênh | Địa chỉ |
 | --- | --- |
-| **Web App / PWA (Live HTTPS)** | https://calolens-v6.vercel.app (`v2.2.0`, network-first SW `calolens-pwa-v22`) |
-| **Android TWA APK / AAB** | https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0 (`CaloLens-v1.3.apk`, tự tải UI mới `v2.2.0`) |
+| **Web App / PWA (Live HTTPS)** | https://calolens-v6.vercel.app (`v2.5.0`, network-first SW `calolens-pwa-v25`) |
+| **Android TWA APK / AAB** | https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0 (`CaloLens-v1.3.apk`, tự tải UI mới `v2.5.0`) |
 | **Chính sách quyền riêng tư** | https://calolens-v6.vercel.app/privacy |
 
 ## Benchmark thực tế (ONNX `q4` trên trình duyệt mobile, không bịa số liệu)
@@ -36,7 +36,7 @@ calolens-nutrition/
 ├── apps/
 │   ├── mobile/          # Flutter + Dart (65 file, bundle offline 170 món + 10 ảnh WebP)
 │   └── admin/           # Web Admin Dashboard (tùy chọn)
-├── backend/             # Python + FastAPI + Pydantic v2 + Decimal Nutrition Engine (83 pytest)
+├── backend/             # Python + FastAPI + Pydantic v2 + Decimal Nutrition Engine (96 pytest)
 ├── ai/                  # Nghiên cứu CV/ML tách biệt & JSON benchmark thật
 ├── database/            # Supabase PostgreSQL migrations, seeds, RLS policies
 ├── datasets/            # Demo/holdout samples & validation scripts

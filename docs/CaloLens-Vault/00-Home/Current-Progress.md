@@ -25,6 +25,10 @@ verification_status: verified
 # Current Progress
 
 - **Trạng thái tổng thể:** Đã triển khai toàn bộ mã nguồn từ [[Phase-01]] → [[Phase-12]] theo yêu cầu người dùng.
+- **Xác minh thực tế ngày `2026-12-30` (CaloLens v2.5.0 — Thư viện món cá nhân, Lọc Nhật ký, Yêu thích 1 chạm, Sắp xếp 170 món, Thẻ dinh dưỡng, Nước TB & Fix Stats):**
+  - **Live Vercel Production v2.5.0:** `https://calolens-v6.vercel.app` (`version: 2.5.0`, `calolens-pwa-v25`, **`170 món / 16 nhóm`**, sửa lỗi nút `data-qdelta` chèn nhầm trên `#tab-stats`, thêm `customFoods`, `#diary-search-inp`, `#home-fav-wrap`, `#st-water-insights`, `#search-sort`, `#sh-tags`).
+  - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).
+  - **Kiểm thử:** `verify_cloudflare_preview.py` **`267/267` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`96 passed`**. Chi tiết: [[Session-030-BigUpdate-v2.5-CustomFoods-Filter-Tags]].
 - **Xác minh thực tế ngày `2026-12-30` (CaloLens v2.4.0 — Offline Barcode Cache, Nước tùy chỉnh, Thanh % Macro & nút `±10/±50`):**
   - **Live Vercel Production v2.4.0:** `https://calolens-v6.vercel.app` (`version: 2.4.0`, `calolens-pwa-v24`, **`170 món / 16 nhóm`**, thêm `barcodeCache` 30 mục + chip tra cứu gần đây + fallback ngoại tuyến, ô nhập nước tùy chỉnh `10–5000 ml`, thanh `%` Atwater `Đạm/Carb/Béo` & nút `−50/−10/+10/+50` trong Bottom Sheet).
   - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).

@@ -288,9 +288,9 @@
     "semantic_hash": ""
   },
   ".serena/memories/current_status_and_limitations.md": {
-    "mtime": 1798532685.584742,
-    "seen": 1798569536.4018373,
-    "ast_hash": "7b200e682618d71e7a12b30984bb4ee2",
+    "mtime": 1798569539.6324182,
+    "seen": 1798573013.080465,
+    "ast_hash": "9be45f67ee284cb02487093ab020aaa7",
     "semantic_hash": ""
   },
   ".serena/memories/memory_maintenance.md": {
@@ -318,9 +318,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798527904.1031368,
-    "seen": 1798527935.3053842,
-    "ast_hash": "0f821c230b0453fb01741cfaa6918ade",
+    "mtime": 1798572985.7866366,
+    "seen": 1798573013.0809689,
+    "ast_hash": "389cd25c2a7357ef48916fbec418af99",
     "semantic_hash": ""
   },
   "ai/README.md": {
@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/00-Home/Current-Progress.md": {
-    "mtime": 1798532685.4638958,
-    "seen": 1798569536.4037228,
-    "ast_hash": "e31cce5d967d1e415dd0a6159d5ee85a",
+    "mtime": 1798569539.4734955,
+    "seen": 1798573013.081979,
+    "ast_hash": "81ebc6180c9256dcf878fc2bfd0f8405",
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/00-Home/Development-Dashboard.md": {
@@ -1482,9 +1482,9 @@
     "semantic_hash": ""
   },
   "deploy/cloudflare/assets/index.html": {
-    "mtime": 1798569500.6815581,
-    "seen": 1798569536.4035811,
-    "ast_hash": "f82822ac425f24b24dfa774572442982",
+    "mtime": 1798572979.8163855,
+    "seen": 1798573013.0818675,
+    "ast_hash": "2a373da7521658af06ba99490310a40d",
     "semantic_hash": ""
   },
   "deploy/cloudflare/mobile_app.html": {
@@ -1578,9 +1578,9 @@
     "semantic_hash": ""
   },
   "deploy/vercel/build_vercel.py": {
-    "mtime": 1798569500.7510617,
-    "seen": 1798569536.3979893,
-    "ast_hash": "4ca7e78347f95602e6dde1f711c39f0d",
+    "mtime": 1798572979.9137492,
+    "seen": 1798573013.0782168,
+    "ast_hash": "5f3869f63376d439a6bd4c52f0405e4e",
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/10-Session-Logs/Session-012-Vercel-DepthV2-v6.md": {
@@ -1875,6 +1875,18 @@
     "mtime": 1798532685.3761022,
     "seen": 1798569536.418143,
     "ast_hash": "3370102c8f7ce2d34beab82e0fe884a5",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_v25_features.py": {
+    "mtime": 1798572979.96886,
+    "seen": 1798573013.0774643,
+    "ast_hash": "d857385301341d9272b5f08e201dc767",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-029-Upgrade-v2.4-BarcodeCache-Water-MacroBar.md": {
+    "mtime": 1798569539.4191692,
+    "seen": 1798573013.0923996,
+    "ast_hash": "4f2a2e77ca5be1168f04e5adac319236",
     "semantic_hash": ""
   }
 }
