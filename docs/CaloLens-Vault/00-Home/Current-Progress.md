@@ -25,6 +25,10 @@ verification_status: verified
 # Current Progress
 
 - **Trạng thái tổng thể:** Đã triển khai toàn bộ mã nguồn từ [[Phase-01]] → [[Phase-12]] theo yêu cầu người dùng.
+- **Xác minh thực tế ngày `2026-12-30` (CaloLens v2.4.0 — Offline Barcode Cache, Nước tùy chỉnh, Thanh % Macro & nút `±10/±50`):**
+  - **Live Vercel Production v2.4.0:** `https://calolens-v6.vercel.app` (`version: 2.4.0`, `calolens-pwa-v24`, **`170 món / 16 nhóm`**, thêm `barcodeCache` 30 mục + chip tra cứu gần đây + fallback ngoại tuyến, ô nhập nước tùy chỉnh `10–5000 ml`, thanh `%` Atwater `Đạm/Carb/Béo` & nút `−50/−10/+10/+50` trong Bottom Sheet).
+  - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).
+  - **Kiểm thử:** `verify_cloudflare_preview.py` **`259/259` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`92 passed`**. Chi tiết: [[Session-029-Upgrade-v2.4-BarcodeCache-Water-MacroBar]].
 - **Xác minh thực tế ngày `2026-12-29` (CaloLens v2.3.0 — Xoay/Cắt 1:1, Fix OCR TT-BYT `bột đường`, Dark Mode, 89 Tests):**
   - **Live Vercel Production v2.3.0:** `https://calolens-v6.vercel.app` (`version: 2.3.0`, `calolens-pwa-v23`, **`170 món / 16 nhóm`**, thêm `↻ Xoay 90° / ✂ Cắt vuông 1:1 / ↺ Gốc`, sửa lỗi thật `sugar_g` bắt nhầm `bột đường` trong OCR TT-BYT cả Python & JS, sửa màu Dark Mode `var(--warn-text)`, `Escape` đóng modal, xóa ảnh 45°, thêm `test_v23_integrity.py`).
   - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).

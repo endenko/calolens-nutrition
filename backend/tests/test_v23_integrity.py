@@ -86,12 +86,17 @@ def test_no_hardcoded_low_contrast_amber_in_dynamic_ui() -> None:
     assert not bad_lines, f"Hardcoded dark-mode-unfriendly colors: {bad_lines}"
 
 
-def test_version_parity_v23() -> None:
+def test_version_parity_current() -> None:
     html = INDEX_HTML.read_text(encoding="utf-8")
     bv = BUILD_VERCEL.read_text(encoding="utf-8")
-    assert "CaloLens v2.3" in html
-    assert 'version: "2.3.0"' in bv
-    assert 'const CACHE = "calolens-pwa-v23";' in bv
+    m_html = re.search(r"CaloLens v(\d+\.\d+)", html)
+    m_bv = re.search(r'version:\s*"(\d+\.\d+)\.\d+"', bv)
+    m_sw = re.search(r'const CACHE = "calolens-pwa-v(\d+)";', bv)
+    assert m_html and m_bv and m_sw
+    assert m_html.group(1) == m_bv.group(1), f"HTML {m_html.group(1)} != API {m_bv.group(1)}"
+    assert m_sw.group(1) == m_bv.group(1).replace(".", ""), (
+        f"SW v{m_sw.group(1)} != {m_bv.group(1)}"
+    )
 
 
 def test_seed_catalog_invariants() -> None:

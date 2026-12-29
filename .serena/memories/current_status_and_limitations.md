@@ -1,19 +1,17 @@
-# Current Status & Limitations (2026-12-29 — CaloLens v2.3.0)
+# Current Status & Limitations (2026-12-30 — CaloLens v2.4.0)
 
 ## Live Production & GitHub
-- **URL (Vercel, HTTPS):** `https://calolens-v6.vercel.app` (`version: 2.3.0`, `calolens-pwa-v23`, `170` foods / `16` categories, `10` real WebP photos + `10` Depth Anything V2 maps, `1,253,844 B` dist).
+- **URL (Vercel, HTTPS):** `https://calolens-v6.vercel.app` (`version: 2.4.0`, `calolens-pwa-v24`, `170` foods / `16` categories, `10` real WebP photos + `10` Depth Anything V2 maps, `1,260,340 B` dist).
 - **GitHub Source Repo (Public):** `https://github.com/endenko/calolens-nutrition` (`.github/workflows/` kept local unstaged due to missing `workflow` scope in `gh` token).
-- **Android TWA APK/AAB (GitHub Releases):** `https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0` (loads live `v2.3.0` UI).
+- **Android TWA APK/AAB (GitHub Releases):** `https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0` (loads live `v2.4.0` UI).
 
-## v2.3.0 Deep Upgrades
-- Camera preview Rotate `90°`, Center Square Crop `1:1`, Restore Original (`_applyQcTransform()`) feeding directly into Pixel QC and on-device ONNX `q4`.
-- Official Vietnamese Circular 29/2023/TT-BYT OCR parser upgrade (`Chất bột đường`, `Đường tổng số`, `Chất xơ tổng số`, `Chất béo tổng số`) + **fixed real regex bug** where `đường` matched inside `bột đường` (negative lookbehind `(?<!bột\s)đường`) in both `backend/app/services/ocr_parser.py` and `deploy/vercel/build_vercel.py`.
-- Dark mode contrast fix (`#B45309` / `#7C5200` -> `var(--warn-text)`).
-- Keyboard `Escape` closes all modals/sheets; 45° angle photo clear button (`#angle-clear-btn`) + `reader.onerror`.
-- Added `backend/tests/test_v23_integrity.py` (6 regression & integrity tests).
+## v2.4.0 Upgrades
+- Offline Barcode Cache (`state.barcodeCache`, max 30 real Open Food Facts records) with automatic offline fallback badge and `#bc-recent-wrap` quick chips + `Xóa cache`.
+- Custom Water Bottle Input (`#water-custom-inp` / `#btn-water-custom`, 10–5000 ml).
+- Live Atwater 4/4/9 Macro Share Bar (`#sh-macro-bar`, hidden when all macros are null) + quick delta buttons (`−50 / −10 / +10 / +50`) inside Bottom Sheet.
+- Added `backend/tests/test_v24_features.py` (3 tests) and generalized `test_version_parity_current()`.
 
-## Verified Checks (2026-12-29)
-- `verify_cloudflare_preview.py`: `254/254` DOM IDs (`0` missing), `15/15` routes HTTP 200, `node --check` OK.
+## Verified Checks (2026-12-30)
+- `verify_cloudflare_preview.py`: `259/259` DOM IDs (`0` missing), `15/15` routes HTTP 200, `node --check` OK.
 - `ruff check`: `All checks passed!`.
-- `pytest backend/tests -q` (`PYTHONPATH=.`): `89 passed, 1 warning`.
-- Graphify (`graphify-out/`): `2,330` nodes, `4,786` edges, `157` communities, `0` missing/dangling/collapsed edges.
+- `pytest backend/tests -q` (`PYTHONPATH=.`): `92 passed, 1 warning`.

@@ -370,7 +370,7 @@
 <body>
 <div class="stage">
   <div class="stage-bar">
-    <span><strong>CaloLens v2.3</strong> · Xoay/cắt 1:1 · ONNX q4 · OCR TT-BYT · Dark mode fix · 170 món</span>
+    <span><strong>CaloLens v2.4</strong> · Cache mã vạch offline · Thanh % Macro · Nước tùy chỉnh · 170 món</span>
     <button class="stage-btn" id="btn-fullscreen" type="button">Toàn màn hình</button>
     <button class="stage-btn" id="btn-theme-top" type="button">Dark / Light</button>
   </div>
@@ -383,7 +383,7 @@
       <!-- TAB 1: HOME -->
       <section class="screen active" id="tab-home">
         <div class="app-top">
-          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.3</span></div>
+          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.4</span></div>
           <div style="display:flex;gap:8px">
             <button class="icon-btn" id="btn-theme" type="button" title="Đổi giao diện">🌓</button>
             <button class="icon-btn" id="btn-bell" type="button" title="Trạng thái AI & Thông báo">🔔<span class="dot"></span></button>
@@ -463,6 +463,10 @@
             <button class="lime-btn" id="btn-water-plus" type="button">+250 ml</button>
             <button class="lime-btn" id="btn-water-500" type="button">+500 ml</button>
           </div>
+          <div style="display:flex;gap:6px;margin-top:8px">
+            <input class="f-input num" id="water-custom-inp" type="number" min="10" max="5000" step="10" placeholder="Tùy chỉnh ml (vd: 350)" style="padding:7px 10px;font-size:12.5px;flex:1" aria-label="Lượng nước tùy chỉnh (ml)" />
+            <button class="stage-btn" id="btn-water-custom" type="button" style="white-space:nowrap;flex-shrink:0">+ ml</button>
+          </div>
           <div class="water-rem-banner" id="water-rem-banner">
             <span>💧 Đã đến lúc uống thêm nước!</span>
             <div style="display:flex;gap:5px;flex-shrink:0">
@@ -531,7 +535,7 @@
         <!-- CAMERA VIEWFINDER (MOCKUP 2) -->
         <div id="scan-pane-camera">
           <div class="honest-note">
-            <strong>AI nhận diện thật trên máy (v2.3 · q4 ~57 MB):</strong> Chụp/chọn ảnh → có thể <strong>↻ Xoay 90° / ✂ Cắt vuông 1:1</strong> để rõ món hơn → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong>. <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
+            <strong>AI nhận diện thật trên máy (v2.4 · q4 ~57 MB):</strong> Chụp/chọn ảnh → có thể <strong>↻ Xoay 90° / ✂ Cắt vuông 1:1</strong> để rõ món hơn → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong>. <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
           </div>
           <div class="cam-shell">
             <div class="cam-top-bar">
@@ -681,6 +685,7 @@
             </div>
             <button class="stage-btn" id="bc-cam-btn" type="button" style="width:100%;margin-top:9px">📷 Quét bằng camera (BarcodeDetector)</button>
             <video id="bc-video" playsinline muted style="display:none;width:100%;border-radius:14px;margin-top:8px;background:#101A15"></video>
+            <div id="bc-recent-wrap" style="margin-top:8px"></div>
           </div>
           <div id="bc-result"></div>
         </div>
@@ -817,6 +822,12 @@
       <!-- TAB 4: STATS (MOCKUP 3) -->
       <section class="screen" id="tab-stats">
         <h1 class="greet" style="font-size:24px;margin-bottom:10px">Thống kê</h1>
+        <div style="display:flex;justify-content:center;gap:6px;margin:-2px 0 8px">
+          <button class="stage-btn" data-qdelta="-50" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">−50</button>
+          <button class="stage-btn" data-qdelta="-10" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">−10</button>
+          <button class="stage-btn" data-qdelta="10" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">+10</button>
+          <button class="stage-btn" data-qdelta="50" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">+50</button>
+        </div>
         <div class="seg-row" style="margin-top:0">
           <button class="seg-btn active" id="st-week" type="button">Tuần</button>
           <button class="seg-btn" id="st-month" type="button">Tháng</button>
@@ -1076,6 +1087,12 @@
           <div class="ruler-labels num" id="ruler-labels"></div>
         </div>
 
+        <div style="display:flex;justify-content:center;gap:6px;margin:-2px 0 8px">
+          <button class="stage-btn" data-qdelta="-50" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">−50</button>
+          <button class="stage-btn" data-qdelta="-10" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">−10</button>
+          <button class="stage-btn" data-qdelta="10" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">+10</button>
+          <button class="stage-btn" data-qdelta="50" type="button" style="min-height:28px;padding:2px 10px;font-size:11px">+50</button>
+        </div>
         <div class="seg-row" style="margin-top:0">
           <button class="seg-btn" data-sz="75" type="button">Nhỏ</button>
           <button class="seg-btn active" data-sz="100" type="button">Vừa</button>
@@ -1125,6 +1142,7 @@
         </div>
 
         <div class="mini-grid" id="sh-macros"></div>
+        <div id="sh-macro-bar" style="margin:-4px 0 8px"></div>
         <div style="font-size:10.5px;color:var(--muted);text-align:center;margin-bottom:10px" id="sh-src"></div>
         <div style="display:flex;gap:8px">
           <button class="danger-btn" id="sh-delete" type="button" style="display:none">Xóa</button>
@@ -1279,6 +1297,7 @@ const defaultState = () => ({
   favorites: [],
   recent: [],
   aiScanHistory: [],
+  barcodeCache: {},
   combos: [],
   logs: {},
   water: {},
@@ -1299,6 +1318,7 @@ function loadState() {
       macros: { ...defaultState().macros, ...(raw.macros || {}) },
       prefs: Array.isArray(raw.prefs) ? raw.prefs : [],
       aiScanHistory: Array.isArray(raw.aiScanHistory) ? raw.aiScanHistory.slice(0, 8) : [],
+      barcodeCache: raw.barcodeCache && typeof raw.barcodeCache === "object" ? raw.barcodeCache : {},
       combos: Array.isArray(raw.combos) ? raw.combos : [],
       weights: raw.weights && typeof raw.weights === "object" ? raw.weights : {},
     };
@@ -2774,9 +2794,32 @@ async function updateSheetCalc() {
     <div class="mini-stat"><span>Đạm</span><strong class="num" style="color:var(--protein)">${fmtNum(item.nutrients.protein_g)} g</strong></div>
     <div class="mini-stat"><span>Tinh bột</span><strong class="num" style="color:var(--carbs)">${fmtNum(item.nutrients.carbs_g)} g</strong></div>
     <div class="mini-stat"><span>Chất béo</span><strong class="num" style="color:var(--fat)">${fmtNum(item.nutrients.fat_g)} g</strong></div>`;
+  const mBarEl = document.getElementById("sh-macro-bar");
+  if (mBarEl) {
+    const pK = isNum(item.nutrients.protein_g) ? Number(item.nutrients.protein_g) * 4 : 0;
+    const cK = isNum(item.nutrients.carbs_g) ? Number(item.nutrients.carbs_g) * 4 : 0;
+    const fK = isNum(item.nutrients.fat_g) ? Number(item.nutrients.fat_g) * 9 : 0;
+    const totM = pK + cK + fK;
+    if (totM > 0) {
+      const pp = Math.round((pK / totM) * 100);
+      const cp = Math.round((cK / totM) * 100);
+      const fp = Math.max(0, 100 - pp - cp);
+      mBarEl.innerHTML = `<div style="display:flex;height:7px;border-radius:99px;overflow:hidden;background:var(--border)"><i style="width:${pp}%;background:var(--protein)"></i><i style="width:${cp}%;background:var(--carbs)"></i><i style="width:${fp}%;background:var(--fat)"></i></div><div class="num" style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:3px"><span>Đạm ${pp}%</span><span>Carb ${cp}%</span><span>Béo ${fp}%</span></div>`;
+    } else {
+      mBarEl.innerHTML = "";
+    }
+  }
   document.getElementById("sh-src").textContent = `Xơ: ${fmtNum(item.nutrients.fiber_g)} g · Đường: ${fmtNum(item.nutrients.sugar_g)} g · Natri: ${fmtNum(item.nutrients.sodium_mg)} mg · ${item.source_record_id}`;
   activeFood._calc = item;
 }
+document.querySelectorAll("[data-qdelta]").forEach((b) => {
+  b.onclick = () => {
+    const s = document.getElementById("sh-slider");
+    const next = Math.max(Number(s.min), Math.min(Number(s.max), Math.round((Number(s.value) + Number(b.dataset.qdelta)) * 10) / 10));
+    s.value = String(next);
+    updateSheetCalc();
+  };
+});
 document.getElementById("sh-slider").oninput = updateSheetCalc;
 document.getElementById("sh-minus").onclick = () => {
   const s = document.getElementById("sh-slider");
@@ -2936,6 +2979,17 @@ document.getElementById("btn-water-150").onclick = () => addWater(150);
 document.getElementById("btn-water-plus").onclick = () => addWater(250);
 document.getElementById("btn-water-500").onclick = () => addWater(500);
 document.getElementById("btn-water-minus").onclick = () => addWater(-250);
+document.getElementById("btn-water-custom").onclick = () => {
+  const inp = document.getElementById("water-custom-inp");
+  const val = Math.round(Number(inp?.value || 0));
+  if (!val || val < 10 || val > 5000) { toast("Nhập lượng nước từ 10 đến 5000 ml"); return; }
+  addWater(val);
+  inp.value = "";
+  toast(`Đã ghi +${val} ml nước!`);
+};
+document.getElementById("water-custom-inp").onkeydown = (e) => {
+  if (e.key === "Enter") document.getElementById("btn-water-custom").click();
+};
 document.getElementById("btn-water-rem-add").onclick = () => { addWater(250); toast("Đã ghi +250 ml nước!"); };
 document.getElementById("btn-water-rem-snooze").onclick = () => {
   state.snoozeUntilTs = Date.now() + 30 * 60000;
@@ -3225,7 +3279,7 @@ document.getElementById("btn-force-refresh").onclick = async () => {
     setTimeout(() => location.reload(), 600);
   } catch { location.reload(); }
 };
-document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.3", `
+document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.4", `
   <p><strong>1. 8 chế độ quét &amp; nhập món:</strong> Chụp ảnh QC cục bộ, 10 ảnh mẫu Việt thật, AI Lab (5 model Apache-2.0 + Depth V2), Trước/Sau, Quét mã vạch live, Công thức, Tìm 170 món, OCR nhãn song ngữ.</p>
   <p><strong>2. Thống kê &amp; Theo dõi dài hạn:</strong> Biểu đồ Tuần/Tháng/Năm, ngưỡng vi chất WHO (chỉ tính ngày có dữ liệu), biểu đồ xu hướng cân nặng &amp; BMI tham khảo phi y tế.</p>
   <p><strong>3. Trợ lý dinh dưỡng (dữ liệu thật):</strong> Trả lời trực tiếp từ nhật ký &amp; catalog 170 món, không bịa AI.</p>
@@ -3532,27 +3586,42 @@ function renderAiLab() {
   }
 }
 
-// Live Open Food Facts Barcode Lookup (v8)
-async function lookupBarcode(rawCode) {
-  const code = String(rawCode || "").replace(/\D/g, "");
+// Live Open Food Facts Barcode Lookup + Offline Cache (v2.4)
+function _saveBarcodeCache(code, payload) {
+  const cache = { ...(state.barcodeCache || {}) };
+  cache[code] = { ...payload, _cached_at: new Date().toISOString() };
+  const keys = Object.keys(cache).sort((a, b) => String(cache[b]._cached_at || "").localeCompare(String(cache[a]._cached_at || "")));
+  const trimmed = {};
+  keys.slice(0, 30).forEach((k) => { trimmed[k] = cache[k]; });
+  state.barcodeCache = trimmed;
+  saveState();
+  renderRecentBarcodes();
+}
+function renderRecentBarcodes() {
+  const wrap = document.getElementById("bc-recent-wrap");
+  if (!wrap) return;
+  const entries = Object.entries(state.barcodeCache || {})
+    .sort((a, b) => String(b[1]._cached_at || "").localeCompare(String(a[1]._cached_at || "")))
+    .slice(0, 6);
+  if (!entries.length) { wrap.innerHTML = ""; return; }
+  wrap.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px"><span style="font-size:10.5px;font-weight:700;color:var(--muted)">📦 Đã lưu offline (${Object.keys(state.barcodeCache).length}):</span><button class="stage-btn" id="btn-bc-clear-cache" type="button" style="min-height:22px;padding:1px 7px;font-size:10px">Xóa cache</button></div><div style="display:flex;flex-wrap:wrap;gap:5px">${entries.map(([c, d]) => `<button class="cat-chip" data-bc-cache="${esc(c)}" type="button" style="font-size:10.5px">${esc((d.name || c).slice(0, 18))}</button>`).join("")}</div>`;
+  const clr = document.getElementById("btn-bc-clear-cache");
+  if (clr) clr.onclick = () => { state.barcodeCache = {}; saveState(); renderRecentBarcodes(); toast("Đã xóa cache mã vạch"); };
+  wrap.querySelectorAll("[data-bc-cache]").forEach((b) => { b.onclick = () => lookupBarcode(b.dataset.bcCache); });
+}
+function _renderBarcodeCard(data, fromCache) {
   const out = document.getElementById("bc-result");
-  if (!code) { out.innerHTML = `<div class="card"><span class="err-text">Vui lòng nhập mã vạch số.</span></div>`; return; }
-  document.getElementById("bc-input").value = code;
-  out.innerHTML = `<div class="card" style="text-align:center;color:var(--muted);font-size:12.5px">Đang tra cứu mã <code>${esc(code)}</code> trên Open Food Facts...</div>`;
-  try {
-    const resp = await fetch("/api/v1/barcode/" + encodeURIComponent(code));
-    const data = await resp.json();
-    if (!resp.ok) {
-      out.innerHTML = `<div class="qc-server-card warn"><strong>Không tra cứu được (HTTP ${resp.status}):</strong> ${esc(data?.error?.message || "Không tìm thấy sản phẩm.")}</div>`;
-      return;
-    }
-    const n = data.nutrients_per_100g || {};
-    const defG = data.serving_quantity_g || 100;
-    const sc = (v, d = 1) => (v === null || v === undefined ? "—" : (Math.round(Number(v) * (defG / 100) * (10 ** d)) / (10 ** d)).toLocaleString("vi-VN"));
-    out.innerHTML = `
+  const n = data.nutrients_per_100g || {};
+  const defG = data.serving_quantity_g || 100;
+  const sc = (v, d = 1) => (v === null || v === undefined ? "—" : (Math.round(Number(v) * (defG / 100) * (10 ** d)) / (10 ** d)).toLocaleString("vi-VN"));
+  const cacheBadge = fromCache
+    ? `<div style="font-size:10.5px;color:var(--warn-text);background:var(--warn-bg);border:1px solid var(--warn-border);border-radius:8px;padding:3px 7px;margin-bottom:6px">📦 Đang dùng cache ngoại tuyến${data._cached_at ? ` (${esc(String(data._cached_at).slice(5, 16).replace("T", " "))})` : ""}</div>`
+    : "";
+  out.innerHTML = `
       <div class="card">
+        ${cacheBadge}
         <div style="display:flex;gap:11px;align-items:flex-start">
-          ${data.image_url ? `<img src="${esc(data.image_url)}" alt="" style="width:62px;height:62px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--border);flex-shrink:0" />` : `<div class="m-thumb">📦</div>`}
+          ${data.image_url && !fromCache ? `<img src="${esc(data.image_url)}" alt="" style="width:62px;height:62px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--border);flex-shrink:0" />` : `<div class="m-thumb">📦</div>`}
           <div style="min-width:0;flex:1">
             <div style="font-size:10.5px;color:var(--primary);font-weight:700">Open Food Facts · <code>${esc(data.barcode)}</code>${data.nutriscore_grade ? ` · Nutri-Score ${esc(data.nutriscore_grade.toUpperCase())}` : ""}</div>
             <h3 style="margin:2px 0;font-size:15px">${esc(data.name)}</h3>
@@ -3572,41 +3641,59 @@ async function lookupBarcode(rawCode) {
         <div style="font-size:11px;color:var(--muted);margin-bottom:8px" class="num">Chất xơ: <strong id="bc-fb">${sc(n.fiber_g, 2)}</strong> g · Đường: <strong id="bc-sg">${sc(n.sugar_g, 2)}</strong> g · Natri: <strong id="bc-na">${sc(n.sodium_mg, 1)}</strong> mg (thiếu giữ <code>null</code>)</div>
         <button class="primary-btn" id="bc-save" type="button">Lưu vào nhật ký</button>
       </div>`;
-    const scaleNut = (val, gVal, d) => (val === null || val === undefined ? null : Math.round(Number(val) * (gVal / 100) * (10 ** d)) / (10 ** d));
-    const refreshBc = () => {
-      const gVal = Math.max(1, Number(document.getElementById("bc-g").value) || defG);
-      const show = (v, d) => (v === null ? "—" : v.toLocaleString("vi-VN"));
-      document.getElementById("bc-k").textContent = show(scaleNut(n.calories_kcal, gVal, 1), 1);
-      document.getElementById("bc-p").textContent = show(scaleNut(n.protein_g, gVal, 2), 2);
-      document.getElementById("bc-c").textContent = show(scaleNut(n.carbs_g, gVal, 2), 2);
-      document.getElementById("bc-f").textContent = show(scaleNut(n.fat_g, gVal, 2), 2);
-      document.getElementById("bc-fb").textContent = show(scaleNut(n.fiber_g, gVal, 2), 2);
-      document.getElementById("bc-sg").textContent = show(scaleNut(n.sugar_g, gVal, 2), 2);
-      document.getElementById("bc-na").textContent = show(scaleNut(n.sodium_mg, gVal, 1), 1);
-    };
-    document.getElementById("bc-g").oninput = refreshBc;
-    document.getElementById("bc-save").onclick = () => {
-      const gVal = Math.max(1, Number(document.getElementById("bc-g").value) || defG);
-      state.logs[selectedDate] = state.logs[selectedDate] || [];
-      state.logs[selectedDate].push({
-        food_id: "off_" + data.barcode, name_vi: data.name, edible_weight_g: gVal,
-        nutrients: {
-          calories_kcal: scaleNut(n.calories_kcal, gVal, 1),
-          protein_g: scaleNut(n.protein_g, gVal, 2),
-          carbs_g: scaleNut(n.carbs_g, gVal, 2),
-          fat_g: scaleNut(n.fat_g, gVal, 2),
-          fiber_g: scaleNut(n.fiber_g, gVal, 2),
-          sugar_g: scaleNut(n.sugar_g, gVal, 2),
-          sodium_mg: scaleNut(n.sodium_mg, gVal, 1),
-        },
-        source_record_id: data.source_record_id, source_version: data.source_version,
-        meal_type: document.getElementById("bc-meal").value, logged_at: nowTime(),
-        category: "packaged", is_estimate: false,
-      });
-      saveState(); renderAll(); switchTab("home"); toast("Đã lưu sản phẩm mã vạch!");
-    };
+  const scaleNut = (val, gVal, d) => (val === null || val === undefined ? null : Math.round(Number(val) * (gVal / 100) * (10 ** d)) / (10 ** d));
+  const refreshBc = () => {
+    const gVal = Math.max(1, Number(document.getElementById("bc-g").value) || defG);
+    const show = (v, d) => (v === null ? "—" : v.toLocaleString("vi-VN"));
+    document.getElementById("bc-k").textContent = show(scaleNut(n.calories_kcal, gVal, 1), 1);
+    document.getElementById("bc-p").textContent = show(scaleNut(n.protein_g, gVal, 2), 2);
+    document.getElementById("bc-c").textContent = show(scaleNut(n.carbs_g, gVal, 2), 2);
+    document.getElementById("bc-f").textContent = show(scaleNut(n.fat_g, gVal, 2), 2);
+    document.getElementById("bc-fb").textContent = show(scaleNut(n.fiber_g, gVal, 2), 2);
+    document.getElementById("bc-sg").textContent = show(scaleNut(n.sugar_g, gVal, 2), 2);
+    document.getElementById("bc-na").textContent = show(scaleNut(n.sodium_mg, gVal, 1), 1);
+  };
+  document.getElementById("bc-g").oninput = refreshBc;
+  document.getElementById("bc-save").onclick = () => {
+    const gVal = Math.max(1, Number(document.getElementById("bc-g").value) || defG);
+    state.logs[selectedDate] = state.logs[selectedDate] || [];
+    state.logs[selectedDate].push({
+      food_id: "off_" + data.barcode, name_vi: data.name, edible_weight_g: gVal,
+      nutrients: {
+        calories_kcal: scaleNut(n.calories_kcal, gVal, 1),
+        protein_g: scaleNut(n.protein_g, gVal, 2),
+        carbs_g: scaleNut(n.carbs_g, gVal, 2),
+        fat_g: scaleNut(n.fat_g, gVal, 2),
+        fiber_g: scaleNut(n.fiber_g, gVal, 2),
+        sugar_g: scaleNut(n.sugar_g, gVal, 2),
+        sodium_mg: scaleNut(n.sodium_mg, gVal, 1),
+      },
+      source_record_id: data.source_record_id, source_version: data.source_version,
+      meal_type: document.getElementById("bc-meal").value, logged_at: nowTime(),
+      category: "packaged", is_estimate: false,
+    });
+    saveState(); renderAll(); switchTab("home"); toast("Đã lưu sản phẩm mã vạch!");
+  };
+}
+async function lookupBarcode(rawCode) {
+  const code = String(rawCode || "").replace(/\D/g, "");
+  const out = document.getElementById("bc-result");
+  if (!code) { out.innerHTML = `<div class="card"><span class="err-text">Vui lòng nhập mã vạch số.</span></div>`; return; }
+  document.getElementById("bc-input").value = code;
+  out.innerHTML = `<div class="card" style="text-align:center;color:var(--muted);font-size:12.5px">Đang tra cứu mã <code>${esc(code)}</code> trên Open Food Facts...</div>`;
+  try {
+    const resp = await fetch("/api/v1/barcode/" + encodeURIComponent(code));
+    const data = await resp.json();
+    if (!resp.ok) {
+      if (state.barcodeCache?.[code]) { _renderBarcodeCard(state.barcodeCache[code], true); return; }
+      out.innerHTML = `<div class="qc-server-card warn"><strong>Không tra cứu được (HTTP ${resp.status}):</strong> ${esc(data?.error?.message || "Không tìm thấy sản phẩm.")}</div>`;
+      return;
+    }
+    _saveBarcodeCache(code, data);
+    _renderBarcodeCard(data, false);
   } catch {
-    out.innerHTML = `<div class="qc-server-card warn">Không thể kết nối API mã vạch (offline hoặc lỗi mạng).</div>`;
+    if (state.barcodeCache?.[code]) { _renderBarcodeCard(state.barcodeCache[code], true); toast("Đã mở mã vạch từ cache ngoại tuyến!"); return; }
+    out.innerHTML = `<div class="qc-server-card warn">Không thể kết nối API mã vạch (offline hoặc lỗi mạng) và chưa có mã này trong cache ngoại tuyến.</div>`;
   }
 }
 document.getElementById("bc-search-btn").onclick = () => lookupBarcode(document.getElementById("bc-input").value);
@@ -4294,6 +4381,7 @@ async function boot() {
   if (aiLabData) renderAiLab();
   renderAll();
   renderAiScanHistory();
+  renderRecentBarcodes();
   updateOnlineBanner();
   const shareTodayBtn = document.getElementById("btn-share-today");
   if (shareTodayBtn) shareTodayBtn.onclick = async () => {
