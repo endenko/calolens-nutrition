@@ -1,0 +1,343 @@
+{
+  "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+  "family": "Monocular Relative Depth Estimation (Depth Anything V2 Small)",
+  "license": "apache-2.0",
+  "device": "cpu",
+  "model_load_seconds": 11.47,
+  "status": "ok",
+  "metric_scale_calibrated": false,
+  "results": [
+    {
+      "image": "com_ga_tra_sua.jpg",
+      "depth_map_asset": "/samples/com_ga_tra_sua_depth.webp",
+      "depth_map_bytes": 6534,
+      "orig_size": [
+        1152,
+        864
+      ],
+      "vis_size": [
+        720,
+        540
+      ],
+      "latency_ms": 1225.2,
+      "raw_range": [
+        -0.119,
+        7.461
+      ],
+      "norm_stats": {
+        "mean": 0.191,
+        "std": 0.1478,
+        "p10": 0.0725,
+        "p50": 0.125,
+        "p90": 0.4182
+      },
+      "region_proxies": [
+        {
+          "label": "herbs",
+          "dino_score": 0.6833,
+          "mean_relative_depth": 0.2666,
+          "p90_relative_depth": 0.389,
+          "elevation_vs_bg_p15": 0.1908,
+          "area_fraction": 0.09,
+          "is_metric": false
+        },
+        {
+          "label": "cucumber",
+          "dino_score": 0.5631,
+          "mean_relative_depth": 0.262,
+          "p90_relative_depth": 0.3333,
+          "elevation_vs_bg_p15": 0.1862,
+          "area_fraction": 0.0373,
+          "is_metric": false
+        },
+        {
+          "label": "sauce bowl",
+          "dino_score": 0.5383,
+          "mean_relative_depth": 0.2988,
+          "p90_relative_depth": 0.3626,
+          "elevation_vs_bg_p15": 0.223,
+          "area_fraction": 0.0359,
+          "is_metric": false
+        },
+        {
+          "label": "milk tea cup sauce",
+          "dino_score": 0.4749,
+          "mean_relative_depth": 0.4406,
+          "p90_relative_depth": 0.5945,
+          "elevation_vs_bg_p15": 0.3648,
+          "area_fraction": 0.0898,
+          "is_metric": false
+        },
+        {
+          "label": "rice rice cracker",
+          "dino_score": 0.4312,
+          "mean_relative_depth": 0.332,
+          "p90_relative_depth": 0.4999,
+          "elevation_vs_bg_p15": 0.2562,
+          "area_fraction": 0.1481,
+          "is_metric": false
+        },
+        {
+          "label": "pork",
+          "dino_score": 0.2956,
+          "mean_relative_depth": 0.398,
+          "p90_relative_depth": 0.5228,
+          "elevation_vs_bg_p15": 0.3222,
+          "area_fraction": 0.0751,
+          "is_metric": false
+        }
+      ],
+      "metric_scale_calibrated": false,
+      "caveat": "Relative inverse depth only (higher = closer/elevated vs table). Not metric cm or grams without a calibrated reference object."
+    },
+    {
+      "image": "com_tam_suon_trung.jpg",
+      "depth_map_asset": "/samples/com_tam_suon_trung_depth.webp",
+      "depth_map_bytes": 9024,
+      "orig_size": [
+        1152,
+        864
+      ],
+      "vis_size": [
+        720,
+        540
+      ],
+      "latency_ms": 1096.0,
+      "raw_range": [
+        0.455,
+        5.546
+      ],
+      "norm_stats": {
+        "mean": 0.3668,
+        "std": 0.1586,
+        "p10": 0.1466,
+        "p50": 0.3626,
+        "p90": 0.5866
+      },
+      "region_proxies": [
+        {
+          "label": "herbs",
+          "dino_score": 0.6364,
+          "mean_relative_depth": 0.5884,
+          "p90_relative_depth": 0.6544,
+          "elevation_vs_bg_p15": 0.4174,
+          "area_fraction": 0.0323,
+          "is_metric": false
+        },
+        {
+          "label": "rice cracker",
+          "dino_score": 0.5909,
+          "mean_relative_depth": 0.5011,
+          "p90_relative_depth": 0.6327,
+          "elevation_vs_bg_p15": 0.3301,
+          "area_fraction": 0.0788,
+          "is_metric": false
+        },
+        {
+          "label": "milk tea cup",
+          "dino_score": 0.5454,
+          "mean_relative_depth": 0.3695,
+          "p90_relative_depth": 0.8127,
+          "elevation_vs_bg_p15": 0.1985,
+          "area_fraction": 0.0435,
+          "is_metric": false
+        },
+        {
+          "label": "sauce bowl",
+          "dino_score": 0.5188,
+          "mean_relative_depth": 0.3112,
+          "p90_relative_depth": 0.467,
+          "elevation_vs_bg_p15": 0.1402,
+          "area_fraction": 0.0561,
+          "is_metric": false
+        },
+        {
+          "label": "tomato",
+          "dino_score": 0.4816,
+          "mean_relative_depth": 0.3519,
+          "p90_relative_depth": 0.3789,
+          "elevation_vs_bg_p15": 0.1808,
+          "area_fraction": 0.0154,
+          "is_metric": false
+        },
+        {
+          "label": "sauce bowl broth soup",
+          "dino_score": 0.4448,
+          "mean_relative_depth": 0.3362,
+          "p90_relative_depth": 0.3874,
+          "elevation_vs_bg_p15": 0.1651,
+          "area_fraction": 0.0278,
+          "is_metric": false
+        }
+      ],
+      "metric_scale_calibrated": false,
+      "caveat": "Relative inverse depth only (higher = closer/elevated vs table). Not metric cm or grams without a calibrated reference object."
+    },
+    {
+      "image": "mi_quang.jpg",
+      "depth_map_asset": "/samples/mi_quang_depth.webp",
+      "depth_map_bytes": 15598,
+      "orig_size": [
+        1024,
+        1024
+      ],
+      "vis_size": [
+        720,
+        720
+      ],
+      "latency_ms": 776.9,
+      "raw_range": [
+        -0.204,
+        4.131
+      ],
+      "norm_stats": {
+        "mean": 0.3543,
+        "std": 0.2331,
+        "p10": 0.1124,
+        "p50": 0.247,
+        "p90": 0.7149
+      },
+      "region_proxies": [
+        {
+          "label": "rice cracker",
+          "dino_score": 0.579,
+          "mean_relative_depth": 0.3253,
+          "p90_relative_depth": 0.3783,
+          "elevation_vs_bg_p15": 0.2058,
+          "area_fraction": 0.0395,
+          "is_metric": false
+        },
+        {
+          "label": "herbs",
+          "dino_score": 0.5384,
+          "mean_relative_depth": 0.3242,
+          "p90_relative_depth": 0.5182,
+          "elevation_vs_bg_p15": 0.2047,
+          "area_fraction": 0.1651,
+          "is_metric": false
+        },
+        {
+          "label": "egg boiled egg",
+          "dino_score": 0.5264,
+          "mean_relative_depth": 0.7099,
+          "p90_relative_depth": 0.7555,
+          "elevation_vs_bg_p15": 0.5904,
+          "area_fraction": 0.0084,
+          "is_metric": false
+        },
+        {
+          "label": "shrimp",
+          "dino_score": 0.4496,
+          "mean_relative_depth": 0.6332,
+          "p90_relative_depth": 0.6976,
+          "elevation_vs_bg_p15": 0.5136,
+          "area_fraction": 0.0145,
+          "is_metric": false
+        },
+        {
+          "label": "sauce bowl",
+          "dino_score": 0.412,
+          "mean_relative_depth": 0.5873,
+          "p90_relative_depth": 0.7955,
+          "elevation_vs_bg_p15": 0.4678,
+          "area_fraction": 0.3815,
+          "is_metric": false
+        },
+        {
+          "label": "fried egg egg",
+          "dino_score": 0.3842,
+          "mean_relative_depth": 0.7099,
+          "p90_relative_depth": 0.7555,
+          "elevation_vs_bg_p15": 0.5904,
+          "area_fraction": 0.0084,
+          "is_metric": false
+        }
+      ],
+      "metric_scale_calibrated": false,
+      "caveat": "Relative inverse depth only (higher = closer/elevated vs table). Not metric cm or grams without a calibrated reference object."
+    },
+    {
+      "image": "pho_bo.jpg",
+      "depth_map_asset": "/samples/pho_bo_depth.webp",
+      "depth_map_bytes": 13398,
+      "orig_size": [
+        1152,
+        864
+      ],
+      "vis_size": [
+        720,
+        540
+      ],
+      "latency_ms": 1116.7,
+      "raw_range": [
+        -0.259,
+        4.878
+      ],
+      "norm_stats": {
+        "mean": 0.321,
+        "std": 0.2075,
+        "p10": 0.1196,
+        "p50": 0.2256,
+        "p90": 0.6273
+      },
+      "region_proxies": [
+        {
+          "label": "rice cracker",
+          "dino_score": 0.4788,
+          "mean_relative_depth": 0.3517,
+          "p90_relative_depth": 0.4353,
+          "elevation_vs_bg_p15": 0.224,
+          "area_fraction": 0.0393,
+          "is_metric": false
+        },
+        {
+          "label": "broth soup",
+          "dino_score": 0.4323,
+          "mean_relative_depth": 0.5322,
+          "p90_relative_depth": 0.7067,
+          "elevation_vs_bg_p15": 0.4044,
+          "area_fraction": 0.2572,
+          "is_metric": false
+        },
+        {
+          "label": "tomato",
+          "dino_score": 0.3828,
+          "mean_relative_depth": 0.3222,
+          "p90_relative_depth": 0.3419,
+          "elevation_vs_bg_p15": 0.1945,
+          "area_fraction": 0.0059,
+          "is_metric": false
+        },
+        {
+          "label": "herbs",
+          "dino_score": 0.3797,
+          "mean_relative_depth": 0.5444,
+          "p90_relative_depth": 0.5801,
+          "elevation_vs_bg_p15": 0.4166,
+          "area_fraction": 0.0094,
+          "is_metric": false
+        },
+        {
+          "label": "egg",
+          "dino_score": 0.338,
+          "mean_relative_depth": 0.3741,
+          "p90_relative_depth": 0.4019,
+          "elevation_vs_bg_p15": 0.2463,
+          "area_fraction": 0.011,
+          "is_metric": false
+        },
+        {
+          "label": "sauce bowl",
+          "dino_score": 0.3254,
+          "mean_relative_depth": 0.4976,
+          "p90_relative_depth": 0.7707,
+          "elevation_vs_bg_p15": 0.3699,
+          "area_fraction": 0.4115,
+          "is_metric": false
+        }
+      ],
+      "metric_scale_calibrated": false,
+      "caveat": "Relative inverse depth only (higher = closer/elevated vs table). Not metric cm or grams without a calibrated reference object."
+    }
+  ]
+}

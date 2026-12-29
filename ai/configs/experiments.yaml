@@ -1,0 +1,82 @@
+# CaloLens AI Research Experimental Configurations (Master Prompt Section 14.1)
+# Status: Planned — no experiments have been executed yet.
+
+research_title: >-
+  A Multimodal Framework for Vietnamese Food Recognition and Calorie Estimation
+  Using RGB Images, Instance Segmentation and Depth Information
+
+protocol:
+  seeds: [0, 1, 2]
+  split_grouping: meal_id  # Keep all angles/photos of the same physical meal in one split
+  test_time_augmentation: false
+  validation_dropout: false
+
+experiments:
+  - id: E0
+    method: Vision Language Model
+    goal: Direct recognition baseline
+    status: planned
+  - id: E1
+    method: YOLOv8s-seg
+    goal: Segmentation baseline
+    status: planned
+  - id: E2
+    method: YOLO11s-seg
+    goal: Segmentation comparison
+    status: planned
+  - id: E3
+    method: YOLO26s-seg
+    goal: Segmentation comparison
+    status: planned
+  - id: E4
+    method: YOLOE Zero-shot
+    goal: Generalization capability
+    status: planned
+  - id: E5
+    method: YOLOE Fine-tuned
+    goal: Vietnamese food recognition
+    status: planned
+  - id: E6
+    method: YOLO + SAM
+    goal: Mask quality refinement
+    status: planned
+  - id: E7
+    method: YOLO + RGB Classifier
+    goal: Region classification
+    status: planned
+  - id: E8
+    method: YOLO + Masked RGB
+    goal: Reduce background interference
+    status: planned
+  - id: E9
+    method: RGB + Mask Fusion
+    goal: Combine shape and color features
+    status: planned
+  - id: E10
+    method: YOLO + Depth
+    goal: Portion volume estimation
+    status: planned
+  - id: E11
+    method: YOLO + VLM
+    goal: Semantic food recognition
+    status: planned
+  - id: E12
+    method: YOLO + Depth + VLM
+    goal: Full hybrid system
+    status: planned
+  - id: E13
+    method: Hybrid + User Feedback
+    goal: Prediction refinement with user corrections
+    status: planned
+  - id: E14
+    method: Hybrid + Multi-Angle
+    goal: Multi-angle geometry estimation
+    status: planned
+
+metrics:
+  recognition: [top1_accuracy, top5_accuracy, precision, recall, macro_f1, confusion_matrix]
+  detection: [map50, map50_95, precision, recall]
+  segmentation: [mask_iou, dice, mask_map50, mask_map50_95]
+  portion: [mae_g, rmse_g, medae_g, relative_error]
+  calories: [mae_kcal, medae_kcal, relative_error, within_10pct, within_20pct, range_coverage, avg_range_width]
+  system: [model_size_mb, params, flops, cpu_latency_ms, gpu_latency_ms, e2e_latency_ms, peak_memory_mb, cost_per_scan_usd]

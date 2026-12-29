@@ -1,0 +1,413 @@
+{
+  "images_count": 6,
+  "per_image": {
+    "banh_cuon.jpg": {
+      "ground_truth": {
+        "group": "in_taxonomy",
+        "expected_id": "vn_banh_cuon",
+        "note": "Bánh cuốn nhân thịt"
+      },
+      "qc": {
+        "w": 1152,
+        "h": 864,
+        "mean_l": 131.9,
+        "sharp_var": 1268.8,
+        "over_pct": 0.1,
+        "under_pct": 0.12,
+        "live_qc_status": "pass",
+        "magic": "image/jpeg",
+        "warnings": []
+      },
+      "vn_vit": {
+        "latency_ms": 2280.7,
+        "top1_ok": true,
+        "blocked_by_low_conf": false,
+        "top3": [
+          {
+            "raw": "Banh cuon",
+            "name_vi": "Bánh cuốn nhân thịt",
+            "food_id": "vn_banh_cuon",
+            "prob": 0.9996
+          },
+          {
+            "raw": "Banh gio",
+            "name_vi": "Bánh giò",
+            "food_id": "vn_banh_gio",
+            "prob": 0.0
+          },
+          {
+            "raw": "Bò bía",
+            "name_vi": "Bò bía",
+            "food_id": null,
+            "prob": 0.0
+          }
+        ],
+        "det_kcal": 330.0
+      },
+      "food101": {
+        "latency_ms": 1795.2,
+        "top3": [
+          {
+            "label": "spring_rolls",
+            "prob": 0.9463
+          },
+          {
+            "label": "peking_duck",
+            "prob": 0.0121
+          },
+          {
+            "label": "sushi",
+            "prob": 0.0061
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1244.1,
+        "mean": 0.382,
+        "std": 0.289,
+        "p90": 0.774
+      }
+    },
+    "banh_mi_chao_cafe.jpg": {
+      "ground_truth": {
+        "group": "ood_food",
+        "expected_id": "vn_banh_mi_chao",
+        "note": "OOD: Bánh mì chảo + cà phê đen"
+      },
+      "qc": {
+        "w": 1152,
+        "h": 864,
+        "mean_l": 114.2,
+        "sharp_var": 1530.3,
+        "over_pct": 0.06,
+        "under_pct": 1.87,
+        "live_qc_status": "pass",
+        "magic": "image/jpeg",
+        "warnings": []
+      },
+      "vn_vit": {
+        "latency_ms": 1856.0,
+        "top1_ok": false,
+        "blocked_by_low_conf": true,
+        "top3": [
+          {
+            "raw": "Banh mi",
+            "name_vi": "Bánh mì thịt",
+            "food_id": "vn_banh_mi_thit",
+            "prob": 0.4791
+          },
+          {
+            "raw": "Bun rieu",
+            "name_vi": "Bún riêu",
+            "food_id": "vn_bun_rieu",
+            "prob": 0.1567
+          },
+          {
+            "raw": "Com tam",
+            "name_vi": "Cơm tấm sườn trứng",
+            "food_id": "vn_com_tam_suon_trung",
+            "prob": 0.0757
+          }
+        ],
+        "det_kcal": 463.8
+      },
+      "food101": {
+        "latency_ms": 177.1,
+        "top3": [
+          {
+            "label": "bibimbap",
+            "prob": 0.9697
+          },
+          {
+            "label": "huevos_rancheros",
+            "prob": 0.0045
+          },
+          {
+            "label": "steak",
+            "prob": 0.0025
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1129.6,
+        "mean": 0.324,
+        "std": 0.25,
+        "p90": 0.736
+      }
+    },
+    "bun_rieu.jpg": {
+      "ground_truth": {
+        "group": "in_taxonomy",
+        "expected_id": "vn_bun_rieu",
+        "note": "Bún riêu cua"
+      },
+      "qc": {
+        "w": 1152,
+        "h": 864,
+        "mean_l": 101.0,
+        "sharp_var": 2002.8,
+        "over_pct": 0.03,
+        "under_pct": 0.49,
+        "live_qc_status": "pass",
+        "magic": "image/jpeg",
+        "warnings": []
+      },
+      "vn_vit": {
+        "latency_ms": 2094.7,
+        "top1_ok": true,
+        "blocked_by_low_conf": false,
+        "top3": [
+          {
+            "raw": "Bun rieu",
+            "name_vi": "Bún riêu",
+            "food_id": "vn_bun_rieu",
+            "prob": 0.999
+          },
+          {
+            "raw": "Canh chua",
+            "name_vi": "Canh chua cá",
+            "food_id": "vn_canh_chua_ca",
+            "prob": 0.0001
+          },
+          {
+            "raw": "Bún cá",
+            "name_vi": "Bún cá",
+            "food_id": null,
+            "prob": 0.0001
+          }
+        ],
+        "det_kcal": 420.0
+      },
+      "food101": {
+        "latency_ms": 185.9,
+        "top3": [
+          {
+            "label": "ramen",
+            "prob": 0.5615
+          },
+          {
+            "label": "pad_thai",
+            "prob": 0.1923
+          },
+          {
+            "label": "pho",
+            "prob": 0.0904
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1091.5,
+        "mean": 0.315,
+        "std": 0.273,
+        "p90": 0.68
+      }
+    },
+    "ca_kho_to.jpg": {
+      "ground_truth": {
+        "group": "in_taxonomy",
+        "expected_id": "vn_ca_kho_to",
+        "note": "Cá kho tộ (tối hơn)"
+      },
+      "qc": {
+        "w": 1152,
+        "h": 864,
+        "mean_l": 81.8,
+        "sharp_var": 1677.2,
+        "over_pct": 0.04,
+        "under_pct": 8.95,
+        "live_qc_status": "pass",
+        "magic": "image/jpeg",
+        "warnings": []
+      },
+      "vn_vit": {
+        "latency_ms": 1847.8,
+        "top1_ok": true,
+        "blocked_by_low_conf": false,
+        "top3": [
+          {
+            "raw": "Ca kho to",
+            "name_vi": "Cá kho tộ",
+            "food_id": "vn_ca_kho_to",
+            "prob": 0.9951
+          },
+          {
+            "raw": "Bún cá",
+            "name_vi": "Bún cá",
+            "food_id": null,
+            "prob": 0.0013
+          },
+          {
+            "raw": "Bánh đa cua",
+            "name_vi": "Bánh đa cua",
+            "food_id": null,
+            "prob": 0.0003
+          }
+        ],
+        "det_kcal": 201.6
+      },
+      "food101": {
+        "latency_ms": 190.2,
+        "top3": [
+          {
+            "label": "shrimp_and_grits",
+            "prob": 0.4059
+          },
+          {
+            "label": "ravioli",
+            "prob": 0.12
+          },
+          {
+            "label": "escargots",
+            "prob": 0.0725
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1051.7,
+        "mean": 0.395,
+        "std": 0.319,
+        "p90": 0.864
+      }
+    },
+    "che_ba_mau.jpg": {
+      "ground_truth": {
+        "group": "ood_food",
+        "expected_id": "vn_che_ba_mau",
+        "note": "OOD: Chè ba màu (góc 45°)"
+      },
+      "qc": {
+        "w": 864,
+        "h": 1152,
+        "mean_l": 109.2,
+        "sharp_var": 653.7,
+        "over_pct": 0.55,
+        "under_pct": 2.19,
+        "live_qc_status": "pass",
+        "magic": "image/jpeg",
+        "warnings": []
+      },
+      "vn_vit": {
+        "latency_ms": 1853.7,
+        "top1_ok": false,
+        "blocked_by_low_conf": true,
+        "top3": [
+          {
+            "raw": "Banh duc",
+            "name_vi": "Bánh đúc",
+            "food_id": "vn_banh_duc",
+            "prob": 0.4247
+          },
+          {
+            "raw": "Bánh cu đơ",
+            "name_vi": "Bánh cu đơ",
+            "food_id": null,
+            "prob": 0.0653
+          },
+          {
+            "raw": "Xoi xeo",
+            "name_vi": "Xôi xéo",
+            "food_id": "vn_xoi_xeo",
+            "prob": 0.0465
+          }
+        ],
+        "det_kcal": 246.4
+      },
+      "food101": {
+        "latency_ms": 181.2,
+        "top3": [
+          {
+            "label": "cheesecake",
+            "prob": 0.2257
+          },
+          {
+            "label": "panna_cotta",
+            "prob": 0.1285
+          },
+          {
+            "label": "apple_pie",
+            "prob": 0.0437
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1122.2,
+        "mean": 0.464,
+        "std": 0.359,
+        "p90": 0.898
+      }
+    },
+    "non_food_ui.jpg": {
+      "ground_truth": {
+        "group": "non_food",
+        "expected_id": null,
+        "note": "Negative control: screenshot giao diện (không có đồ ăn)"
+      },
+      "qc": {
+        "w": 1254,
+        "h": 827,
+        "mean_l": 226.0,
+        "sharp_var": 1909.6,
+        "over_pct": 20.21,
+        "under_pct": 0.09,
+        "live_qc_status": "usable_with_warnings",
+        "magic": "image/jpeg",
+        "warnings": [
+          "Ảnh hơi cháy sáng (mean L = 226).",
+          "Vùng cháy sáng chiếm 20.2% khung hình."
+        ]
+      },
+      "vn_vit": {
+        "latency_ms": 2119.3,
+        "top1_ok": false,
+        "blocked_by_low_conf": true,
+        "top3": [
+          {
+            "raw": "Cơm cháy",
+            "name_vi": "Cơm cháy",
+            "food_id": null,
+            "prob": 0.1325
+          },
+          {
+            "raw": "Banh chung",
+            "name_vi": "Bánh chưng",
+            "food_id": "vn_banh_chung",
+            "prob": 0.0919
+          },
+          {
+            "raw": "Banh duc",
+            "name_vi": "Bánh đúc",
+            "food_id": "vn_banh_duc",
+            "prob": 0.0755
+          }
+        ],
+        "det_kcal": null
+      },
+      "food101": {
+        "latency_ms": 178.8,
+        "top3": [
+          {
+            "label": "carrot_cake",
+            "prob": 0.0439
+          },
+          {
+            "label": "dumplings",
+            "prob": 0.0407
+          },
+          {
+            "label": "hamburger",
+            "prob": 0.0321
+          }
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1338.2,
+        "mean": 0.355,
+        "std": 0.367,
+        "p90": 0.889
+      }
+    }
+  },
+  "summary": {
+    "in_taxonomy_top1": "3/3"
+  }
+}

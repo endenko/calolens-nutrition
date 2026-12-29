@@ -1,0 +1,1850 @@
+{
+  ".github/workflows/ci.yml": {
+    "mtime": 1798308000.7326274,
+    "seen": 1798308231.4170225,
+    "ast_hash": "c0170b4afc03f27585c6492f1ae8a1f4",
+    "semantic_hash": ""
+  },
+  ".serena/project.yml": {
+    "mtime": 1798308178.3403726,
+    "seen": 1798308231.4170284,
+    "ast_hash": "b7959d868354f2f23b3e77e7fd2d84e1",
+    "semantic_hash": ""
+  },
+  "ai/configs/experiments.yaml": {
+    "mtime": 1798308000.6396663,
+    "seen": 1798308231.417031,
+    "ast_hash": "dca7fb47c87b185a0e440018d619806a",
+    "semantic_hash": ""
+  },
+  "ai/inference/interfaces.py": {
+    "mtime": 1798308000.6204653,
+    "seen": 1798308231.4170327,
+    "ast_hash": "e74e391f7c29aee830fb42a46d096a58",
+    "semantic_hash": ""
+  },
+  "apps/mobile/analysis_options.yaml": {
+    "mtime": 1798307980.5411966,
+    "seen": 1798308231.417034,
+    "ast_hash": "509912cc80bb1e441d6048479bbcf70a",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/config/app_config.dart": {
+    "mtime": 1798525491.3768373,
+    "seen": 1798525551.9463685,
+    "ast_hash": "4f9d8c40451f792a6c12169bc500b6d9",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/constants/app_colors.dart": {
+    "mtime": 1798307980.553856,
+    "seen": 1798308231.4170368,
+    "ast_hash": "91f11308455321287f83d4bf0dd213fd",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/main.dart": {
+    "mtime": 1798309064.108106,
+    "seen": 1798309163.4139292,
+    "ast_hash": "d76a349eb84ed2ebdf5d8f0afe7c250a",
+    "semantic_hash": ""
+  },
+  "apps/mobile/pubspec.yaml": {
+    "mtime": 1798526094.9914162,
+    "seen": 1798526123.1780295,
+    "ast_hash": "5229dc9800def3b966de9806e3b3d6e1",
+    "semantic_hash": ""
+  },
+  "apps/mobile/test/app_smoke_test.dart": {
+    "mtime": 1798309064.129644,
+    "seen": 1798309163.414042,
+    "ast_hash": "7e6e72f9a443e593c91a2f697c02a40f",
+    "semantic_hash": ""
+  },
+  "backend/app/__init__.py": {
+    "mtime": 1798307927.5344164,
+    "seen": 1798308231.4170413,
+    "ast_hash": "dd2e5c4d86b8ec4ea1c0dc229304ad3e",
+    "semantic_hash": ""
+  },
+  "backend/app/api/__init__.py": {
+    "mtime": 1798307963.850105,
+    "seen": 1798308231.4170427,
+    "ast_hash": "d4b36b3c93aeec5051338dcff344702c",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/__init__.py": {
+    "mtime": 1798307963.865178,
+    "seen": 1798308231.417044,
+    "ast_hash": "13e3220236d3f0e502a3df0c00d53608",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/analysis.py": {
+    "mtime": 1798354566.112213,
+    "seen": 1798354581.5406318,
+    "ast_hash": "67b35d851d0b45072536cd8eed5a9aa9",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/auth.py": {
+    "mtime": 1798351671.6668954,
+    "seen": 1798351784.9762964,
+    "ast_hash": "99519cf1d76be8f6c8c95ef2e44f5e51",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/feedback.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.4143174,
+    "ast_hash": "ee4b23bdb4bfa9f722f3b7763b789b8a",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/food.py": {
+    "mtime": 1798355237.1812217,
+    "seen": 1798355282.5386205,
+    "ast_hash": "5c9fb7da8c09b25b8520f39f0d373171",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/meals.py": {
+    "mtime": 1798350624.7444868,
+    "seen": 1798350741.112128,
+    "ast_hash": "150fc307bfda53a721a3d96190989207",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/nutrition.py": {
+    "mtime": 1798351671.7040496,
+    "seen": 1798351784.9767728,
+    "ast_hash": "73cc05ff40f8e56d2afbcc7bcd64e526",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/recipes.py": {
+    "mtime": 1798350624.76509,
+    "seen": 1798350741.1122174,
+    "ast_hash": "9c8a05055c7e50c87080c2ed29a44fd4",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/router.py": {
+    "mtime": 1798351671.6200569,
+    "seen": 1798351784.9769514,
+    "ast_hash": "63e4a126f8783b357d4a6891bdade536",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/statistics.py": {
+    "mtime": 1798351689.2056599,
+    "seen": 1798351784.9769547,
+    "ast_hash": "fa9e7d9cb8fe341aae85f7fdeaae0ba1",
+    "semantic_hash": ""
+  },
+  "backend/app/core/__init__.py": {
+    "mtime": 1798307946.9815552,
+    "seen": 1798308231.417056,
+    "ast_hash": "33d46945dfa78a20866a5465fee9aa50",
+    "semantic_hash": ""
+  },
+  "backend/app/core/config.py": {
+    "mtime": 1798391777.9192672,
+    "seen": 1798392122.8498585,
+    "ast_hash": "36071b1b56381919000da7147bded26e",
+    "semantic_hash": ""
+  },
+  "backend/app/core/errors.py": {
+    "mtime": 1798307927.564321,
+    "seen": 1798308231.4170594,
+    "ast_hash": "47010ad1c49f2690b2fc019b56ffdbc0",
+    "semantic_hash": ""
+  },
+  "backend/app/core/logging.py": {
+    "mtime": 1798307927.5552158,
+    "seen": 1798308231.4170604,
+    "ast_hash": "4924c0dad9fd5bcbed602f7fdd9893c4",
+    "semantic_hash": ""
+  },
+  "backend/app/main.py": {
+    "mtime": 1798379153.1371205,
+    "seen": 1798392122.8500702,
+    "ast_hash": "4caabf35d38904bc9e06b1dd9fb6d42e",
+    "semantic_hash": ""
+  },
+  "backend/app/middleware/__init__.py": {
+    "mtime": 1798307946.9903955,
+    "seen": 1798308231.4170632,
+    "ast_hash": "c021a6b01a8381f2c9b5be450bad9883",
+    "semantic_hash": ""
+  },
+  "backend/app/middleware/request_id.py": {
+    "mtime": 1798307927.5801482,
+    "seen": 1798308231.4170644,
+    "ast_hash": "155f94d871b93f644e69f6c371565619",
+    "semantic_hash": ""
+  },
+  "backend/app/models/__init__.py": {
+    "mtime": 1798307947.0209708,
+    "seen": 1798308231.417066,
+    "ast_hash": "f851685cf50886f5d234655c5bbb8178",
+    "semantic_hash": ""
+  },
+  "backend/app/repositories/__init__.py": {
+    "mtime": 1798307947.030993,
+    "seen": 1798308231.4170675,
+    "ast_hash": "383386b2270cd9d101542ee0d0bf31bc",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/__init__.py": {
+    "mtime": 1798307946.9988441,
+    "seen": 1798308231.4170687,
+    "ast_hash": "978544b9ee0894c695305ff5e0ac10b0",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/analysis.py": {
+    "mtime": 1798391777.890884,
+    "seen": 1798392122.850901,
+    "ast_hash": "a8769ba91ff45883784903da392c30fe",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/common.py": {
+    "mtime": 1798307946.93433,
+    "seen": 1798308231.4170713,
+    "ast_hash": "bd708efc73f668c62bcc102b2e690ff6",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/nutrition.py": {
+    "mtime": 1798307946.9443052,
+    "seen": 1798308231.4170725,
+    "ast_hash": "74877c37dd4f2c123d1c0dc66b6bd689",
+    "semantic_hash": ""
+  },
+  "backend/app/services/__init__.py": {
+    "mtime": 1798307947.010345,
+    "seen": 1798308231.4170914,
+    "ast_hash": "0328f1ac96cfbf9215fdadad05014bed",
+    "semantic_hash": ""
+  },
+  "backend/app/services/ai_provider.py": {
+    "mtime": 1798354544.5612662,
+    "seen": 1798354581.5428603,
+    "ast_hash": "70fdd9def37ed75a02ce97076995f06f",
+    "semantic_hash": ""
+  },
+  "backend/app/services/nutrition_calculator.py": {
+    "mtime": 1798354494.6265948,
+    "seen": 1798354581.5435257,
+    "ast_hash": "dabb1df0534b0df0175337943e644a40",
+    "semantic_hash": ""
+  },
+  "backend/app/workers/__init__.py": {
+    "mtime": 1798307947.0395665,
+    "seen": 1798308231.4170983,
+    "ast_hash": "c80e1b92d509401d9dc73df02afe17d5",
+    "semantic_hash": ""
+  },
+  "backend/pyproject.toml": {
+    "mtime": 1798391778.0050528,
+    "seen": 1798392122.8524258,
+    "ast_hash": "7f4adc4edd03921eafbd29ddcd3d5909",
+    "semantic_hash": ""
+  },
+  "backend/tests/__init__.py": {
+    "mtime": 1798307980.5207076,
+    "seen": 1798308231.4171016,
+    "ast_hash": "2cfe69ea3ec652b4df34cc693db4bee8",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_health.py": {
+    "mtime": 1798309106.2434745,
+    "seen": 1798309163.4158423,
+    "ast_hash": "7bbbbba373c2aaf0380c4998924d435c",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_schemas.py": {
+    "mtime": 1798309134.7814007,
+    "seen": 1798309163.415851,
+    "ast_hash": "bac4f5cf6133b40acc5e6fe0297fa994",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1798379153.1732943,
+    "seen": 1798392122.8541534,
+    "ast_hash": "5edd62e940eeed6ce8f262aeb6296c3a",
+    "semantic_hash": ""
+  },
+  "scripts/update_graph.ps1": {
+    "mtime": 1798308000.712526,
+    "seen": 1798308231.4171073,
+    "ast_hash": "9778102e11487988e08f28350df32bbc",
+    "semantic_hash": ""
+  },
+  ".serena/memories/ai_pipeline_and_nutrition_rules.md": {
+    "mtime": 1798308221.3071556,
+    "seen": 1798308231.4171085,
+    "ast_hash": "8126e16c3b6867fddf443d658da71ddb",
+    "semantic_hash": ""
+  },
+  ".serena/memories/api_contracts_and_testing.md": {
+    "mtime": 1798309189.5059674,
+    "seen": 1798350741.1159015,
+    "ast_hash": "5fd7a0638513a42d8c48e5cf2552d56b",
+    "semantic_hash": ""
+  },
+  ".serena/memories/architecture_and_database.md": {
+    "mtime": 1798308221.3066516,
+    "seen": 1798308231.4171112,
+    "ast_hash": "14caa2d6f70695e96e969d4b183baa83",
+    "semantic_hash": ""
+  },
+  ".serena/memories/current_status_and_limitations.md": {
+    "mtime": 1798351797.986518,
+    "seen": 1798353194.39566,
+    "ast_hash": "731eb365a51c5e45e5475d271688cc00",
+    "semantic_hash": ""
+  },
+  ".serena/memories/memory_maintenance.md": {
+    "mtime": 1798308221.3029985,
+    "seen": 1798308231.4171135,
+    "ast_hash": "17877e37a829c58bb20c04228b985ab8",
+    "semantic_hash": ""
+  },
+  ".serena/memories/project_overview.md": {
+    "mtime": 1798308221.304035,
+    "seen": 1798308231.4171147,
+    "ast_hash": "c1de658d25d12beb82a616f15877d2e8",
+    "semantic_hash": ""
+  },
+  ".serena/memories/tech_stack_and_conventions.md": {
+    "mtime": 1798308221.3055747,
+    "seen": 1798308231.417116,
+    "ast_hash": "df8abbce689b4ead38f49a998324bd55",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1798307911.625532,
+    "seen": 1798308231.417117,
+    "ast_hash": "9f37283fdc4f11de63846804ba942622",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798307911.6158686,
+    "seen": 1798308231.4171185,
+    "ast_hash": "9fe9def4ac2ef2c6982b3ab761b9bb7e",
+    "semantic_hash": ""
+  },
+  "ai/README.md": {
+    "mtime": 1798308000.6091244,
+    "seen": 1798308231.4171195,
+    "ast_hash": "4f42603ae1942871ce4f79f2f83f0164",
+    "semantic_hash": ""
+  },
+  "apps/admin/README.md": {
+    "mtime": 1798351715.0914075,
+    "seen": 1798351784.985373,
+    "ast_hash": "4534e48830821b60a67eb9a0e54a7929",
+    "semantic_hash": ""
+  },
+  "backend/requirements.txt": {
+    "mtime": 1798351604.292897,
+    "seen": 1798351784.985379,
+    "ast_hash": "a2293ee2659c326d5f5ab1eaf80cf4b3",
+    "semantic_hash": ""
+  },
+  "database/README.md": {
+    "mtime": 1798308000.658235,
+    "seen": 1798308231.417123,
+    "ast_hash": "a4b0a225219611199a30fa8eb7f90c9b",
+    "semantic_hash": ""
+  },
+  "datasets/README.md": {
+    "mtime": 1798308000.6737475,
+    "seen": 1798308231.4171243,
+    "ast_hash": "faff661944227fe8b2efa54f4bfab6bd",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/00-Home/Current-Progress.md": {
+    "mtime": 1798526881.0215971,
+    "seen": 1798527477.0067387,
+    "ast_hash": "6453739f4d357521c4e3fcbc9baab5eb",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/00-Home/Development-Dashboard.md": {
+    "mtime": 1798309189.1355011,
+    "seen": 1798350741.1168566,
+    "ast_hash": "3d4370aac811156a55cfc6c31da4077b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/00-Home/Next-Actions.md": {
+    "mtime": 1798309189.2302914,
+    "seen": 1798350741.116858,
+    "ast_hash": "3d194ec318fc35614ceee0dfbbed1f48",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/00-Home/Project-Overview.md": {
+    "mtime": 1798308033.227706,
+    "seen": 1798308231.417129,
+    "ast_hash": "3b3539bb8118f75191c2c0044ad4226d",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/01-Requirements/Acceptance-Criteria.md": {
+    "mtime": 1798308033.3292704,
+    "seen": 1798308231.41713,
+    "ast_hash": "447ee6d354dfc76c5bad8170dce61a77",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/01-Requirements/Functional-Requirements.md": {
+    "mtime": 1798308033.3037508,
+    "seen": 1798308231.4171312,
+    "ast_hash": "e441f0279753d285c3250fefaa62c3f6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/01-Requirements/Non-Functional-Requirements.md": {
+    "mtime": 1798308033.3154469,
+    "seen": 1798308231.4171324,
+    "ast_hash": "3c93e4b81eed048511ac6b33ddebb97f",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/01-Requirements/Product-Requirements.md": {
+    "mtime": 1798308033.2838244,
+    "seen": 1798308231.4171336,
+    "ast_hash": "57a50fa978b3f35195b7e89a1a2c0205",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/01-Requirements/User-Stories.md": {
+    "mtime": 1798308033.2932634,
+    "seen": 1798308231.4171345,
+    "ast_hash": "97806a6afd1f1489ed58404015577ae9",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/AI-Architecture.md": {
+    "mtime": 1798308068.2387998,
+    "seen": 1798308231.417136,
+    "ast_hash": "95da7263e3a8aba4258eb3b8066b0966",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/Backend-Architecture.md": {
+    "mtime": 1798308068.2266457,
+    "seen": 1798308231.417137,
+    "ast_hash": "f25a1da78e61d35f8a7e647e510bf366",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/Database-Architecture.md": {
+    "mtime": 1798308068.248132,
+    "seen": 1798308231.417138,
+    "ast_hash": "dafc89552a1f1d3828cb813b3c8b6751",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/Deployment-Architecture.md": {
+    "mtime": 1798308068.2571974,
+    "seen": 1798308231.4171393,
+    "ast_hash": "8b5ab3ac67c4a2e0331f23324fc1566b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/Mobile-Architecture.md": {
+    "mtime": 1798308068.215809,
+    "seen": 1798308231.4171405,
+    "ast_hash": "75b6e449c300df7b628662da450fe3ef",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/02-Architecture/System-Architecture.md": {
+    "mtime": 1798308068.2059686,
+    "seen": 1798308231.4171414,
+    "ast_hash": "9ef4fe34426866dd8e4f5e629561407a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Depth-Estimation.md": {
+    "mtime": 1798308096.981754,
+    "seen": 1798308231.4171429,
+    "ast_hash": "d1287784dc61a9cfc64a2305386919d1",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Experiment-Results.md": {
+    "mtime": 1798308097.0293052,
+    "seen": 1798308231.4171438,
+    "ast_hash": "a9f6334cc8b75387a36619f5d8ff0ae8",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Food-Classification.md": {
+    "mtime": 1798308096.946233,
+    "seen": 1798308231.417145,
+    "ast_hash": "1cdbe5ceb10dbdb5423f77f10134e5f9",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Food-Detection.md": {
+    "mtime": 1798308096.9346876,
+    "seen": 1798308231.4171462,
+    "ast_hash": "d8025af4614cd61df82df9831d6658f9",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Food-Segmentation.md": {
+    "mtime": 1798308096.9583018,
+    "seen": 1798308231.4171474,
+    "ast_hash": "2a55bee28a026ac1f79978cd1f71254b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Model-Evaluation.md": {
+    "mtime": 1798308097.0164018,
+    "seen": 1798308231.4171484,
+    "ast_hash": "554abac315a6669ee09e4b09e7271fe4",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Nutrition-Matching.md": {
+    "mtime": 1798308097.0037622,
+    "seen": 1798308231.4171498,
+    "ast_hash": "7b2bfaf41b5de69ce75887c99410f7e2",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Portion-Estimation.md": {
+    "mtime": 1798308096.9679692,
+    "seen": 1798308231.4171507,
+    "ast_hash": "60e622a90fe5fa1d4bc80ad0cbc801d3",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/03-AI-Research/Vietnamese-Food-Dataset.md": {
+    "mtime": 1798308096.9922643,
+    "seen": 1798308231.417152,
+    "ast_hash": "d18b618c50a96652fabb8d227ebfd9c6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/04-Database/ERD.md": {
+    "mtime": 1798308068.2876785,
+    "seen": 1798308231.4171531,
+    "ast_hash": "5e60ba3159953be4b9c35b273f30a625",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/04-Database/Migration-History.md": {
+    "mtime": 1798309189.277428,
+    "seen": 1798350741.1188385,
+    "ast_hash": "85ef3496a32a299af6599f5c7b2b9c90",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/04-Database/Relationships.md": {
+    "mtime": 1798308068.3256307,
+    "seen": 1798308231.4171555,
+    "ast_hash": "bf81cbb0d36a6e466647e81a98ce0c0b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/04-Database/Security-Policies.md": {
+    "mtime": 1798308068.338332,
+    "seen": 1798308231.417158,
+    "ast_hash": "fd686ad5a6d4a3fc69c62ba545996218",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/04-Database/Tables.md": {
+    "mtime": 1798308068.3117785,
+    "seen": 1798308231.417159,
+    "ast_hash": "7dcab2d847326a45289cef43082b3295",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/05-API/Authentication-API.md": {
+    "mtime": 1798308097.049949,
+    "seen": 1798308231.4171603,
+    "ast_hash": "e30431dcec69ceaad7cd12d33d0e5369",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/05-API/Food-Analysis-API.md": {
+    "mtime": 1798308097.0599673,
+    "seen": 1798308231.4171615,
+    "ast_hash": "25b95d663c5dac199d251e619bfc2bbf",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/05-API/Meal-API.md": {
+    "mtime": 1798308097.0818126,
+    "seen": 1798308231.4171624,
+    "ast_hash": "d7d8d1a21c2713edb59ef4032fad49b9",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/05-API/Nutrition-API.md": {
+    "mtime": 1798308097.0717952,
+    "seen": 1798308231.4171638,
+    "ast_hash": "92eb1e08525fc517ef2e48357886aae6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/05-API/Statistics-API.md": {
+    "mtime": 1798308097.092832,
+    "seen": 1798308231.4171648,
+    "ast_hash": "d0b68ed17fb2dfd8d249af0b1eaadccb",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/06-UI-UX/Color-Palette.md": {
+    "mtime": 1798308130.2404847,
+    "seen": 1798308231.417166,
+    "ast_hash": "529e58f711dde2be9475683328a76a76",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/06-UI-UX/Components.md": {
+    "mtime": 1798308130.277708,
+    "seen": 1798308231.4171672,
+    "ast_hash": "3bea849559fb3da97319c3b055cad608",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/06-UI-UX/Design-System.md": {
+    "mtime": 1798308130.2301092,
+    "seen": 1798308231.4171684,
+    "ast_hash": "863cde25b18c4b82065d807254a68393",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/06-UI-UX/Screen-Inventory.md": {
+    "mtime": 1798308130.2511,
+    "seen": 1798308231.4171696,
+    "ast_hash": "f8f2ec20b3eed35f6a06fd5d45dfdcd3",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/06-UI-UX/User-Flows.md": {
+    "mtime": 1798308130.267676,
+    "seen": 1798308231.4171708,
+    "ast_hash": "a41e236a6d0ce86288ec3d1a6409a8d1",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-01.md": {
+    "mtime": 1798308262.597653,
+    "seen": 1798309163.4206357,
+    "ast_hash": "1dd3f0c2d3934e99c7af91ef1db5dbd0",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-02.md": {
+    "mtime": 1798350684.4102678,
+    "seen": 1798350741.1200607,
+    "ast_hash": "1c18e31ef7b083ada0485a3c686ce46e",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-03.md": {
+    "mtime": 1798350684.4392638,
+    "seen": 1798350741.1200628,
+    "ast_hash": "f90826e2260227e502fef36f5a57f140",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-04.md": {
+    "mtime": 1798350684.4761617,
+    "seen": 1798350741.1200643,
+    "ast_hash": "040d895ca8a8cc10c765fa4629704dad",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-05.md": {
+    "mtime": 1798350684.5316703,
+    "seen": 1798350741.1200662,
+    "ast_hash": "753c2246a07aad03ef02405d1de66830",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-06.md": {
+    "mtime": 1798350684.5708354,
+    "seen": 1798350741.1200671,
+    "ast_hash": "6095cca1a0eb96b51144ef2929f4b1a7",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-07.md": {
+    "mtime": 1798350684.6003938,
+    "seen": 1798350741.1200688,
+    "ast_hash": "ac17853fc1b7d6c2b19767aadae0fb3e",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-08.md": {
+    "mtime": 1798350684.6305554,
+    "seen": 1798350741.1200702,
+    "ast_hash": "fb54b34199c0ffb3a9eb7e9246175357",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-09.md": {
+    "mtime": 1798350684.6598263,
+    "seen": 1798350741.1200714,
+    "ast_hash": "92aaa9815d51ac99cd8a34a17f54532a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-10.md": {
+    "mtime": 1798350684.6948855,
+    "seen": 1798350741.1200726,
+    "ast_hash": "6748e9c6d90b827a896864a31f42de0b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-11.md": {
+    "mtime": 1798350684.7405813,
+    "seen": 1798350741.120074,
+    "ast_hash": "55257fa625ffb3d3c1264ab242c777c2",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/07-Development/Phase-12.md": {
+    "mtime": 1798350684.7725992,
+    "seen": 1798350741.1200752,
+    "ast_hash": "9930b54166423afb70f30febe258fdc3",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/08-Testing/AI-Evaluation.md": {
+    "mtime": 1798308130.3267817,
+    "seen": 1798308231.4171863,
+    "ast_hash": "7be5de5902066038841647fb3224b179",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/08-Testing/Bug-Tracker.md": {
+    "mtime": 1798308130.3373454,
+    "seen": 1798308231.4171872,
+    "ast_hash": "c59d322093c53cb4ef7596dc69e8c732",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/08-Testing/Integration-Tests.md": {
+    "mtime": 1798308130.3148437,
+    "seen": 1798308231.417191,
+    "ast_hash": "b495d17f6b5f4dacc1b0f037f0797387",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/08-Testing/Test-Plan.md": {
+    "mtime": 1798308130.2882917,
+    "seen": 1798308231.417192,
+    "ast_hash": "cf329b795412ce25507548f181ebadc6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/08-Testing/Unit-Tests.md": {
+    "mtime": 1798351786.2362256,
+    "seen": 1798353194.4015172,
+    "ast_hash": "e395c80e9aa5bbaa8fedd892d5e6687d",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/09-Decisions/ADR-001-Technology-Stack.md": {
+    "mtime": 1798308130.3479185,
+    "seen": 1798308231.4171941,
+    "ast_hash": "badf3865dc4ba1ecc1eaf392f8b2f769",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/09-Decisions/ADR-002-AI-Pipeline.md": {
+    "mtime": 1798308130.3579178,
+    "seen": 1798308231.4171956,
+    "ast_hash": "eafebbd22c5adfd7e60be1fbb1ff8835",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/09-Decisions/ADR-003-Database.md": {
+    "mtime": 1798308130.3695464,
+    "seen": 1798308231.4171968,
+    "ast_hash": "e766626824535a2c208f29bf0f996cc6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/09-Decisions/ADR-004-Privacy.md": {
+    "mtime": 1798308130.3797193,
+    "seen": 1798308231.417198,
+    "ast_hash": "1017e408cc836edeb99021cff992cf6d",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-001-Phase-01-Foundation.md": {
+    "mtime": 1798308262.6484263,
+    "seen": 1798309163.4225051,
+    "ast_hash": "c9b23b8534ed1dad01904aff24662681",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-Template.md": {
+    "mtime": 1798308173.1513512,
+    "seen": 1798308231.4172,
+    "ast_hash": "feccac53d6bc868938813a3971d61c86",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/11-Deployment/Deployment-Guide.md": {
+    "mtime": 1798308173.1922102,
+    "seen": 1798308231.4172015,
+    "ast_hash": "14df69d3c2a98d86bda289dacef0e57b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/11-Deployment/Environment-Setup.md": {
+    "mtime": 1798308173.179194,
+    "seen": 1798308231.4172025,
+    "ast_hash": "384d53d5a2320906de566012b57cfda4",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/11-Deployment/Monitoring.md": {
+    "mtime": 1798308173.205958,
+    "seen": 1798308231.4172037,
+    "ast_hash": "891d6d034ad9c79db073ac23d3acfa4b",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/11-Deployment/Release-Checklist.md": {
+    "mtime": 1798308173.2204292,
+    "seen": 1798308231.4172046,
+    "ast_hash": "2a44f7ffbce13b8bc7c26a3afe321a95",
+    "semantic_hash": ""
+  },
+  "infrastructure/README.md": {
+    "mtime": 1798308000.693806,
+    "seen": 1798308231.417206,
+    "ast_hash": "18b02d597770febeaedf57bdf1f77f20",
+    "semantic_hash": ""
+  },
+  "ai/depth_estimation/depth_estimator.py": {
+    "mtime": 1798308931.410168,
+    "seen": 1798309163.4135027,
+    "ast_hash": "8634d7fbf5bb167ddbafda04d4be8dd8",
+    "semantic_hash": ""
+  },
+  "ai/detection/yolo_detector.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.413505,
+    "ast_hash": "31044c641d397137be9d0f4c15e667a5",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/metrics.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.4135067,
+    "ast_hash": "f87ec91d4f254a9d875aba10b7509433",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/splitter.py": {
+    "mtime": 1798308931.468139,
+    "seen": 1798309163.4135082,
+    "ast_hash": "1fb3f670c3ec1c0a65250d97a0bf343e",
+    "semantic_hash": ""
+  },
+  "ai/multimodal/hybrid_fusion.py": {
+    "mtime": 1798308931.4405274,
+    "seen": 1798309163.413598,
+    "ast_hash": "9fcad69fd4bf4c9c95e1a213f317e63c",
+    "semantic_hash": ""
+  },
+  "ai/portion_estimation/volume_estimator.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.4135995,
+    "ast_hash": "7c3639f1246d37b470a984c066b1e4ff",
+    "semantic_hash": ""
+  },
+  "ai/segmentation/mask_refiner.py": {
+    "mtime": 1798308931.3981616,
+    "seen": 1798309163.4136007,
+    "ast_hash": "99a12097794be1fa6aa512ec5135407f",
+    "semantic_hash": ""
+  },
+  "ai/training/run_experiment.py": {
+    "mtime": 1798308931.4863605,
+    "seen": 1798309163.4136024,
+    "ast_hash": "44331d616fdd66977ea8896a461feeb3",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/config/app_router.dart": {
+    "mtime": 1798308953.931067,
+    "seen": 1798309163.4137878,
+    "ast_hash": "a8a97a28fbd29298f18d8b06d3cf951c",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/network/api_client.dart": {
+    "mtime": 1798308953.8880737,
+    "seen": 1798309163.4138787,
+    "ast_hash": "de00c3b47d76f40de7ad184733c10e4b",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/storage/local_database.dart": {
+    "mtime": 1798308953.9032028,
+    "seen": 1798309163.4138803,
+    "ast_hash": "cb9aec7c9ccbb300781c8da9d19c74e6",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/storage/sync_service.dart": {
+    "mtime": 1798308953.917212,
+    "seen": 1798309163.4138818,
+    "ast_hash": "b60b905c8936083dae08fb3d8b09eddf",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/theme/app_spacing.dart": {
+    "mtime": 1798308953.8356352,
+    "seen": 1798309163.4138834,
+    "ast_hash": "e77473d68bc9c815553e15362be2922e",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/theme/app_theme.dart": {
+    "mtime": 1798308953.871867,
+    "seen": 1798309163.4138846,
+    "ast_hash": "9d497d716dcd8b62ef61ff975eacbcf3",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/theme/app_typography.dart": {
+    "mtime": 1798308953.8506367,
+    "seen": 1798309163.4138863,
+    "ast_hash": "e5e39db58dc0880733d4fd50e9118d6b",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/assistant/ai_nutrition_assistant_screen.dart": {
+    "mtime": 1798526095.2249925,
+    "seen": 1798526123.1736853,
+    "ast_hash": "98788035f4de8410799e39cba51fca3e",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/authentication/login_screen.dart": {
+    "mtime": 1798309026.6374536,
+    "seen": 1798309163.4138887,
+    "ast_hash": "9877a15d9102e4f36a5256156ef02070",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/authentication/register_screen.dart": {
+    "mtime": 1798309026.6544487,
+    "seen": 1798309163.4138901,
+    "ast_hash": "d2d02dcc210de5c9497e361669a88bea",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/barcode/barcode_scanner_screen.dart": {
+    "mtime": 1798526095.0324974,
+    "seen": 1798526123.173878,
+    "ast_hash": "ac450660cb023065006ffc82d404a1c7",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/camera/ai_camera_scanner_screen.dart": {
+    "mtime": 1798350659.3558555,
+    "seen": 1798350741.1076612,
+    "ast_hash": "8386509821e0eb2b24c562b5c19a16cf",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/camera/gallery_selection_screen.dart": {
+    "mtime": 1798309026.7531724,
+    "seen": 1798309163.413894,
+    "ast_hash": "0626f2ff5dfe4e72f270a7ef92798b71",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/camera/image_editor_screen.dart": {
+    "mtime": 1798309026.776951,
+    "seen": 1798309163.4138951,
+    "ast_hash": "eb6909c12c45c423a405a6b3c0404c07",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/dashboard/home_dashboard_screen.dart": {
+    "mtime": 1798525516.8484223,
+    "seen": 1798525551.9484303,
+    "ast_hash": "11ac1c1cb583f9207e157ba93f827161",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/favorites/favorite_foods_screen.dart": {
+    "mtime": 1798309063.921592,
+    "seen": 1798309163.4138975,
+    "ast_hash": "5d2e6a426d712533763ed934da8b7cb9",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/ai_clarification_screen.dart": {
+    "mtime": 1798309045.607697,
+    "seen": 1798309163.4138987,
+    "ast_hash": "f2fbd6d93db88b0a8473457d2fd7b995",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/food_detail_screen.dart": {
+    "mtime": 1798309045.5681427,
+    "seen": 1798309163.4138997,
+    "ast_hash": "b2462864f51415174bad8178ac6ff639",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/food_detection_result_screen.dart": {
+    "mtime": 1798309130.6974862,
+    "seen": 1798309163.4139013,
+    "ast_hash": "36c5d078783f5ba1e9f8467ff1c5a414",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/meal_confirmation_screen.dart": {
+    "mtime": 1798309045.6402187,
+    "seen": 1798309163.4139023,
+    "ast_hash": "bde87b3df57f71bf78050d5aa16b4b14",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/nutrition_summary_screen.dart": {
+    "mtime": 1798309045.6247199,
+    "seen": 1798309163.4139037,
+    "ast_hash": "1e487e9e76299e2509c5baac56395e00",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_analysis/portion_adjustment_screen.dart": {
+    "mtime": 1798350659.5942614,
+    "seen": 1798350741.108483,
+    "ast_hash": "cd6dc612462c7b8a458b193543c1e14d",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_scanner/ai_processing_screen.dart": {
+    "mtime": 1798309026.7930293,
+    "seen": 1798309163.413906,
+    "ast_hash": "96aa67fe844584e92385d29d1de25c07",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/food_scanner/before_after_scanner_screen.dart": {
+    "mtime": 1798309063.942145,
+    "seen": 1798309163.4139073,
+    "ast_hash": "81c9c6fe89b0ab463272bc5e7c5c3d77",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/meal_diary/daily_food_diary_screen.dart": {
+    "mtime": 1798526095.1488178,
+    "seen": 1798526123.1750991,
+    "ast_hash": "e9d5fa12a8aa64870d0f2ee366a83d5a",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/meal_diary/meal_calendar_screen.dart": {
+    "mtime": 1798309045.6740046,
+    "seen": 1798309163.4139094,
+    "ast_hash": "21506bbaee894bd5df7462e720be3cd1",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/meal_diary/water_tracking_screen.dart": {
+    "mtime": 1798309064.008962,
+    "seen": 1798309163.4139109,
+    "ast_hash": "9c1481f1a9e6e94775e49f8129e547e5",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/nutrition/food_search_screen.dart": {
+    "mtime": 1798525516.7712245,
+    "seen": 1798525551.9496145,
+    "ast_hash": "63ab746c6ca6bbc813d720b4b254ce57",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/nutrition_ocr/nutrition_label_ocr_screen.dart": {
+    "mtime": 1798526095.098763,
+    "seen": 1798526123.1753829,
+    "ast_hash": "f85d88008ca805eba2783774f37d0a41",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/onboarding/onboarding_screen.dart": {
+    "mtime": 1798350659.4350965,
+    "seen": 1798350741.1089404,
+    "ast_hash": "0cb95d9e0784872cf38b52e15b1fb551",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/onboarding/splash_screen.dart": {
+    "mtime": 1798309026.603441,
+    "seen": 1798309163.4139154,
+    "ast_hash": "26d78b409bd4f79243270308c834dbdf",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/profile/nutrition_preferences_screen.dart": {
+    "mtime": 1798309026.6917725,
+    "seen": 1798309163.4139166,
+    "ast_hash": "03d709c7781ec02aafd07953c515c59d",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/profile/personal_info_screen.dart": {
+    "mtime": 1798309026.6757715,
+    "seen": 1798309163.413918,
+    "ast_hash": "7df2cab96d329a80b8a92cb7700e3847",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/profile/personal_profile_screen.dart": {
+    "mtime": 1798309064.044742,
+    "seen": 1798309163.413919,
+    "ast_hash": "ab03ae9e4ce8f7a06d0f6e681dc2378d",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/recipes/recipe_analyzer_screen.dart": {
+    "mtime": 1798526176.5923052,
+    "seen": 1798526192.87942,
+    "ast_hash": "01be9df7f94a8d605cfcc591263b6626",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/settings/data_export_account_screen.dart": {
+    "mtime": 1798526153.9880452,
+    "seen": 1798526192.8794224,
+    "ast_hash": "4d52268c830f0245ec6e7b12d094484e",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/settings/privacy_settings_screen.dart": {
+    "mtime": 1798309064.060969,
+    "seen": 1798309163.413923,
+    "ast_hash": "8b98e24f4c1bdca8ecb5f9c1ef8b29db",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/statistics/monthly_statistics_screen.dart": {
+    "mtime": 1798309063.9913003,
+    "seen": 1798309163.4139261,
+    "ast_hash": "f2c9cb36257835e70cb0f49f79a1da99",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/features/statistics/weekly_statistics_screen.dart": {
+    "mtime": 1798526095.1858773,
+    "seen": 1798526123.17621,
+    "ast_hash": "2ac393eda3348f258574d92d16758a37",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/calorie_progress_ring.dart": {
+    "mtime": 1798308979.1959362,
+    "seen": 1798309163.4139302,
+    "ast_hash": "a68b899e89cf5caf68ce86ce2a9765a4",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/camera_capture_button.dart": {
+    "mtime": 1798308979.343814,
+    "seen": 1798309163.4139316,
+    "ast_hash": "4bb6dbf9e6219e2c798dd715dddaad70",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/confidence_indicator.dart": {
+    "mtime": 1798308979.2994177,
+    "seen": 1798309163.413933,
+    "ast_hash": "4305597da4bd1f1e6744e2221ca04b41",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/confirmation_bottom_sheet.dart": {
+    "mtime": 1798308997.2054062,
+    "seen": 1798309163.413934,
+    "ast_hash": "d061b38719ac3726c731c16ceeb75199",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/date_selector.dart": {
+    "mtime": 1798308997.1559613,
+    "seen": 1798309163.4139354,
+    "ast_hash": "595d91081b933c957793853517186225",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/empty_state.dart": {
+    "mtime": 1798308997.1715581,
+    "seen": 1798309163.4139364,
+    "ast_hash": "5ad628fc81c5d02b73e5d1046008ea9a",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/error_message.dart": {
+    "mtime": 1798308997.2270849,
+    "seen": 1798309163.4139383,
+    "ast_hash": "7c5fb4247d3de0936b04d339181dd196",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/food_detection_overlay.dart": {
+    "mtime": 1798308979.2626095,
+    "seen": 1798309163.4139392,
+    "ast_hash": "bd0fc2f68b03127a98f4e1a1c6541f5d",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/food_item_card.dart": {
+    "mtime": 1798308979.2487175,
+    "seen": 1798309163.4139404,
+    "ast_hash": "870b5ab3ac703a2275902c8a134547ea",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/food_search_input.dart": {
+    "mtime": 1798308997.1255674,
+    "seen": 1798309163.4139419,
+    "ast_hash": "5dfa7813a0cd2b317c6e1cf846feeffb",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/loading_skeleton.dart": {
+    "mtime": 1798308997.1861567,
+    "seen": 1798309163.413943,
+    "ast_hash": "a71d14491d9670cf7a8475ba7810a9dd",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/macro_nutrient_card.dart": {
+    "mtime": 1798308979.215129,
+    "seen": 1798309163.413944,
+    "ast_hash": "93ad9f3b7e9624f1c5b2623daf967912",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/main_bottom_nav_bar.dart": {
+    "mtime": 1798308997.2593958,
+    "seen": 1798309163.4139454,
+    "ast_hash": "46671d05fe0b06f4aae44a79c763f91a",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/meal_card.dart": {
+    "mtime": 1798308979.2336297,
+    "seen": 1798309163.4139466,
+    "ast_hash": "422cfe9c0073c3c08e9d8273b360c0e7",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/meal_timeline.dart": {
+    "mtime": 1798308997.1398325,
+    "seen": 1798309163.4139478,
+    "ast_hash": "1a347f4328952425d5c003e9ab735e38",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/nutrition_source_badge.dart": {
+    "mtime": 1798308997.2427049,
+    "seen": 1798309163.413949,
+    "ast_hash": "3f17913786dbce961dd20bf533a617b7",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/nutrition_summary_card.dart": {
+    "mtime": 1798308979.3144178,
+    "seen": 1798309163.4139502,
+    "ast_hash": "56742a2d5e7b486fa7041fe66e1c0a53",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/portion_selector.dart": {
+    "mtime": 1798308979.2792137,
+    "seen": 1798309163.4139512,
+    "ast_hash": "821c7b72bbc725a813f1af5eaa8ae962",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/shared/widgets/weekly_nutrition_chart.dart": {
+    "mtime": 1798308979.3289511,
+    "seen": 1798309163.4139526,
+    "ast_hash": "aa0c954ae1efedb21c5676a1838292aa",
+    "semantic_hash": ""
+  },
+  "backend/app/core/auth.py": {
+    "mtime": 1798308767.105698,
+    "seen": 1798309163.414506,
+    "ast_hash": "2d9ef0d7258f5fd1e4d2199555a9ec1e",
+    "semantic_hash": ""
+  },
+  "backend/app/data/vietnamese_foods_seed.json": {
+    "mtime": 1798464389.447083,
+    "seen": 1798465331.003926,
+    "ast_hash": "48773717d3eb2d758dc26b5bbe87404f",
+    "semantic_hash": ""
+  },
+  "backend/app/repositories/sqlite_store.py": {
+    "mtime": 1798355237.1231272,
+    "seen": 1798355282.5401006,
+    "ast_hash": "30cb8991e25746b0285a29bb2c86bbd6",
+    "semantic_hash": ""
+  },
+  "backend/app/services/barcode_service.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.4156427,
+    "ast_hash": "c545c57100ca0a8688687d5996ab2aff",
+    "semantic_hash": ""
+  },
+  "backend/app/services/before_after.py": {
+    "mtime": 1798308850.598387,
+    "seen": 1798309163.4156444,
+    "ast_hash": "deded6f88c1e4f5d0ab65b74eb67ed52",
+    "semantic_hash": ""
+  },
+  "backend/app/services/clarification_engine.py": {
+    "mtime": 1798464225.6938505,
+    "seen": 1798464366.769296,
+    "ast_hash": "efd566e0a8d70849c641b6a438ffba72",
+    "semantic_hash": ""
+  },
+  "backend/app/services/external_nutrition.py": {
+    "mtime": 1798308815.2651925,
+    "seen": 1798309163.4156473,
+    "ast_hash": "db17b00020e77758082177f20695f450",
+    "semantic_hash": ""
+  },
+  "backend/app/services/image_quality.py": {
+    "mtime": 1798351752.2250204,
+    "seen": 1798351784.980171,
+    "ast_hash": "d3f2198370f0221baae5516c5d6207e7",
+    "semantic_hash": ""
+  },
+  "backend/app/services/nutrition_assistant.py": {
+    "mtime": 1798350586.1709154,
+    "seen": 1798350741.1141286,
+    "ast_hash": "0561d541db4f2c502cbe89ba4eaa7cfd",
+    "semantic_hash": ""
+  },
+  "backend/app/services/nutrition_matcher.py": {
+    "mtime": 1798355320.0332496,
+    "seen": 1798392122.8521376,
+    "ast_hash": "ce852103ee7df24cedf0a3958aa967b8",
+    "semantic_hash": ""
+  },
+  "backend/app/services/ocr_parser.py": {
+    "mtime": 1798309134.7721286,
+    "seen": 1798309163.415654,
+    "ast_hash": "1e1bd34d24442ccca0d9100b25b54b7d",
+    "semantic_hash": ""
+  },
+  "backend/app/services/personal_memory.py": {
+    "mtime": 1798308850.6233592,
+    "seen": 1798309163.415655,
+    "ast_hash": "2c12798ff3fbdd0ee0a951be572982c6",
+    "semantic_hash": ""
+  },
+  "backend/app/services/portion_estimator.py": {
+    "mtime": 1798464198.3820815,
+    "seen": 1798464366.7701435,
+    "ast_hash": "a8204482d05b2ed8e11402f20c37e716",
+    "semantic_hash": ""
+  },
+  "backend/app/services/vietnamese_search.py": {
+    "mtime": 1798463576.5688508,
+    "seen": 1798464366.7701457,
+    "ast_hash": "071ab91b41784402e33183cb416609f6",
+    "semantic_hash": ""
+  },
+  "backend/app/services/vlm_providers.py": {
+    "mtime": 1798391777.9705565,
+    "seen": 1798392122.8523288,
+    "ast_hash": "9fdb195460f74f41a1e57d4916a73d6d",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_ai_research.py": {
+    "mtime": 1798309134.7821946,
+    "seen": 1798309163.415839,
+    "ast_hash": "dccd540566117bf6036dd5df99da68ad",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_auth_and_privacy.py": {
+    "mtime": 1798309106.260059,
+    "seen": 1798309163.4158406,
+    "ast_hash": "a32dffd98aba3cb2b30fc21d6c535da1",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_meals_stats_personalization.py": {
+    "mtime": 1798309134.7814007,
+    "seen": 1798309163.4158435,
+    "ast_hash": "8097be20c1dee22dca353ef2e6fb138b",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_nutrition_and_foods.py": {
+    "mtime": 1798309134.7814007,
+    "seen": 1798309163.4158454,
+    "ast_hash": "330c7f229bbda3771f92736239ddc5b3",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_ocr_and_barcode.py": {
+    "mtime": 1798309106.3237028,
+    "seen": 1798309163.4158466,
+    "ast_hash": "d6a7768aa0db3cd73ac9fd034773b576",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_rls_and_security_audit.py": {
+    "mtime": 1798350714.46015,
+    "seen": 1798350741.1154423,
+    "ast_hash": "3f49e291882917965ba8abcaf11f213d",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_scans_portion_clarify.py": {
+    "mtime": 1798309134.7814007,
+    "seen": 1798309163.4158492,
+    "ast_hash": "5e8d375196cd8b47b3a330198e60a4db",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/providers/app_providers.dart": {
+    "mtime": 1798350659.3224099,
+    "seen": 1798350741.1069164,
+    "ast_hash": "c18c4b089ab9696f592c278500ddfbe0",
+    "semantic_hash": ""
+  },
+  "backend/app/middleware/rate_limit.py": {
+    "mtime": 1798350598.935486,
+    "seen": 1798350741.1129491,
+    "ast_hash": "e79207355c6043f79b4e861f906b7aad",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_audit_fixes.py": {
+    "mtime": 1798353066.91458,
+    "seen": 1798353194.3942916,
+    "ast_hash": "516e2a1b5db93f0b5b939e662097f86f",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-002-Phases-02-to-12.md": {
+    "mtime": 1798309189.3925967,
+    "seen": 1798350741.1208708,
+    "ast_hash": "1904a496f36fb1d84b577b0a6470c065",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-003-Audit-And-Fixes.md": {
+    "mtime": 1798350727.1760406,
+    "seen": 1798350741.1208727,
+    "ast_hash": "857bfd69201dd3aa91ee1f70fd2acd08",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/benchmark_runner.py": {
+    "mtime": 1798351715.1226034,
+    "seen": 1798351784.965114,
+    "ast_hash": "b29a3f3dec18b1d9e8ef5b5c87952743",
+    "semantic_hash": ""
+  },
+  "apps/admin/app.js": {
+    "mtime": 1798379143.47125,
+    "seen": 1798392122.8396993,
+    "ast_hash": "dcdad9905db61a5b32f02ee440a57de9",
+    "semantic_hash": ""
+  },
+  "apps/admin/styles.css": {
+    "mtime": 1798351715.0268393,
+    "seen": 1798351784.9660087,
+    "ast_hash": "2b02bdb396c43ea8cf6a8382a5f87a37",
+    "semantic_hash": ""
+  },
+  "backend/app/api/v1/admin.py": {
+    "mtime": 1798351645.2952912,
+    "seen": 1798351784.9762847,
+    "ast_hash": "9dc30eea081ce80d222e3fab0c610c54",
+    "semantic_hash": ""
+  },
+  "backend/app/middleware/security_headers.py": {
+    "mtime": 1798351645.2616134,
+    "seen": 1798351784.9781451,
+    "ast_hash": "cc20384a28f7fd76501a1b52f60ab13a",
+    "semantic_hash": ""
+  },
+  "backend/app/services/daily_insights.py": {
+    "mtime": 1798351752.2245202,
+    "seen": 1798351784.9800181,
+    "ast_hash": "b534da433cb0f56f32fd937f17c13166",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_upgrades.py": {
+    "mtime": 1798351766.5012438,
+    "seen": 1798351784.9836497,
+    "ast_hash": "5364502a38788de60d83222e0d70d328",
+    "semantic_hash": ""
+  },
+  "datasets/validation/validate_manifest.py": {
+    "mtime": 1798351715.1563544,
+    "seen": 1798351784.9836555,
+    "ast_hash": "d39cee1ae0190f1432aa2b60cada4e34",
+    "semantic_hash": ""
+  },
+  "apps/admin/index.html": {
+    "mtime": 1798351714.9841213,
+    "seen": 1798351784.985376,
+    "ast_hash": "04a4e7b23ecb27fcb04b1e3a9006e0f0",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_discrepancy_and_samples.py": {
+    "mtime": 1798353122.5767283,
+    "seen": 1798353194.3943822,
+    "ast_hash": "7df700eecae2ff0cf80bc924dc0365cb",
+    "semantic_hash": ""
+  },
+  "scripts/run_food_demo.py": {
+    "mtime": 1798353154.4731872,
+    "seen": 1798353194.3952904,
+    "ast_hash": "19a08c9257ab7dea4d588b253f4e628f",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-004-Upgrades.md": {
+    "mtime": 1798351786.1678078,
+    "seen": 1798353194.4021573,
+    "ast_hash": "16af3c3b1edf209d68a9d08e201a4350",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-005-Food-Discrepancy-Test.md": {
+    "mtime": 1798353187.4081166,
+    "seen": 1798353194.4021597,
+    "ast_hash": "830ee5ee36a05baa8d9c84eaead12108",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_vlm_pipeline_upgrade.py": {
+    "mtime": 1798354544.606294,
+    "seen": 1798354581.5452828,
+    "ast_hash": "956eff5dcb468740a8f5ef0d62cd8224",
+    "semantic_hash": ""
+  },
+  "scripts/audit_models_and_nutrition.py": {
+    "mtime": 1798354544.588869,
+    "seen": 1798354581.5454617,
+    "ast_hash": "5fcbea3e19287b2c8eb35422dd5de003",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_vietnamese_catalog_112.py": {
+    "mtime": 1798354755.445865,
+    "seen": 1798354771.0957732,
+    "ast_hash": "bfde420836e098a659308bd153508832",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-006-Model-Audit-And-Pipeline-Upgrade.md": {
+    "mtime": 1798354599.9670181,
+    "seen": 1798354771.1030626,
+    "ast_hash": "e6af9064e520fa918c4a9a663f149708",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_catalog_deep_134.py": {
+    "mtime": 1798355320.0833852,
+    "seen": 1798392122.8528466,
+    "ast_hash": "d80082d598b24243f4312b84ba647d6a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-007-Catalog-112-Foods.md": {
+    "mtime": 1798354795.3170793,
+    "seen": 1798355282.550139,
+    "ast_hash": "c02888144adb7a620a3a3872905cdf45",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/hf_viet_food_benchmark.json": {
+    "mtime": 1798391972.8055596,
+    "seen": 1798392122.8389804,
+    "ast_hash": "31c609963d93b6f6e678abad80c0bb31",
+    "semantic_hash": ""
+  },
+  "ai/inference/hf_food_classifier.py": {
+    "mtime": 1798391907.0520566,
+    "seen": 1798392122.8391967,
+    "ast_hash": "e8fab6a54744736a6d19b4255a5ab572",
+    "semantic_hash": ""
+  },
+  "backend/app/data/hf_viet_label_map.json": {
+    "mtime": 1798391796.3888218,
+    "seen": 1798392122.850065,
+    "ast_hash": "92f64409963b68483de7d66d111c4d8c",
+    "semantic_hash": ""
+  },
+  "backend/app/services/hf_provider.py": {
+    "mtime": 1798391907.0489562,
+    "seen": 1798392122.8518481,
+    "ast_hash": "208d25b61bef28eaabe5a16ed92c8ed4",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_hf_provider.py": {
+    "mtime": 1798464436.600313,
+    "seen": 1798465331.0073922,
+    "ast_hash": "e1b610e0c1c4372138bc099484e9dc39",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/build_worker.py": {
+    "mtime": 1798464290.0441191,
+    "seen": 1798464366.7722154,
+    "ast_hash": "183535e315a2189dff8299c3bcd930cc",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/worker.js": {
+    "mtime": 1798526808.1220782,
+    "seen": 1798526876.7846286,
+    "ast_hash": "ca27edd3aa68ad2c082fb2b15d43b5ee",
+    "semantic_hash": ""
+  },
+  "render.yaml": {
+    "mtime": 1798379153.2257297,
+    "seen": 1798392122.8541563,
+    "ast_hash": "0f55d46a66b580ec73b60ad22b828dd1",
+    "semantic_hash": ""
+  },
+  "scripts/verify_cloudflare_preview.py": {
+    "mtime": 1798391257.102253,
+    "seen": 1798392122.854491,
+    "ast_hash": "2471b72ea4f48b342d2335c61dbb7872",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/assets/index.html": {
+    "mtime": 1798527411.268557,
+    "seen": 1798527477.006604,
+    "ast_hash": "42247a48afbf5d1bae3f3ff65b468ece",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/mobile_app.html": {
+    "mtime": 1798390898.57636,
+    "seen": 1798392122.8561945,
+    "ast_hash": "4aa3d827ceca1ee1df2f0d9ae295ffb3",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-008-Deep-Catalog-134-And-Bugfixes.md": {
+    "mtime": 1798355371.0705557,
+    "seen": 1798392122.863814,
+    "ast_hash": "98754cf243ec308a5fd73e4749b9e5fe",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-009-Mobile-App-v3-Upgrade.md": {
+    "mtime": 1798391467.8186846,
+    "seen": 1798392122.8638177,
+    "ast_hash": "ec997ab4139a7a3afa5bd37a3d1fa643",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-010-HuggingFace-ViT-And-150-Foods.md": {
+    "mtime": 1798392164.6956737,
+    "seen": 1798392836.7797396,
+    "ast_hash": "0a47b4bfc052804c4aa97f7f18102675",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/assets/samples/com_ga_tra_sua.svg": {
+    "mtime": 1798388014.4244409,
+    "seen": 1798392122.8646314,
+    "ast_hash": "982460eca4ca38f13424576fc14c2c87",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/assets/samples/com_tam_suon_trung.svg": {
+    "mtime": 1798388014.4238532,
+    "seen": 1798392122.8646355,
+    "ast_hash": "47cc0611f20c6cfcfcf7809b6836b358",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/assets/samples/mi_quang.svg": {
+    "mtime": 1798388014.4228504,
+    "seen": 1798392122.864638,
+    "ast_hash": "ded17552dd5fd71c83c502687ba51090",
+    "semantic_hash": ""
+  },
+  "deploy/cloudflare/assets/samples/pho_bo.svg": {
+    "mtime": 1798388014.4238532,
+    "seen": 1798392122.8646407,
+    "ast_hash": "1782b60fa56ef6c033900c225645adb5",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/multi_model_benchmark.json": {
+    "mtime": 1798392530.604715,
+    "seen": 1798392836.7594926,
+    "ast_hash": "b2e92cb4f8d7aee948a0b2b1f780b7d1",
+    "semantic_hash": ""
+  },
+  "ai/inference/multi_model_benchmark.py": {
+    "mtime": 1798392288.0745265,
+    "seen": 1798392836.7597501,
+    "ast_hash": "cf8a187062621bb8b8a9be6bfe416715",
+    "semantic_hash": ""
+  },
+  "backend/app/services/hybrid_router.py": {
+    "mtime": 1798464359.0812495,
+    "seen": 1798464366.7695725,
+    "ast_hash": "72000faab5fcef3ef0386ae572ccfbaa",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_hybrid_router.py": {
+    "mtime": 1798392251.4901576,
+    "seen": 1798392836.771232,
+    "ast_hash": "9339f0d3f92f08c5db496764c54d92f6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-011-Multi-Model-AI-Lab-v5.md": {
+    "mtime": 1798392831.276006,
+    "seen": 1798392836.779742,
+    "ast_hash": "d563dd0ca17f4974677d3084f3ad5778",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/depth_benchmark.json": {
+    "mtime": 1798461396.6049275,
+    "seen": 1798461667.3551314,
+    "ast_hash": "c2898eee0be39e5bd03f5688bcf81728",
+    "semantic_hash": ""
+  },
+  "ai/inference/depth_estimation_benchmark.py": {
+    "mtime": 1798461601.5439572,
+    "seen": 1798461667.3556454,
+    "ast_hash": "356262acfb8f01d642bac29fc5aa8d55",
+    "semantic_hash": ""
+  },
+  "deploy/vercel/build_vercel.py": {
+    "mtime": 1798527362.557462,
+    "seen": 1798527477.0028305,
+    "ast_hash": "787469093ed93d5c682b589eef646d6c",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-012-Vercel-DepthV2-v6.md": {
+    "mtime": 1798461650.2995224,
+    "seen": 1798461667.379498,
+    "ast_hash": "eb08461c77f9bc0e6dad6b1d7ec598a3",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/batch_10_photos_benchmark.json": {
+    "mtime": 1798463698.534994,
+    "seen": 1798464366.7581005,
+    "ast_hash": "8aa2596fcc059836f9fbb016aaf48989",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/dino_scoped_comparison.json": {
+    "mtime": 1798464303.3038633,
+    "seen": 1798464366.7582884,
+    "ast_hash": "d2808c6813e332561977c624a4011fd4",
+    "semantic_hash": ""
+  },
+  "ai/inference/batch_10_photos_benchmark.py": {
+    "mtime": 1798463533.0529056,
+    "seen": 1798464366.758648,
+    "ast_hash": "73b54332ddc24d0742323f68a3650bbf",
+    "semantic_hash": ""
+  },
+  "ai/inference/dino_scoped_verify.py": {
+    "mtime": 1798464258.4953299,
+    "seen": 1798464366.7587426,
+    "ast_hash": "f14e918222489b812459a42751210b3a",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_v7_upgrades.py": {
+    "mtime": 1798464225.7434733,
+    "seen": 1798464366.771931,
+    "ast_hash": "8b3fdfde2df3ba58c33ea45b6e33f0fe",
+    "semantic_hash": ""
+  },
+  "scripts/audit_all_150_foods.py": {
+    "mtime": 1798461935.5258675,
+    "seen": 1798464366.7724035,
+    "ast_hash": "6d5c295580cea4c9733bc050a1f13147",
+    "semantic_hash": ""
+  },
+  "scripts/expand_catalog_170.py": {
+    "mtime": 1798464436.7241156,
+    "seen": 1798465331.008894,
+    "ast_hash": "4dc783e340c5d6c3c45d79aa0eea5f93",
+    "semantic_hash": ""
+  },
+  "scripts/food_audit_report.json": {
+    "mtime": 1798464412.565137,
+    "seen": 1798465331.0088966,
+    "ast_hash": "ad633ddecbfbcad1071e6abec93128dc",
+    "semantic_hash": ""
+  },
+  "scripts/stress_test_regional_dishes.py": {
+    "mtime": 1798463496.9199958,
+    "seen": 1798464366.7725985,
+    "ast_hash": "f33939ce7c6f6078521ceb37586d01ec",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-013-Catalog-170-PieceCount-v7.md": {
+    "mtime": 1798464351.1732707,
+    "seen": 1798464366.7825937,
+    "ast_hash": "de718dbc22346ed69356643b2302ad14",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/depth_10_photos.json": {
+    "mtime": 1798465115.382979,
+    "seen": 1798465330.9940023,
+    "ast_hash": "21e2ef51db25fbc27c3c356e35ab9f9f",
+    "semantic_hash": ""
+  },
+  "ai/inference/generate_all_10_webps_and_depths.py": {
+    "mtime": 1798465095.6974573,
+    "seen": 1798465330.9949877,
+    "ast_hash": "e17798e7cfcf6c3b24576b63b869b126",
+    "semantic_hash": ""
+  },
+  "backend/app/services/barcode_lookup.py": {
+    "mtime": 1798465155.9289036,
+    "seen": 1798465331.0051587,
+    "ast_hash": "f85e21807f457693a8e32b57da8b99f7",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_barcode_lookup.py": {
+    "mtime": 1798465326.4352133,
+    "seen": 1798465331.0071268,
+    "ast_hash": "fbe0ea0523cc8b416f4952872520b758",
+    "semantic_hash": ""
+  },
+  "ai/evaluation/holdout_6_images_report.json": {
+    "mtime": 1798465708.83928,
+    "seen": 1798466338.4486902,
+    "ast_hash": "91c522abfd9d363fe8b91f7588820bd7",
+    "semantic_hash": ""
+  },
+  "ai/inference/holdout_accuracy_test.py": {
+    "mtime": 1798465670.4777207,
+    "seen": 1798466338.4494717,
+    "ast_hash": "f7c9b82562f04dd7794482bf686d6e39",
+    "semantic_hash": ""
+  },
+  "scripts/test_holdout_data_edges.py": {
+    "mtime": 1798465637.2734077,
+    "seen": 1798466338.4643652,
+    "ast_hash": "78524d6aecf626c05059bbaec1c0ca37",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-014-Barcode-10Photos-v8.md": {
+    "mtime": 1798465345.6239471,
+    "seen": 1798466338.4727347,
+    "ast_hash": "27ac321ac380f41ac939558c30a0c487",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_ocr_before_after_v10.py": {
+    "mtime": 1798472061.1084523,
+    "seen": 1798472372.4986212,
+    "ast_hash": "feb4a58983dba01bbffe0e006db4877a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-015-RecipeBuilder-Holdout-v9.md": {
+    "mtime": 1798466339.632267,
+    "seen": 1798472036.0195706,
+    "ast_hash": "a9653fbff0c1e5a80d4dc90d4f8f615a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-016-BeforeAfter-OCR-v10.md": {
+    "mtime": 1798472075.113505,
+    "seen": 1798472372.509326,
+    "ast_hash": "f616c8c645225efda848b8c7223e5daa",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-017-WeightTracker-Assistant-v1.1.md": {
+    "mtime": 1798472384.6210482,
+    "seen": 1798472753.639536,
+    "ast_hash": "aa594847e0422ad56e4a8246752a2601",
+    "semantic_hash": ""
+  },
+  ".github/workflows/build_flutter_apk.yml": {
+    "mtime": 1798473036.6846335,
+    "seen": 1798473283.6155787,
+    "ast_hash": "e57c1024f0687c412233d4d2e8a0dae0",
+    "semantic_hash": ""
+  },
+  "deploy/android/build-apk.yml": {
+    "mtime": 1798473099.8753085,
+    "seen": 1798473283.630536,
+    "ast_hash": "1089fe052f8f386c0c38a6bccf5b2458",
+    "semantic_hash": ""
+  },
+  "scripts/generate_app_icons.py": {
+    "mtime": 1798472976.2037952,
+    "seen": 1798473283.6311219,
+    "ast_hash": "bb06afa55a12909710786ffb2f458e59",
+    "semantic_hash": ""
+  },
+  "deploy/android/README.md": {
+    "mtime": 1798473036.7126594,
+    "seen": 1798473283.6327832,
+    "ast_hash": "4c0daf79a46974a54779cbed58ef5792",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-018-Reports-Micros-Reminders-v1.2.md": {
+    "mtime": 1798472825.9074562,
+    "seen": 1798473283.639205,
+    "ast_hash": "4abfef38195d00d6b4e360e81ec8bed6",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-019-Android-APK-AAB-v1.3.md": {
+    "mtime": 1798473267.2079663,
+    "seen": 1798473283.639207,
+    "ast_hash": "9a34113ad0c092e4b56d7df4063531ad",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_pwa_android_release.py": {
+    "mtime": 1798478318.7722266,
+    "seen": 1798478389.0929477,
+    "ast_hash": "76de60475b66c1897f4b6d307a6e64c7",
+    "semantic_hash": ""
+  },
+  "scripts/generate_feature_graphic.py": {
+    "mtime": 1798478610.3105557,
+    "seen": 1798478894.2717264,
+    "ast_hash": "a6f5f0ee507f0b5128d9a125aff7d183",
+    "semantic_hash": ""
+  },
+  "deploy/android/play_store_assets/PLAY_STORE_LISTING.md": {
+    "mtime": 1798478875.335827,
+    "seen": 1798478894.2736166,
+    "ast_hash": "b004d7472237a54f5f1ebdfda692b67e",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-020-Privacy-Onboarding-Duplicate-v1.4.md": {
+    "mtime": 1798478414.4587023,
+    "seen": 1798478894.2810712,
+    "ast_hash": "2258f618210beede267d233c7bf0fb5f",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-021-CHPlay-Package-FullAudit-v1.5.md": {
+    "mtime": 1798478875.386717,
+    "seen": 1798478894.2810729,
+    "ast_hash": "293d0003dec2ac55c034e8481ad6bb33",
+    "semantic_hash": ""
+  },
+  "scripts/audit_repo_and_ai_footprint.py": {
+    "mtime": 1798519868.837935,
+    "seen": 1798519931.653517,
+    "ast_hash": "541906d31bbec8ff3fca01d89566155f",
+    "semantic_hash": ""
+  },
+  "apps/mobile/assets/data/vietnamese_foods_seed.json": {
+    "mtime": 1798464389.447083,
+    "seen": 1798525551.946365,
+    "ast_hash": "48773717d3eb2d758dc26b5bbe87404f",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/storage/local_meal_store.dart": {
+    "mtime": 1798526153.903382,
+    "seen": 1798526192.876348,
+    "ast_hash": "058d09e8f87ac4ffe354ccd1a1f47d08",
+    "semantic_hash": ""
+  },
+  "apps/mobile/lib/core/storage/offline_food_catalog.dart": {
+    "mtime": 1798525491.432274,
+    "seen": 1798525551.9468837,
+    "ast_hash": "f78143be588ad09fb1381d6bc2f12196",
+    "semantic_hash": ""
+  },
+  "scripts/build_native_flutter_apk.ps1": {
+    "mtime": 1798526095.2842033,
+    "seen": 1798526123.1855597,
+    "ast_hash": "86dfd0bfdc2d3fc23426bf2cd5de31e4",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-022-OfflineEngine-LiveCam-DayPlan-v1.6.md": {
+    "mtime": 1798519946.7554111,
+    "seen": 1798525551.972452,
+    "ast_hash": "b5f96bb877b8cabef56c0bfaca050d49",
+    "semantic_hash": ""
+  },
+  "scripts/audit_flutter_pre_apk.py": {
+    "mtime": 1798526019.0265732,
+    "seen": 1798526123.1853855,
+    "ast_hash": "10dc1590aa3451b5ef2b6822049f3621",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-023-Native-Flutter-Offline-Bundle.md": {
+    "mtime": 1798525555.4950655,
+    "seen": 1798526123.19561,
+    "ast_hash": "c45fa72ba0d8a69b3aae11193619fd4a",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-024-Pre-APK-Deep-Audit.md": {
+    "mtime": 1798526201.8566568,
+    "seen": 1798526876.7984982,
+    "ast_hash": "53c8439a7ab69e48c0f1f734a22ec5cc",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-025-PhoneRootCauseFix-ONNX-NetworkFirst-v2.0.md": {
+    "mtime": 1798526880.9436681,
+    "seen": 1798527477.0157394,
+    "ast_hash": "47698833c954a6a2dc9d694f26371f84",
+    "semantic_hash": ""
+  }
+}

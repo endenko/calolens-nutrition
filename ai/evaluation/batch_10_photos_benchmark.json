@@ -1,0 +1,735 @@
+{
+  "images_count": 10,
+  "images": [
+    "banh_mi_caphe.jpg",
+    "banh_xeo.jpg",
+    "bun_bo_hue.jpg",
+    "bun_dau_mam_tom.jpg",
+    "com_ga_tra_sua.jpg",
+    "com_tam_suon_trung.jpg",
+    "goi_cuon.jpg",
+    "mi_quang.jpg",
+    "pho_bo.jpg",
+    "trai_cay_nhiet_doi.jpg"
+  ],
+  "per_image": {
+    "banh_mi_caphe.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_banh_mi_thit",
+        "note": "Bánh mì + Cà phê sữa đá (multi-item!)"
+      },
+      "vn_vit": {
+        "latency_ms": 1935.8,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Banh mi",
+            "name_vi": "Bánh mì thịt",
+            "food_id": "vn_banh_mi_thit",
+            "prob": 0.9989
+          },
+          {
+            "raw_label": "Bánh mì cay",
+            "name_vi": "Bánh mì cay",
+            "food_id": null,
+            "prob": 0.0005
+          },
+          {
+            "raw_label": "Hu tieu",
+            "name_vi": "Hủ tiếu Nam Vang",
+            "food_id": "vn_hu_tieu",
+            "prob": 0.0001
+          }
+        ],
+        "det_prior_g": 175.0,
+        "det_kcal": 463.8
+      },
+      "food101": {
+        "latency_ms": 1767.5,
+        "top3": [
+          {
+            "label": "club_sandwich",
+            "prob": 0.9214
+          },
+          {
+            "label": "lobster_roll_sandwich",
+            "prob": 0.0205
+          },
+          {
+            "label": "tacos",
+            "prob": 0.0087
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 11848.1,
+        "count": 13,
+        "top_unique": [
+          "tomato(49%)",
+          "baguette sandwich(48%)",
+          "milk tea cup coffee glass(35%)",
+          "herbs(34%)",
+          "broth soup milk tea cup(34%)",
+          "spring roll crispy crepe rice crack(32%)",
+          "pork pork(31%)",
+          "tea cup coffee glass(31%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1129.2,
+        "mean": 0.254,
+        "std": 0.222,
+        "p90": 0.618
+      }
+    },
+    "banh_xeo.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_banh_xeo",
+        "note": "Bánh xèo"
+      },
+      "vn_vit": {
+        "latency_ms": 1772.1,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Banh xeo",
+            "name_vi": "Bánh xèo",
+            "food_id": "vn_banh_xeo",
+            "prob": 0.997
+          },
+          {
+            "raw_label": "Banh trang nuong",
+            "name_vi": "Bánh tráng nướng",
+            "food_id": "vn_banh_trang_nuong",
+            "prob": 0.0003
+          },
+          {
+            "raw_label": "Banh khot",
+            "name_vi": "Bánh khọt",
+            "food_id": "vn_banh_khot",
+            "prob": 0.0003
+          }
+        ],
+        "det_prior_g": 220.0,
+        "det_kcal": 429.0
+      },
+      "food101": {
+        "latency_ms": 189.5,
+        "top3": [
+          {
+            "label": "omelette",
+            "prob": 0.9939
+          },
+          {
+            "label": "pancakes",
+            "prob": 0.001
+          },
+          {
+            "label": "huevos_rancheros",
+            "prob": 0.0004
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 10261.7,
+        "count": 15,
+        "top_unique": [
+          "baguette sandwich(64%)",
+          "herbs(60%)",
+          "sauce bowl(49%)",
+          "cucumber(47%)",
+          "milk tea cup coffee glass(46%)",
+          "tomato(41%)",
+          "crispy crepe(40%)",
+          "milk tea cup(38%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1077.6,
+        "mean": 0.351,
+        "std": 0.285,
+        "p90": 0.787
+      }
+    },
+    "bun_bo_hue.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_bun_bo_hue",
+        "note": "Bún bò Huế"
+      },
+      "vn_vit": {
+        "latency_ms": 1777.4,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Bun bo Hue",
+            "name_vi": "Bún bò Huế",
+            "food_id": "vn_bun_bo_hue",
+            "prob": 0.9969
+          },
+          {
+            "raw_label": "Bun rieu",
+            "name_vi": "Bún riêu",
+            "food_id": "vn_bun_rieu",
+            "prob": 0.0011
+          },
+          {
+            "raw_label": "Pho",
+            "name_vi": "Phở bò",
+            "food_id": "vn_pho_bo",
+            "prob": 0.0006
+          }
+        ],
+        "det_prior_g": 550.0,
+        "det_kcal": 528.0
+      },
+      "food101": {
+        "latency_ms": 195.4,
+        "top3": [
+          {
+            "label": "ramen",
+            "prob": 0.7425
+          },
+          {
+            "label": "pho",
+            "prob": 0.2406
+          },
+          {
+            "label": "hot_and_sour_soup",
+            "prob": 0.0014
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 9581.3,
+        "count": 12,
+        "top_unique": [
+          "tomato(54%)",
+          "rice cracker(44%)",
+          "fried egg boiled egg(43%)",
+          "sauce bowl(40%)",
+          "baguette sandwich(36%)",
+          "pork pork(36%)",
+          "cucumber(32%)",
+          "glass(31%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1071.5,
+        "mean": 0.276,
+        "std": 0.269,
+        "p90": 0.694
+      }
+    },
+    "bun_dau_mam_tom.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_bun_dau_mam_tom",
+        "note": "Bún đậu mắm tôm"
+      },
+      "vn_vit": {
+        "latency_ms": 1811.9,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Bun dau mam tom",
+            "name_vi": "Bún đậu mắm tôm",
+            "food_id": "vn_bun_dau_mam_tom",
+            "prob": 0.9979
+          },
+          {
+            "raw_label": "Nem chua",
+            "name_vi": "Nem chua",
+            "food_id": "vn_nem_chua",
+            "prob": 0.0004
+          },
+          {
+            "raw_label": "Banh tet",
+            "name_vi": "Bánh tét",
+            "food_id": "vn_banh_tet",
+            "prob": 0.0002
+          }
+        ],
+        "det_prior_g": 380.0,
+        "det_kcal": 638.4
+      },
+      "food101": {
+        "latency_ms": 197.0,
+        "top3": [
+          {
+            "label": "cheese_plate",
+            "prob": 0.5951
+          },
+          {
+            "label": "ceviche",
+            "prob": 0.0461
+          },
+          {
+            "label": "falafel",
+            "prob": 0.0364
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 9809.1,
+        "count": 14,
+        "top_unique": [
+          "herbs(60%)",
+          "cucumber(56%)",
+          "rice cracker(51%)",
+          "milk tea cup(46%)",
+          "broth soup milk tea cup(41%)",
+          "pork pork(40%)",
+          "fried egg(40%)",
+          "rice(38%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1028.0,
+        "mean": 0.347,
+        "std": 0.283,
+        "p90": 0.737
+      }
+    },
+    "com_ga_tra_sua.jpg": {
+      "ground_truth": {
+        "in_taxonomy": false,
+        "expected_id": "vn_com_ga",
+        "note": "OOD: Cơm gà + Trà sữa"
+      },
+      "vn_vit": {
+        "latency_ms": 1873.5,
+        "top1_ok": false,
+        "top3_ok": false,
+        "top3": [
+          {
+            "raw_label": "Xoi xeo",
+            "name_vi": "Xôi xéo",
+            "food_id": "vn_xoi_xeo",
+            "prob": 0.9332
+          },
+          {
+            "raw_label": "Nem chua",
+            "name_vi": "Nem chua",
+            "food_id": "vn_nem_chua",
+            "prob": 0.0155
+          },
+          {
+            "raw_label": "Com tam",
+            "name_vi": "Cơm tấm sườn trứng",
+            "food_id": "vn_com_tam_suon_trung",
+            "prob": 0.0051
+          }
+        ],
+        "det_prior_g": 200.0,
+        "det_kcal": 430.0
+      },
+      "food101": {
+        "latency_ms": 195.7,
+        "top3": [
+          {
+            "label": "risotto",
+            "prob": 0.274
+          },
+          {
+            "label": "fried_rice",
+            "prob": 0.1083
+          },
+          {
+            "label": "crab_cakes",
+            "prob": 0.1013
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 9126.7,
+        "count": 9,
+        "top_unique": [
+          "cucumber(57%)",
+          "herbs(55%)",
+          "sauce bowl(51%)",
+          "milk tea cup coffee glass(38%)",
+          "dragon fruit(36%)",
+          "rice rice(35%)",
+          "pork pork(32%)",
+          "soup(31%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1022.2,
+        "mean": 0.149,
+        "std": 0.164,
+        "p90": 0.401
+      }
+    },
+    "com_tam_suon_trung.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_com_tam_suon_trung",
+        "note": "Cơm tấm sườn trứng"
+      },
+      "vn_vit": {
+        "latency_ms": 1985.2,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Com tam",
+            "name_vi": "Cơm tấm sườn trứng",
+            "food_id": "vn_com_tam_suon_trung",
+            "prob": 0.9969
+          },
+          {
+            "raw_label": "Bun thit nuong",
+            "name_vi": "Bún thịt nướng",
+            "food_id": "vn_bun_thit_nuong",
+            "prob": 0.0015
+          },
+          {
+            "raw_label": "Banh can",
+            "name_vi": "Bánh căn",
+            "food_id": "vn_banh_can",
+            "prob": 0.0002
+          }
+        ],
+        "det_prior_g": 400.0,
+        "det_kcal": 740.0
+      },
+      "food101": {
+        "latency_ms": 216.3,
+        "top3": [
+          {
+            "label": "steak",
+            "prob": 0.6796
+          },
+          {
+            "label": "pork_chop",
+            "prob": 0.2884
+          },
+          {
+            "label": "baby_back_ribs",
+            "prob": 0.0061
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 8626.6,
+        "count": 16,
+        "top_unique": [
+          "herbs(58%)",
+          "rice cracker(51%)",
+          "milk tea cup coffee glass(48%)",
+          "tomato(46%)",
+          "sauce bowl tea cup(44%)",
+          "grilled pork pork(43%)",
+          "fried egg boiled egg(41%)",
+          "broth soup sauce bowl(40%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1069.5,
+        "mean": 0.354,
+        "std": 0.177,
+        "p90": 0.599
+      }
+    },
+    "goi_cuon.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_goi_cuon",
+        "note": "Gỏi cuốn"
+      },
+      "vn_vit": {
+        "latency_ms": 1847.1,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Goi cuon",
+            "name_vi": "Gỏi cuốn tôm thịt",
+            "food_id": "vn_goi_cuon",
+            "prob": 0.9783
+          },
+          {
+            "raw_label": "Banh bot loc",
+            "name_vi": "Bánh bột lọc",
+            "food_id": "vn_banh_bot_loc",
+            "prob": 0.0099
+          },
+          {
+            "raw_label": "Banh cuon",
+            "name_vi": "Bánh cuốn nhân thịt",
+            "food_id": "vn_banh_cuon",
+            "prob": 0.0028
+          }
+        ],
+        "det_prior_g": 80.0,
+        "det_kcal": 100.0
+      },
+      "food101": {
+        "latency_ms": 221.6,
+        "top3": [
+          {
+            "label": "spring_rolls",
+            "prob": 0.9905
+          },
+          {
+            "label": "sushi",
+            "prob": 0.001
+          },
+          {
+            "label": "samosa",
+            "prob": 0.0005
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 8665.8,
+        "count": 4,
+        "top_unique": [
+          "milk tea cup coffee glass(42%)",
+          "tomato(39%)",
+          "herbs(38%)",
+          "broth soup(35%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1063.6,
+        "mean": 0.301,
+        "std": 0.298,
+        "p90": 0.831
+      }
+    },
+    "mi_quang.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_mi_quang",
+        "note": "Mì Quảng"
+      },
+      "vn_vit": {
+        "latency_ms": 1847.6,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Mi quang",
+            "name_vi": "Mì Quảng",
+            "food_id": "vn_mi_quang",
+            "prob": 0.9948
+          },
+          {
+            "raw_label": "Cao lau",
+            "name_vi": "Cao lầu",
+            "food_id": "vn_cao_lau",
+            "prob": 0.0017
+          },
+          {
+            "raw_label": "Bánh đa cua",
+            "name_vi": "Bánh đa cua",
+            "food_id": null,
+            "prob": 0.0005
+          }
+        ],
+        "det_prior_g": 400.0,
+        "det_kcal": 500.0
+      },
+      "food101": {
+        "latency_ms": 190.1,
+        "top3": [
+          {
+            "label": "ramen",
+            "prob": 0.9866
+          },
+          {
+            "label": "bibimbap",
+            "prob": 0.0021
+          },
+          {
+            "label": "shrimp_and_grits",
+            "prob": 0.0007
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 6741.8,
+        "count": 20,
+        "top_unique": [
+          "egg boiled egg(59%)",
+          "baguette sandwich(55%)",
+          "herbs(45%)",
+          "shrimp(43%)",
+          "pork pork(43%)",
+          "rice cracker(42%)",
+          "sauce bowl(38%)",
+          "fried egg egg(38%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 767.8,
+        "mean": 0.314,
+        "std": 0.276,
+        "p90": 0.741
+      }
+    },
+    "pho_bo.jpg": {
+      "ground_truth": {
+        "in_taxonomy": true,
+        "expected_id": "vn_pho_bo",
+        "note": "Phở bò"
+      },
+      "vn_vit": {
+        "latency_ms": 1994.7,
+        "top1_ok": true,
+        "top3_ok": true,
+        "top3": [
+          {
+            "raw_label": "Pho",
+            "name_vi": "Phở bò",
+            "food_id": "vn_pho_bo",
+            "prob": 0.643
+          },
+          {
+            "raw_label": "Bun bo Hue",
+            "name_vi": "Bún bò Huế",
+            "food_id": "vn_bun_bo_hue",
+            "prob": 0.3476
+          },
+          {
+            "raw_label": "Bun rieu",
+            "name_vi": "Bún riêu",
+            "food_id": "vn_bun_rieu",
+            "prob": 0.0015
+          }
+        ],
+        "det_prior_g": 500.0,
+        "det_kcal": 440.0
+      },
+      "food101": {
+        "latency_ms": 192.0,
+        "top3": [
+          {
+            "label": "pho",
+            "prob": 0.8516
+          },
+          {
+            "label": "ramen",
+            "prob": 0.1396
+          },
+          {
+            "label": "hot_and_sour_soup",
+            "prob": 0.0008
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 8906.8,
+        "count": 9,
+        "top_unique": [
+          "rice cracker(43%)",
+          "tomato(37%)",
+          "herbs(37%)",
+          "egg(37%)",
+          "##th soup(31%)",
+          "sauce bowl(30%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1036.5,
+        "mean": 0.283,
+        "std": 0.249,
+        "p90": 0.651
+      }
+    },
+    "trai_cay_nhiet_doi.jpg": {
+      "ground_truth": {
+        "in_taxonomy": false,
+        "expected_id": null,
+        "note": "OOD: Đĩa trái cây nhiệt đới (sầu riêng/xoài/thanh long/dưa hấu)"
+      },
+      "vn_vit": {
+        "latency_ms": 1892.8,
+        "top1_ok": false,
+        "top3_ok": false,
+        "top3": [
+          {
+            "raw_label": "Banh pia",
+            "name_vi": "Bánh pía",
+            "food_id": "vn_banh_pia",
+            "prob": 0.242
+          },
+          {
+            "raw_label": "Banh tet",
+            "name_vi": "Bánh tét",
+            "food_id": "vn_banh_tet",
+            "prob": 0.2125
+          },
+          {
+            "raw_label": "Bánh đậu xanh",
+            "name_vi": "Bánh đậu xanh",
+            "food_id": null,
+            "prob": 0.072
+          }
+        ],
+        "det_prior_g": 75.0,
+        "det_kcal": 294.0
+      },
+      "food101": {
+        "latency_ms": 187.3,
+        "top3": [
+          {
+            "label": "cheese_plate",
+            "prob": 0.7612
+          },
+          {
+            "label": "foie_gras",
+            "prob": 0.0298
+          },
+          {
+            "label": "macarons",
+            "prob": 0.0121
+          }
+        ]
+      },
+      "grounding_dino": {
+        "latency_ms": 8297.3,
+        "count": 13,
+        "top_unique": [
+          "baguette sandwich(59%)",
+          "fried egg(54%)",
+          "watermelon(46%)",
+          "sauce bowl(41%)",
+          "crispy crepe(38%)",
+          "##d pork pork(33%)",
+          "cucumber(31%)",
+          "tofu crack(30%)"
+        ]
+      },
+      "depth_v2": {
+        "latency_ms": 1119.4,
+        "mean": 0.296,
+        "std": 0.259,
+        "p90": 0.671
+      }
+    }
+  },
+  "summary_vn_vit": {
+    "load_s": 2.96,
+    "in_taxonomy_top1": "8/8",
+    "in_taxonomy_top3": "8/8"
+  },
+  "summary_food101": {
+    "load_s": 1.43
+  },
+  "summary_grounding_dino": {
+    "load_s": 3.52
+  },
+  "summary_depth_v2": {
+    "load_s": 1.38
+  }
+}

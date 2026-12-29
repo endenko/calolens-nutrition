@@ -1,0 +1,34 @@
+# Graphify exclusion rules
+# Exclude environments, secrets, personal media, build artifacts, and binary weights.
+.venv/
+backend/.venv/
+.git/
+node_modules/
+apps/admin/node_modules/
+build/
+apps/mobile/build/
+.dart_tool/
+apps/mobile/.dart_tool/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+datasets/raw/
+datasets/private/
+docs/CaloLens-Vault/06-UI-UX/assets/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.weights
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.db
+*.sqlite
+*.sqlite3

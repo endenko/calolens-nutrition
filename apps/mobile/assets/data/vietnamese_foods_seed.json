@@ -1,0 +1,5956 @@
+{
+  "schema_version": "0.7.0",
+  "note": "Expanded Vietnamese reference seed covering 150 items (24 common & tropical fruits with edible_portion_ratio, 100% 38/38 taxonomy coverage of Hugging Face VietTung04/vit-l-16-food-classifier, plus everyday dishes, regional specialties, soups, snacks, drinks, condiments, vegetarian, fast food, and packaged items) across all 16 categories. Unverified micronutrients remain null. Marked pending_review until verified against official Vietnam FCT / live USDA FDC.",
+  "categories": [
+    {
+      "slug": "rice",
+      "name_vi": "Cơm",
+      "name_en": "Rice Dishes"
+    },
+    {
+      "slug": "vermicelli",
+      "name_vi": "Bún",
+      "name_en": "Rice Vermicelli"
+    },
+    {
+      "slug": "noodles",
+      "name_vi": "Mì",
+      "name_en": "Noodles"
+    },
+    {
+      "slug": "pho",
+      "name_vi": "Phở",
+      "name_en": "Pho"
+    },
+    {
+      "slug": "banh_mi",
+      "name_vi": "Bánh mì",
+      "name_en": "Banh Mi"
+    },
+    {
+      "slug": "central_specialties",
+      "name_vi": "Đặc sản miền Trung",
+      "name_en": "Central Specialties"
+    },
+    {
+      "slug": "snacks",
+      "name_vi": "Món ăn vặt",
+      "name_en": "Snacks"
+    },
+    {
+      "slug": "drinks",
+      "name_vi": "Đồ uống",
+      "name_en": "Beverages"
+    },
+    {
+      "slug": "seafood",
+      "name_vi": "Hải sản",
+      "name_en": "Seafood"
+    },
+    {
+      "slug": "meat",
+      "name_vi": "Thịt",
+      "name_en": "Meat & Poultry"
+    },
+    {
+      "slug": "vegetables",
+      "name_vi": "Rau củ",
+      "name_en": "Vegetables"
+    },
+    {
+      "slug": "fruits",
+      "name_vi": "Trái cây",
+      "name_en": "Fruits"
+    },
+    {
+      "slug": "condiments",
+      "name_vi": "Gia vị",
+      "name_en": "Condiments & Sauces"
+    },
+    {
+      "slug": "vegetarian",
+      "name_vi": "Món chay",
+      "name_en": "Vegetarian"
+    },
+    {
+      "slug": "fast_food",
+      "name_vi": "Thức ăn nhanh",
+      "name_en": "Fast Food"
+    },
+    {
+      "slug": "packaged",
+      "name_vi": "Đồ đóng gói",
+      "name_en": "Packaged Foods"
+    }
+  ],
+  "foods": [
+    {
+      "food_id": "vn_com_trang",
+      "name_vi": "Cơm trắng",
+      "name_en": "Cooked white rice",
+      "aliases": [
+        "cơm",
+        "cơm tẻ",
+        "white rice"
+      ],
+      "category": "rice",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "130",
+      "protein_g": "2.7",
+      "carbs_g": "28.2",
+      "fat_g": "0.3",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_trang",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa cơm tấm",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_tam_suon_trung",
+      "name_vi": "Cơm tấm sườn trứng",
+      "name_en": "Broken rice with grilled pork and egg",
+      "aliases": [
+        "cơm tấm",
+        "cơm sườn trứng",
+        "com tam"
+      ],
+      "category": "rice",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "0.95",
+      "density_g_per_ml": null,
+      "calories_kcal": "185",
+      "protein_g": "9.0",
+      "carbs_g": "21.0",
+      "fat_g": "7.2",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_tam_suon_trung",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa tiêu chuẩn",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_ga",
+      "name_vi": "Cơm gà",
+      "name_en": "Chicken rice",
+      "aliases": [
+        "cơm gà xối mỡ",
+        "cơm gà luộc",
+        "com ga"
+      ],
+      "category": "rice",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "0.95",
+      "density_g_per_ml": null,
+      "calories_kcal": "168",
+      "protein_g": "9.5",
+      "carbs_g": "20.5",
+      "fat_g": "5.2",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_ga",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa vừa",
+          "grams_per_unit": "380",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_chien",
+      "name_vi": "Cơm chiên",
+      "name_en": "Fried rice",
+      "aliases": [
+        "cơm rang",
+        "com chien"
+      ],
+      "category": "rice",
+      "preparation_method": "fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "190",
+      "protein_g": "5.5",
+      "carbs_g": "25.0",
+      "fat_g": "7.5",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_chien",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa vừa",
+          "grams_per_unit": "300",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_suon",
+      "name_vi": "Cơm sườn",
+      "name_en": "Rice with grilled pork chop",
+      "aliases": [
+        "com suon"
+      ],
+      "category": "rice",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "0.92",
+      "density_g_per_ml": null,
+      "calories_kcal": "178",
+      "protein_g": "8.6",
+      "carbs_g": "21.5",
+      "fat_g": "6.4",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_suon",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa vừa",
+          "grams_per_unit": "360",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_bo_hue",
+      "name_vi": "Bún bò Huế",
+      "name_en": "Hue spicy beef noodle soup",
+      "aliases": [
+        "bún bò",
+        "bun bo hue"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "96",
+      "protein_g": "5.5",
+      "carbs_g": "10.8",
+      "fat_g": "3.4",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_bo_hue",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "550",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_cha",
+      "name_vi": "Bún chả",
+      "name_en": "Hanoi grilled pork with vermicelli",
+      "aliases": [
+        "bun cha"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "145",
+      "protein_g": "7.8",
+      "carbs_g": "16.0",
+      "fat_g": "5.6",
+      "fiber_g": "1.1",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_cha",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "420",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_rieu",
+      "name_vi": "Bún riêu",
+      "name_en": "Crab tomato noodle soup",
+      "aliases": [
+        "bún riêu cua",
+        "bun rieu"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "84",
+      "protein_g": "4.8",
+      "carbs_g": "10.5",
+      "fat_g": "2.6",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_rieu",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_thit_nuong",
+      "name_vi": "Bún thịt nướng",
+      "name_en": "Vermicelli with grilled pork",
+      "aliases": [
+        "bun thit nuong"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "142",
+      "protein_g": "7.2",
+      "carbs_g": "18.5",
+      "fat_g": "4.3",
+      "fiber_g": "1.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_thit_nuong",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mi_quang",
+      "name_vi": "Mì Quảng",
+      "name_en": "Quang-style turmeric noodles",
+      "aliases": [
+        "mỳ quảng",
+        "mi quang"
+      ],
+      "category": "noodles",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "125",
+      "protein_g": "6.5",
+      "carbs_g": "15.0",
+      "fat_g": "4.3",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mi_quang",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mi_xao",
+      "name_vi": "Mì xào",
+      "name_en": "Stir-fried noodles",
+      "aliases": [
+        "mi xao",
+        "mì xào bò"
+      ],
+      "category": "noodles",
+      "preparation_method": "stir_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "178",
+      "protein_g": "6.0",
+      "carbs_g": "22.5",
+      "fat_g": "7.2",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mi_xao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa vừa",
+          "grams_per_unit": "320",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mi_trung",
+      "name_vi": "Mì trứng",
+      "name_en": "Egg noodles (cooked)",
+      "aliases": [
+        "mi trung"
+      ],
+      "category": "noodles",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "138",
+      "protein_g": "4.5",
+      "carbs_g": "25.2",
+      "fat_g": "2.1",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mi_trung",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô nhỏ",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mi_an_lien",
+      "name_vi": "Mì ăn liền",
+      "name_en": "Instant noodles (prepared)",
+      "aliases": [
+        "mì gói",
+        "mì tôm",
+        "mi an lien"
+      ],
+      "category": "noodles",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "145",
+      "protein_g": "3.2",
+      "carbs_g": "19.5",
+      "fat_g": "6.0",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mi_an_lien",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "Gói pha sẵn",
+          "grams_per_unit": "320",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_pho_bo",
+      "name_vi": "Phở bò",
+      "name_en": "Beef pho",
+      "aliases": [
+        "pho bo",
+        "beef noodle soup"
+      ],
+      "category": "pho",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "88",
+      "protein_g": "5.2",
+      "carbs_g": "11.5",
+      "fat_g": "2.3",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_pho_bo",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_pho_ga",
+      "name_vi": "Phở gà",
+      "name_en": "Chicken pho",
+      "aliases": [
+        "pho ga"
+      ],
+      "category": "pho",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "82",
+      "protein_g": "5.4",
+      "carbs_g": "11.0",
+      "fat_g": "1.8",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_pho_ga",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_pho_tai",
+      "name_vi": "Phở tái",
+      "name_en": "Rare beef pho",
+      "aliases": [
+        "pho tai"
+      ],
+      "category": "pho",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "84",
+      "protein_g": "5.3",
+      "carbs_g": "11.2",
+      "fat_g": "2.0",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_pho_tai",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_pho_nam",
+      "name_vi": "Phở nạm",
+      "name_en": "Beef brisket pho",
+      "aliases": [
+        "pho nam"
+      ],
+      "category": "pho",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "96",
+      "protein_g": "5.1",
+      "carbs_g": "11.0",
+      "fat_g": "3.5",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_pho_nam",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_mi_thit",
+      "name_vi": "Bánh mì thịt",
+      "name_en": "Vietnamese pork baguette",
+      "aliases": [
+        "bánh mì",
+        "banh mi",
+        "bánh mì kẹp thịt",
+        "banh mi thit"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "265",
+      "protein_g": "11.0",
+      "carbs_g": "31.0",
+      "fat_g": "10.5",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_thit",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Ổ vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_mi_trung",
+      "name_vi": "Bánh mì trứng",
+      "name_en": "Vietnamese egg baguette",
+      "aliases": [
+        "bánh mì ốp la",
+        "banh mi trung"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "240",
+      "protein_g": "9.0",
+      "carbs_g": "29.0",
+      "fat_g": "9.5",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_trung",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Ổ vừa",
+          "grams_per_unit": "175",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_mi_cha",
+      "name_vi": "Bánh mì chả",
+      "name_en": "Vietnamese pork roll baguette",
+      "aliases": [
+        "bánh mì chả lụa",
+        "banh mi cha"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "255",
+      "protein_g": "9.5",
+      "carbs_g": "30.5",
+      "fat_g": "10.0",
+      "fiber_g": "1.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_cha",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Ổ vừa",
+          "grams_per_unit": "170",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cao_lau",
+      "name_vi": "Cao lầu",
+      "name_en": "Hoi An Cao Lau noodles",
+      "aliases": [
+        "cao lau"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "132",
+      "protein_g": "6.8",
+      "carbs_g": "17.5",
+      "fat_g": "3.8",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cao_lau",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "380",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_trang_cuon_thit_heo",
+      "name_vi": "Bánh tráng cuốn thịt heo",
+      "name_en": "Rice paper pork rolls",
+      "aliases": [
+        "banh trang cuon thit heo"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "158",
+      "protein_g": "8.0",
+      "carbs_g": "16.5",
+      "fat_g": "6.5",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_trang_cuon_thit_heo",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "280",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_xeo",
+      "name_vi": "Bánh xèo",
+      "name_en": "Vietnamese sizzling crepe",
+      "aliases": [
+        "banh xeo"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "pan_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "195",
+      "protein_g": "6.8",
+      "carbs_g": "19.0",
+      "fat_g": "10.2",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_xeo",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Cái vừa",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_trang_tron",
+      "name_vi": "Bánh tráng trộn",
+      "name_en": "Mixed rice paper salad",
+      "aliases": [
+        "banh trang tron"
+      ],
+      "category": "snacks",
+      "preparation_method": "mixed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "260",
+      "protein_g": "5.0",
+      "carbs_g": "35.0",
+      "fat_g": "11.0",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_trang_tron",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "Bịch vừa",
+          "grams_per_unit": "130",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ca_vien_chien",
+      "name_vi": "Cá viên chiên",
+      "name_en": "Fried fish balls",
+      "aliases": [
+        "ca vien chien"
+      ],
+      "category": "snacks",
+      "preparation_method": "deep_fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "235",
+      "protein_g": "11.5",
+      "carbs_g": "16.0",
+      "fat_g": "13.8",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_vien_chien",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Xiên 4 viên",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_khoai_tay_chien",
+      "name_vi": "Khoai tây chiên",
+      "name_en": "French fries",
+      "aliases": [
+        "french fries",
+        "khoai tay chien"
+      ],
+      "category": "snacks",
+      "preparation_method": "deep_fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "312",
+      "protein_g": "3.4",
+      "carbs_g": "41.4",
+      "fat_g": "14.7",
+      "fiber_g": "3.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_khoai_tay_chien",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "110",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tra_sua",
+      "name_vi": "Trà sữa",
+      "name_en": "Milk tea",
+      "aliases": [
+        "trà sữa trân châu",
+        "bubble tea",
+        "tra sua"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.04",
+      "calories_kcal": "80",
+      "protein_g": "0.8",
+      "carbs_g": "14.5",
+      "fat_g": "2.1",
+      "fiber_g": "0",
+      "sugar_g": "12.0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tra_sua",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Ly 500 ml",
+          "grams_per_unit": "520",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ca_phe_sua_da",
+      "name_vi": "Cà phê sữa đá",
+      "name_en": "Vietnamese iced milk coffee",
+      "aliases": [
+        "cafe sữa đá",
+        "cà phê sữa",
+        "ca phe sua"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.06",
+      "calories_kcal": "95",
+      "protein_g": "1.6",
+      "carbs_g": "16.0",
+      "fat_g": "2.6",
+      "fiber_g": "0",
+      "sugar_g": "15.0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_phe_sua_da",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Ly vừa 200 ml",
+          "grams_per_unit": "212",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tra_dao",
+      "name_vi": "Trà đào",
+      "name_en": "Peach iced tea",
+      "aliases": [
+        "trà đào cam sả",
+        "tra dao"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "42",
+      "protein_g": "0.1",
+      "carbs_g": "10.2",
+      "fat_g": "0.0",
+      "fiber_g": "0",
+      "sugar_g": "9.5",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tra_dao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Ly 500 ml",
+          "grams_per_unit": "510",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_ep_cam",
+      "name_vi": "Nước ép cam",
+      "name_en": "Fresh orange juice",
+      "aliases": [
+        "nước ép",
+        "nuoc ep cam",
+        "orange juice"
+      ],
+      "category": "drinks",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.04",
+      "calories_kcal": "45",
+      "protein_g": "0.7",
+      "carbs_g": "10.4",
+      "fat_g": "0.2",
+      "fiber_g": "0.2",
+      "sugar_g": "8.4",
+      "sodium_mg": "1",
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_ep_cam",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Ly 250 ml",
+          "grams_per_unit": "260",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tom_luoc",
+      "name_vi": "Tôm luộc",
+      "name_en": "Boiled shrimp",
+      "aliases": [
+        "tôm",
+        "tôm hấp",
+        "shrimp"
+      ],
+      "category": "seafood",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.75",
+      "density_g_per_ml": null,
+      "calories_kcal": "99",
+      "protein_g": "24.0",
+      "carbs_g": "0.2",
+      "fat_g": "0.3",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tom_luoc",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Con vừa",
+          "grams_per_unit": "20",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cua_hap",
+      "name_vi": "Cua hấp",
+      "name_en": "Steamed crab",
+      "aliases": [
+        "cua",
+        "crab"
+      ],
+      "category": "seafood",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.50",
+      "density_g_per_ml": null,
+      "calories_kcal": "97",
+      "protein_g": "19.0",
+      "carbs_g": "0",
+      "fat_g": "1.5",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cua_hap",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần thịt",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ca_hap",
+      "name_vi": "Cá hấp",
+      "name_en": "Steamed fish",
+      "aliases": [
+        "cá",
+        "fish"
+      ],
+      "category": "seafood",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.80",
+      "density_g_per_ml": null,
+      "calories_kcal": "118",
+      "protein_g": "22.0",
+      "carbs_g": "0",
+      "fat_g": "3.0",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_hap",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Khúc vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_muc_luoc",
+      "name_vi": "Mực luộc",
+      "name_en": "Boiled squid",
+      "aliases": [
+        "mực",
+        "squid"
+      ],
+      "category": "seafood",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.85",
+      "density_g_per_ml": null,
+      "calories_kcal": "92",
+      "protein_g": "15.6",
+      "carbs_g": "3.1",
+      "fat_g": "1.4",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_muc_luoc",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ngheu_hap",
+      "name_vi": "Nghêu hấp",
+      "name_en": "Steamed clams",
+      "aliases": [
+        "nghêu",
+        "ngao",
+        "clams"
+      ],
+      "category": "seafood",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.40",
+      "density_g_per_ml": null,
+      "calories_kcal": "74",
+      "protein_g": "12.8",
+      "carbs_g": "2.6",
+      "fat_g": "1.0",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ngheu_hap",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Chén thịt",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_suon_nuong",
+      "name_vi": "Sườn nướng",
+      "name_en": "Grilled pork chop",
+      "aliases": [
+        "sườn heo nướng",
+        "suon nuong"
+      ],
+      "category": "meat",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.85",
+      "density_g_per_ml": null,
+      "calories_kcal": "250",
+      "protein_g": "24.0",
+      "carbs_g": "3.0",
+      "fat_g": "15.5",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_suon_nuong",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Miếng vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_thit_heo_luoc",
+      "name_vi": "Thịt heo luộc",
+      "name_en": "Boiled pork",
+      "aliases": [
+        "thịt heo",
+        "thịt lợn",
+        "pork"
+      ],
+      "category": "meat",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "210",
+      "protein_g": "23.0",
+      "carbs_g": "0",
+      "fat_g": "12.5",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_thit_heo_luoc",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_thit_bo_xao",
+      "name_vi": "Thịt bò",
+      "name_en": "Cooked beef",
+      "aliases": [
+        "bò",
+        "beef"
+      ],
+      "category": "meat",
+      "preparation_method": "cooked",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "195",
+      "protein_g": "26.0",
+      "carbs_g": "0",
+      "fat_g": "9.5",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_thit_bo_xao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ga_nuong",
+      "name_vi": "Gà nướng",
+      "name_en": "Grilled chicken",
+      "aliases": [
+        "thịt gà",
+        "ức gà nướng",
+        "ga nuong"
+      ],
+      "category": "meat",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.90",
+      "density_g_per_ml": null,
+      "calories_kcal": "185",
+      "protein_g": "27.0",
+      "carbs_g": "0.5",
+      "fat_g": "8.0",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ga_nuong",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_thit_vit",
+      "name_vi": "Thịt vịt",
+      "name_en": "Cooked duck",
+      "aliases": [
+        "vịt",
+        "duck"
+      ],
+      "category": "meat",
+      "preparation_method": "roasted",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.80",
+      "density_g_per_ml": null,
+      "calories_kcal": "245",
+      "protein_g": "21.0",
+      "carbs_g": "0",
+      "fat_g": "17.0",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_thit_vit",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_trung_chien",
+      "name_vi": "Trứng chiên",
+      "name_en": "Fried egg",
+      "aliases": [
+        "trứng ốp la",
+        "ốp la",
+        "fried egg"
+      ],
+      "category": "meat",
+      "preparation_method": "fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "196",
+      "protein_g": "13.6",
+      "carbs_g": "0.8",
+      "fat_g": "15.0",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_trung_chien",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Quả vừa",
+          "grams_per_unit": "50",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_rau_muong_xao",
+      "name_vi": "Rau muống xào",
+      "name_en": "Stir-fried morning glory",
+      "aliases": [
+        "rau muống",
+        "rau muong"
+      ],
+      "category": "vegetables",
+      "preparation_method": "stir_fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "72",
+      "protein_g": "2.6",
+      "carbs_g": "4.5",
+      "fat_g": "5.0",
+      "fiber_g": "2.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_rau_muong_xao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa nhỏ",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cai_xanh",
+      "name_vi": "Cải xanh luộc",
+      "name_en": "Boiled mustard greens",
+      "aliases": [
+        "cải xanh",
+        "cai xanh"
+      ],
+      "category": "vegetables",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "27",
+      "protein_g": "2.6",
+      "carbs_g": "4.5",
+      "fat_g": "0.4",
+      "fiber_g": "2.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cai_xanh",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Chén vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ca_chua",
+      "name_vi": "Cà chua",
+      "name_en": "Tomato",
+      "aliases": [
+        "ca chua",
+        "tomato"
+      ],
+      "category": "vegetables",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.98",
+      "density_g_per_ml": null,
+      "calories_kcal": "18",
+      "protein_g": "0.9",
+      "carbs_g": "3.9",
+      "fat_g": "0.2",
+      "fiber_g": "1.2",
+      "sugar_g": "2.6",
+      "sodium_mg": "5",
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_chua",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Lát dày",
+          "grams_per_unit": "20",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dua_leo",
+      "name_vi": "Dưa leo",
+      "name_en": "Cucumber",
+      "aliases": [
+        "dưa chuột",
+        "dua leo",
+        "cucumber"
+      ],
+      "category": "vegetables",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.95",
+      "density_g_per_ml": null,
+      "calories_kcal": "15",
+      "protein_g": "0.7",
+      "carbs_g": "3.6",
+      "fat_g": "0.1",
+      "fiber_g": "0.5",
+      "sugar_g": "1.7",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dua_leo",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Lát mỏng",
+          "grams_per_unit": "10",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_chuoi",
+      "name_vi": "Chuối chín",
+      "name_en": "Ripe banana",
+      "aliases": [
+        "chuối",
+        "banana"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.68",
+      "density_g_per_ml": null,
+      "calories_kcal": "89",
+      "protein_g": "1.1",
+      "carbs_g": "22.8",
+      "fat_g": "0.3",
+      "fiber_g": "2.6",
+      "sugar_g": "12.2",
+      "sodium_mg": "1",
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_chuoi",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Quả vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tao",
+      "name_vi": "Táo",
+      "name_en": "Apple",
+      "aliases": [
+        "tao",
+        "apple"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.90",
+      "density_g_per_ml": null,
+      "calories_kcal": "52",
+      "protein_g": "0.3",
+      "carbs_g": "13.8",
+      "fat_g": "0.2",
+      "fiber_g": "2.4",
+      "sugar_g": "10.4",
+      "sodium_mg": "1",
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_tao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Quả vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_xoai",
+      "name_vi": "Xoài chín",
+      "name_en": "Ripe mango",
+      "aliases": [
+        "xoài",
+        "mango"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.70",
+      "density_g_per_ml": null,
+      "calories_kcal": "60",
+      "protein_g": "0.8",
+      "carbs_g": "15.0",
+      "fat_g": "0.4",
+      "fiber_g": "1.6",
+      "sugar_g": "13.7",
+      "sodium_mg": "1",
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_xoai",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần thịt",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_thanh_long",
+      "name_vi": "Thanh long",
+      "name_en": "Dragon fruit",
+      "aliases": [
+        "thanh long"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.65",
+      "density_g_per_ml": null,
+      "calories_kcal": "50",
+      "protein_g": "1.1",
+      "carbs_g": "11.0",
+      "fat_g": "0.4",
+      "fiber_g": "3.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_thanh_long",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Phần thịt",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dua_hau",
+      "name_vi": "Dưa hấu",
+      "name_en": "Watermelon",
+      "aliases": [
+        "dua hau",
+        "watermelon"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.55",
+      "density_g_per_ml": null,
+      "calories_kcal": "30",
+      "protein_g": "0.6",
+      "carbs_g": "7.6",
+      "fat_g": "0.2",
+      "fiber_g": "0.4",
+      "sugar_g": "6.2",
+      "sodium_mg": "1",
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_dua_hau",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Miếng vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_mam_pha",
+      "name_vi": "Nước mắm pha",
+      "name_en": "Prepared fish sauce",
+      "aliases": [
+        "nước mắm",
+        "nước chấm",
+        "fish sauce"
+      ],
+      "category": "condiments",
+      "preparation_method": "prepared",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.08",
+      "calories_kcal": "140",
+      "protein_g": "3.5",
+      "carbs_g": "30.0",
+      "fat_g": "0.0",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_mam_pha",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "Muỗng canh",
+          "grams_per_unit": "15",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tuong_ot",
+      "name_vi": "Tương ớt",
+      "name_en": "Chili sauce",
+      "aliases": [
+        "tuong ot",
+        "chili sauce"
+      ],
+      "category": "condiments",
+      "preparation_method": "prepared",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.15",
+      "calories_kcal": "112",
+      "protein_g": "1.2",
+      "carbs_g": "25.0",
+      "fat_g": "0.5",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tuong_ot",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "Muỗng canh",
+          "grams_per_unit": "15",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mayonnaise",
+      "name_vi": "Mayonnaise",
+      "name_en": "Mayonnaise",
+      "aliases": [
+        "mayo",
+        "xốt mayonnaise"
+      ],
+      "category": "condiments",
+      "preparation_method": "prepared",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "0.91",
+      "calories_kcal": "680",
+      "protein_g": "1.0",
+      "carbs_g": "0.6",
+      "fat_g": "75.0",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_mayonnaise",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "Muỗng canh",
+          "grams_per_unit": "14",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dau_an",
+      "name_vi": "Dầu ăn",
+      "name_en": "Cooking oil",
+      "aliases": [
+        "dầu thực vật",
+        "dau an"
+      ],
+      "category": "condiments",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "0.92",
+      "calories_kcal": "884",
+      "protein_g": "0",
+      "carbs_g": "0",
+      "fat_g": "100",
+      "fiber_g": "0",
+      "sugar_g": "0",
+      "sodium_mg": "0",
+      "data_source": "usda_fdc",
+      "source_record_id": "seed-vn_dau_an",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "Thìa nhỏ",
+          "grams_per_unit": "5",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mo_hanh",
+      "name_vi": "Mỡ hành",
+      "name_en": "Scallion oil",
+      "aliases": [
+        "dầu hành",
+        "mo hanh"
+      ],
+      "category": "condiments",
+      "preparation_method": "sauteed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "0.94",
+      "calories_kcal": "700",
+      "protein_g": "0.5",
+      "carbs_g": "2.0",
+      "fat_g": "77.0",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mo_hanh",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "Muỗng canh",
+          "grams_per_unit": "10",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dau_phu",
+      "name_vi": "Đậu phụ",
+      "name_en": "Tofu",
+      "aliases": [
+        "đậu hũ",
+        "tau hu",
+        "tofu"
+      ],
+      "category": "vegetarian",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "76",
+      "protein_g": "8.0",
+      "carbs_g": "1.9",
+      "fat_g": "4.8",
+      "fiber_g": "0.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dau_phu",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Miếng vừa",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nam_xao",
+      "name_vi": "Nấm xào",
+      "name_en": "Stir-fried mushrooms",
+      "aliases": [
+        "nấm",
+        "nam",
+        "mushrooms"
+      ],
+      "category": "vegetarian",
+      "preparation_method": "stir_fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "62",
+      "protein_g": "3.0",
+      "carbs_g": "5.5",
+      "fat_g": "3.2",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nam_xao",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Chén vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_chay",
+      "name_vi": "Cơm chay",
+      "name_en": "Vegetarian rice plate",
+      "aliases": [
+        "com chay"
+      ],
+      "category": "vegetarian",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "145",
+      "protein_g": "4.5",
+      "carbs_g": "24.0",
+      "fat_g": "3.4",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_chay",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa vừa",
+          "grams_per_unit": "350",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_chay",
+      "name_vi": "Bún chay",
+      "name_en": "Vegetarian vermicelli soup",
+      "aliases": [
+        "bun chay"
+      ],
+      "category": "vegetarian",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "78",
+      "protein_g": "3.2",
+      "carbs_g": "12.5",
+      "fat_g": "1.6",
+      "fiber_g": "1.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_chay",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_pizza",
+      "name_vi": "Pizza",
+      "name_en": "Pizza",
+      "aliases": [
+        "pizza"
+      ],
+      "category": "fast_food",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "266",
+      "protein_g": "11.0",
+      "carbs_g": "33.0",
+      "fat_g": "10.0",
+      "fiber_g": "2.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_pizza",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Miếng vừa",
+          "grams_per_unit": "107",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_hamburger_bo",
+      "name_vi": "Hamburger bò",
+      "name_en": "Beef hamburger",
+      "aliases": [
+        "burger bò",
+        "hamburger"
+      ],
+      "category": "fast_food",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "254",
+      "protein_g": "13.0",
+      "carbs_g": "28.0",
+      "fat_g": "10.0",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_hamburger_bo",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Cái vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ga_ran",
+      "name_vi": "Gà rán",
+      "name_en": "Fried chicken",
+      "aliases": [
+        "ga ran",
+        "fried chicken"
+      ],
+      "category": "fast_food",
+      "preparation_method": "deep_fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.80",
+      "density_g_per_ml": null,
+      "calories_kcal": "246",
+      "protein_g": "20.5",
+      "carbs_g": "8.5",
+      "fat_g": "14.5",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ga_ran",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Miếng vừa",
+          "grams_per_unit": "130",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_sua_tuoi",
+      "name_vi": "Sữa tươi",
+      "name_en": "Fresh cow milk",
+      "aliases": [
+        "sữa",
+        "milk",
+        "sua tuoi"
+      ],
+      "category": "packaged",
+      "preparation_method": "pasteurized",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "62",
+      "protein_g": "3.0",
+      "carbs_g": "4.8",
+      "fat_g": "3.4",
+      "fiber_g": "0",
+      "sugar_g": "4.8",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_sua_tuoi",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Hộp 180 ml",
+          "grams_per_unit": "185",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_sua_chua",
+      "name_vi": "Sữa chua",
+      "name_en": "Yogurt",
+      "aliases": [
+        "yaourt",
+        "yogurt",
+        "sua chua"
+      ],
+      "category": "packaged",
+      "preparation_method": "fermented",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "96",
+      "protein_g": "3.5",
+      "carbs_g": "14.0",
+      "fat_g": "2.8",
+      "fiber_g": "0",
+      "sugar_g": "11.0",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_sua_chua",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "Hộp 100 g",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_quy",
+      "name_vi": "Bánh quy",
+      "name_en": "Biscuits / cookies",
+      "aliases": [
+        "banh quy",
+        "cookies"
+      ],
+      "category": "packaged",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "455",
+      "protein_g": "6.5",
+      "carbs_g": "68.0",
+      "fat_g": "17.5",
+      "fiber_g": "2.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_quy",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "Gói nhỏ",
+          "grams_per_unit": "30",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_snack",
+      "name_vi": "Snack khoai tây",
+      "name_en": "Potato crisps snack",
+      "aliases": [
+        "snack",
+        "bim bim"
+      ],
+      "category": "packaged",
+      "preparation_method": "fried",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "536",
+      "protein_g": "7.0",
+      "carbs_g": "53.0",
+      "fat_g": "34.0",
+      "fiber_g": "4.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_snack",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "Gói nhỏ",
+          "grams_per_unit": "35",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ngu_coc",
+      "name_vi": "Ngũ cốc ăn sáng",
+      "name_en": "Breakfast cereal",
+      "aliases": [
+        "ngũ cốc",
+        "cereal",
+        "ngu coc"
+      ],
+      "category": "packaged",
+      "preparation_method": "processed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "378",
+      "protein_g": "7.5",
+      "carbs_g": "80.0",
+      "fat_g": "2.5",
+      "fiber_g": "5.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ngu_coc",
+      "source_version": "0.2.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Khẩu phần",
+          "grams_per_unit": "40",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_soi_mi_quang",
+      "name_vi": "Sợi mì Quảng tươi",
+      "name_en": "Fresh Quang rice noodles",
+      "aliases": [
+        "mì quảng sợi",
+        "sợi mì quảng",
+        "sợi mỳ quảng",
+        "bánh mì quảng",
+        "soi mi quang"
+      ],
+      "category": "noodles",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "115",
+      "protein_g": "2.3",
+      "carbs_g": "25.4",
+      "fat_g": "0.4",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_soi_mi_quang",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần sợi tô vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_pho",
+      "name_vi": "Bánh phở tươi",
+      "name_en": "Fresh flat rice noodles (pho)",
+      "aliases": [
+        "bánh phở",
+        "sợi phở",
+        "banh pho"
+      ],
+      "category": "pho",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "109",
+      "protein_g": "2.1",
+      "carbs_g": "24.6",
+      "fat_g": "0.2",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_pho",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần bánh phở tô vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_tuoi",
+      "name_vi": "Bún tươi",
+      "name_en": "Fresh rice vermicelli",
+      "aliases": [
+        "bún",
+        "bún sợi nhỏ",
+        "bun tuoi"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "110",
+      "protein_g": "1.9",
+      "carbs_g": "25.2",
+      "fat_g": "0.2",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_tuoi",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần bún tô vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_trung_luoc",
+      "name_vi": "Trứng luộc / trứng cút luộc",
+      "name_en": "Boiled egg / boiled quail egg",
+      "aliases": [
+        "trứng cút",
+        "trứng cút luộc",
+        "trứng gà luộc",
+        "trứng luộc",
+        "boiled egg"
+      ],
+      "category": "meat",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "155",
+      "protein_g": "12.6",
+      "carbs_g": "1.1",
+      "fat_g": "10.6",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_trung_luoc",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả trứng cút",
+          "grams_per_unit": "10",
+          "source": "calolens_vn_seed"
+        },
+        {
+          "unit": "piece",
+          "label_vi": "1 quả trứng gà",
+          "grams_per_unit": "50",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dau_phong_rang",
+      "name_vi": "Đậu phộng rang",
+      "name_en": "Roasted peanuts",
+      "aliases": [
+        "lạc rang",
+        "đậu phộng",
+        "roasted peanuts",
+        "dau phong rang"
+      ],
+      "category": "condiments",
+      "preparation_method": "roasted",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "567",
+      "protein_g": "25.8",
+      "carbs_g": "16.1",
+      "fat_g": "49.2",
+      "fiber_g": "8.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dau_phong_rang",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "spoon",
+          "label_vi": "1 muỗng canh",
+          "grams_per_unit": "10",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_trang_nuong",
+      "name_vi": "Bánh tráng nướng",
+      "name_en": "Toasted sesame rice cracker",
+      "aliases": [
+        "bánh đa nướng",
+        "bánh tráng mè",
+        "rice cracker",
+        "banh trang nuong"
+      ],
+      "category": "snacks",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "345",
+      "protein_g": "6.5",
+      "carbs_g": "74.0",
+      "fat_g": "2.5",
+      "fiber_g": "2.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_trang_nuong",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "Miếng ăn kèm",
+          "grams_per_unit": "20",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_dung_mi_quang",
+      "name_vi": "Nước dùng mì Quảng",
+      "name_en": "Mi Quang turmeric braised broth",
+      "aliases": [
+        "nước lèo mì quảng",
+        "nước nhưn mì quảng",
+        "nước dùng mỳ quảng",
+        "nuoc dung mi quang"
+      ],
+      "category": "condiments",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "50",
+      "protein_g": "2.0",
+      "carbs_g": "2.5",
+      "fat_g": "3.5",
+      "fiber_g": null,
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_dung_mi_quang",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần nước xăm xắp",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_dung_pho",
+      "name_vi": "Nước dùng phở bò",
+      "name_en": "Beef pho bone broth",
+      "aliases": [
+        "nước dùng phở",
+        "nước lèo phở",
+        "nuoc dung pho"
+      ],
+      "category": "condiments",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.01",
+      "calories_kcal": "20",
+      "protein_g": "1.8",
+      "carbs_g": "0.8",
+      "fat_g": "1.0",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_dung_pho",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "Phần nước tô vừa",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_rau_song",
+      "name_vi": "Rau sống trộn",
+      "name_en": "Mixed fresh Vietnamese herbs & vegetables",
+      "aliases": [
+        "rau thơm",
+        "giá đỗ",
+        "xà lách",
+        "bắp chuối",
+        "rau răm",
+        "rau song"
+      ],
+      "category": "vegetables",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "20",
+      "protein_g": "1.4",
+      "carbs_g": "3.5",
+      "fat_g": "0.2",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_rau_song",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa rau sống nhỏ",
+          "grams_per_unit": "50",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cha_lua",
+      "name_vi": "Chả lụa / Giò lụa",
+      "name_en": "Vietnamese pork roll (cha lua)",
+      "aliases": [
+        "chả lụa",
+        "giò lụa",
+        "cha lua"
+      ],
+      "category": "meat",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "215",
+      "protein_g": "16.5",
+      "carbs_g": "3.0",
+      "fat_g": "15.2",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cha_lua",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "Lát vừa",
+          "grams_per_unit": "30",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_ga_vang",
+      "name_vi": "Cơm nấu nước luộc gà",
+      "name_en": "Chicken-broth turmeric rice",
+      "aliases": [
+        "cơm vàng",
+        "cơm mỡ gà",
+        "cơm gà vàng",
+        "com ga vang"
+      ],
+      "category": "rice",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "165",
+      "protein_g": "3.0",
+      "carbs_g": "28.5",
+      "fat_g": "4.2",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_ga_vang",
+      "source_version": "0.3.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa cơm gà",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cam",
+      "name_vi": "Cam tươi",
+      "name_en": "Fresh orange",
+      "aliases": [
+        "cam sành",
+        "cam vàng",
+        "cam",
+        "orange"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.73",
+      "density_g_per_ml": null,
+      "calories_kcal": "47",
+      "protein_g": "0.9",
+      "carbs_g": "11.8",
+      "fat_g": "0.1",
+      "fiber_g": "2.4",
+      "sugar_g": "9.4",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cam",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa (phần ăn được)",
+          "grams_per_unit": "130",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_buoi",
+      "name_vi": "Bưởi",
+      "name_en": "Pomelo",
+      "aliases": [
+        "bưởi da xanh",
+        "bưởi năm roi",
+        "pomelo",
+        "buoi"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.62",
+      "density_g_per_ml": null,
+      "calories_kcal": "38",
+      "protein_g": "0.8",
+      "carbs_g": "9.6",
+      "fat_g": "0.1",
+      "fiber_g": "1.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_buoi",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 múi lớn",
+          "grams_per_unit": "60",
+          "source": "calolens_vn_seed"
+        },
+        {
+          "unit": "plate",
+          "label_vi": "Đĩa 3-4 múi",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_oi",
+      "name_vi": "Ổi",
+      "name_en": "Guava",
+      "aliases": [
+        "ổi nữ hoàng",
+        "ổi xá lị",
+        "guava",
+        "oi"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.92",
+      "density_g_per_ml": null,
+      "calories_kcal": "68",
+      "protein_g": "2.6",
+      "carbs_g": "14.3",
+      "fat_g": "1.0",
+      "fiber_g": "5.4",
+      "sugar_g": "8.9",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_oi",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dua_thom",
+      "name_vi": "Dứa / Thơm / Khóm",
+      "name_en": "Pineapple",
+      "aliases": [
+        "dứa",
+        "thơm",
+        "khóm",
+        "pineapple"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.60",
+      "density_g_per_ml": null,
+      "calories_kcal": "50",
+      "protein_g": "0.5",
+      "carbs_g": "13.1",
+      "fat_g": "0.1",
+      "fiber_g": "1.4",
+      "sugar_g": "9.9",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dua_thom",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "1 khoanh vừa",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        },
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa nhỏ",
+          "grams_per_unit": "160",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_sau_rieng",
+      "name_vi": "Sầu riêng",
+      "name_en": "Durian",
+      "aliases": [
+        "múi sầu riêng",
+        "durian",
+        "sau rieng"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.32",
+      "density_g_per_ml": null,
+      "calories_kcal": "147",
+      "protein_g": "1.5",
+      "carbs_g": "27.1",
+      "fat_g": "5.3",
+      "fiber_g": "3.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_sau_rieng",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 múi vừa (bỏ hạt)",
+          "grams_per_unit": "90",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mit",
+      "name_vi": "Mít chín",
+      "name_en": "Ripe jackfruit",
+      "aliases": [
+        "mít",
+        "mít thái",
+        "mít tố nữ",
+        "jackfruit"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.38",
+      "density_g_per_ml": null,
+      "calories_kcal": "95",
+      "protein_g": "1.7",
+      "carbs_g": "23.2",
+      "fat_g": "0.6",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mit",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 múi lớn",
+          "grams_per_unit": "30",
+          "source": "calolens_vn_seed"
+        },
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa nhỏ",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_chom_chom",
+      "name_vi": "Chôm chôm",
+      "name_en": "Rambutan",
+      "aliases": [
+        "rambutan",
+        "chom chom"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.48",
+      "density_g_per_ml": null,
+      "calories_kcal": "82",
+      "protein_g": "0.7",
+      "carbs_g": "20.9",
+      "fat_g": "0.2",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_chom_chom",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "5 quả (phần ăn được)",
+          "grams_per_unit": "75",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nhan",
+      "name_vi": "Nhãn",
+      "name_en": "Longan",
+      "aliases": [
+        "nhãn lồng",
+        "longan",
+        "nhan"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.55",
+      "density_g_per_ml": null,
+      "calories_kcal": "60",
+      "protein_g": "1.3",
+      "carbs_g": "15.1",
+      "fat_g": "0.1",
+      "fiber_g": "1.1",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nhan",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "10 quả (phần ăn được)",
+          "grams_per_unit": "60",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_vai",
+      "name_vi": "Vải thiều",
+      "name_en": "Lychee",
+      "aliases": [
+        "vải",
+        "lychee",
+        "vai thieu"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.60",
+      "density_g_per_ml": null,
+      "calories_kcal": "66",
+      "protein_g": "0.8",
+      "carbs_g": "16.5",
+      "fat_g": "0.4",
+      "fiber_g": "1.3",
+      "sugar_g": "15.2",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_vai",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "10 quả (phần ăn được)",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bo_trai",
+      "name_vi": "Bơ sáp",
+      "name_en": "Avocado",
+      "aliases": [
+        "quả bơ",
+        "trái bơ",
+        "avocado",
+        "bo sap",
+        "bơ"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.72",
+      "density_g_per_ml": null,
+      "calories_kcal": "160",
+      "protein_g": "2.0",
+      "carbs_g": "8.5",
+      "fat_g": "14.7",
+      "fiber_g": "6.7",
+      "sugar_g": "0.7",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bo_trai",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1/2 quả vừa",
+          "grams_per_unit": "85",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_du_du",
+      "name_vi": "Đu đủ chín",
+      "name_en": "Ripe papaya",
+      "aliases": [
+        "đu đủ",
+        "papaya",
+        "du du"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.75",
+      "density_g_per_ml": null,
+      "calories_kcal": "43",
+      "protein_g": "0.5",
+      "carbs_g": "10.8",
+      "fat_g": "0.3",
+      "fiber_g": "1.7",
+      "sugar_g": "7.8",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_du_du",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "1 miếng vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mang_cut",
+      "name_vi": "Măng cụt",
+      "name_en": "Mangosteen",
+      "aliases": [
+        "mangosteen",
+        "mang cut"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.32",
+      "density_g_per_ml": null,
+      "calories_kcal": "73",
+      "protein_g": "0.4",
+      "carbs_g": "17.9",
+      "fat_g": "0.6",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mang_cut",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "3 quả (phần ăn được)",
+          "grams_per_unit": "90",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nho",
+      "name_vi": "Nho tươi",
+      "name_en": "Fresh grapes",
+      "aliases": [
+        "nho",
+        "nho xanh",
+        "nho đỏ",
+        "grapes"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.96",
+      "density_g_per_ml": null,
+      "calories_kcal": "69",
+      "protein_g": "0.7",
+      "carbs_g": "18.1",
+      "fat_g": "0.2",
+      "fiber_g": "0.9",
+      "sugar_g": "15.5",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nho",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 chén nhỏ",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_xoi_xeo",
+      "name_vi": "Xôi xéo",
+      "name_en": "Sticky rice with mung bean and fried shallots",
+      "aliases": [
+        "xoi xeo"
+      ],
+      "category": "rice",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "215",
+      "protein_g": "5.8",
+      "carbs_g": "34.0",
+      "fat_g": "6.2",
+      "fiber_g": "2.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_xoi_xeo",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 gói nhỏ",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        },
+        {
+          "unit": "plate",
+          "label_vi": "1 phần lớn",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_xoi_man",
+      "name_vi": "Xôi mặn",
+      "name_en": "Savory sticky rice",
+      "aliases": [
+        "xôi thập cẩm",
+        "xôi gà xé",
+        "xoi man"
+      ],
+      "category": "rice",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "205",
+      "protein_g": "8.0",
+      "carbs_g": "29.5",
+      "fat_g": "6.0",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_xoi_man",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 hộp vừa",
+          "grams_per_unit": "220",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_chao_ga",
+      "name_vi": "Cháo gà",
+      "name_en": "Chicken rice porridge",
+      "aliases": [
+        "cháo",
+        "chao ga",
+        "chicken congee"
+      ],
+      "category": "rice",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "62",
+      "protein_g": "4.5",
+      "carbs_g": "8.2",
+      "fat_g": "1.2",
+      "fiber_g": "0.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_chao_ga",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_cuon",
+      "name_vi": "Bánh cuốn nhân thịt",
+      "name_en": "Steamed rice rolls with minced pork",
+      "aliases": [
+        "bánh cuốn",
+        "banh cuon"
+      ],
+      "category": "rice",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "132",
+      "protein_g": "5.6",
+      "carbs_g": "18.5",
+      "fat_g": "3.9",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_cuon",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_chung",
+      "name_vi": "Bánh chưng",
+      "name_en": "Square glutinous rice cake",
+      "aliases": [
+        "banh chung"
+      ],
+      "category": "rice",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "210",
+      "protein_g": "5.5",
+      "carbs_g": "31.0",
+      "fat_g": "7.0",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_chung",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 miếng (1/8 bánh)",
+          "grams_per_unit": "125",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_dau_mam_tom",
+      "name_vi": "Bún đậu mắm tôm",
+      "name_en": "Vermicelli with fried tofu and shrimp paste",
+      "aliases": [
+        "bún đậu",
+        "bun dau mam tom"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "168",
+      "protein_g": "7.8",
+      "carbs_g": "16.0",
+      "fat_g": "8.1",
+      "fiber_g": "1.1",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_dau_mam_tom",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 mẹt vừa",
+          "grams_per_unit": "380",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_ca",
+      "name_vi": "Bún cá",
+      "name_en": "Fish noodle soup",
+      "aliases": [
+        "bun ca",
+        "bún cá rô đồng"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "82",
+      "protein_g": "5.2",
+      "carbs_g": "10.5",
+      "fat_g": "2.1",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_ca",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_hu_tieu",
+      "name_vi": "Hủ tiếu Nam Vang",
+      "name_en": "Phnom Penh style clear noodle soup",
+      "aliases": [
+        "hủ tiếu",
+        "hu tieu",
+        "hu tieu nam vang"
+      ],
+      "category": "noodles",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "92",
+      "protein_g": "5.0",
+      "carbs_g": "12.5",
+      "fat_g": "2.4",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_hu_tieu",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_canh_cua",
+      "name_vi": "Bánh canh cua",
+      "name_en": "Crab thick noodle soup",
+      "aliases": [
+        "bánh canh",
+        "banh canh cua"
+      ],
+      "category": "noodles",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "98",
+      "protein_g": "4.8",
+      "carbs_g": "13.8",
+      "fat_g": "2.6",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_canh_cua",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_beo",
+      "name_vi": "Bánh bèo chén",
+      "name_en": "Hue steamed rice cakes",
+      "aliases": [
+        "bánh bèo",
+        "banh beo"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "118",
+      "protein_g": "3.8",
+      "carbs_g": "19.0",
+      "fat_g": "3.0",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_beo",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 khay 6 chén",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_bot_loc",
+      "name_vi": "Bánh bột lọc",
+      "name_en": "Tapioca shrimp and pork dumplings",
+      "aliases": [
+        "banh bot loc",
+        "bánh lọc"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "148",
+      "protein_g": "4.5",
+      "carbs_g": "24.0",
+      "fat_g": "3.8",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_bot_loc",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "5 cái vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_goi_cuon",
+      "name_vi": "Gỏi cuốn tôm thịt",
+      "name_en": "Fresh Vietnamese summer rolls",
+      "aliases": [
+        "gỏi cuốn",
+        "goi cuon",
+        "fresh spring roll"
+      ],
+      "category": "snacks",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "125",
+      "protein_g": "6.8",
+      "carbs_g": "17.5",
+      "fat_g": "3.0",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_goi_cuon",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cuốn vừa",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_cha_gio",
+      "name_vi": "Chả giò / Nem rán",
+      "name_en": "Crispy fried spring rolls",
+      "aliases": [
+        "chả giò",
+        "nem rán",
+        "chả ram",
+        "cha gio",
+        "nem ran"
+      ],
+      "category": "snacks",
+      "preparation_method": "deep_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "265",
+      "protein_g": "8.5",
+      "carbs_g": "22.5",
+      "fat_g": "15.6",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_cha_gio",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cuốn vừa",
+          "grams_per_unit": "45",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_che_ba_mau",
+      "name_vi": "Chè ba màu",
+      "name_en": "Three-color Vietnamese sweet bean dessert",
+      "aliases": [
+        "chè",
+        "chè đậu",
+        "che ba mau"
+      ],
+      "category": "snacks",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.05",
+      "calories_kcal": "132",
+      "protein_g": "2.6",
+      "carbs_g": "23.5",
+      "fat_g": "3.1",
+      "fiber_g": "1.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_che_ba_mau",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa",
+          "grams_per_unit": "280",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_thit_kho_tau",
+      "name_vi": "Thịt kho tàu",
+      "name_en": "Caramelized braised pork belly with egg",
+      "aliases": [
+        "thịt kho hột vịt",
+        "thịt kho trứng",
+        "thit kho tau"
+      ],
+      "category": "meat",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "205",
+      "protein_g": "13.5",
+      "carbs_g": "4.5",
+      "fat_g": "14.8",
+      "fiber_g": "0.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_thit_kho_tau",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 phần ăn kèm cơm",
+          "grams_per_unit": "140",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ca_kho_to",
+      "name_vi": "Cá kho tộ",
+      "name_en": "Caramelized braised fish in clay pot",
+      "aliases": [
+        "cá kho",
+        "ca kho to"
+      ],
+      "category": "seafood",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "0.85",
+      "density_g_per_ml": null,
+      "calories_kcal": "168",
+      "protein_g": "17.5",
+      "carbs_g": "5.2",
+      "fat_g": "8.5",
+      "fiber_g": "0.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_kho_to",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 khúc vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_canh_chua_ca",
+      "name_vi": "Canh chua cá",
+      "name_en": "Vietnamese sweet and sour fish soup",
+      "aliases": [
+        "canh chua",
+        "canh chua ca"
+      ],
+      "category": "seafood",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "0.95",
+      "density_g_per_ml": "1.01",
+      "calories_kcal": "48",
+      "protein_g": "4.5",
+      "carbs_g": "4.2",
+      "fat_g": "1.5",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_canh_chua_ca",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "300",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_rau_cu_luoc",
+      "name_vi": "Rau củ luộc thập cẩm",
+      "name_en": "Mixed boiled vegetables",
+      "aliases": [
+        "rau luộc",
+        "rau cu luoc",
+        "boiled vegetables"
+      ],
+      "category": "vegetables",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "32",
+      "protein_g": "1.6",
+      "carbs_g": "6.0",
+      "fat_g": "0.2",
+      "fiber_g": "2.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_rau_cu_luoc",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_mia",
+      "name_vi": "Nước mía",
+      "name_en": "Fresh sugarcane juice",
+      "aliases": [
+        "nuoc mia",
+        "sugarcane juice"
+      ],
+      "category": "drinks",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.07",
+      "calories_kcal": "78",
+      "protein_g": "0.2",
+      "carbs_g": "19.3",
+      "fat_g": "0.0",
+      "fiber_g": "0.1",
+      "sugar_g": "18.5",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_mia",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa (350 ml)",
+          "grams_per_unit": "375",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nuoc_dua_tuoi",
+      "name_vi": "Nước dừa tươi",
+      "name_en": "Fresh coconut water",
+      "aliases": [
+        "nước dừa",
+        "nuoc dua",
+        "dừa",
+        "coconut water"
+      ],
+      "category": "drinks",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "19",
+      "protein_g": "0.7",
+      "carbs_g": "3.7",
+      "fat_g": "0.2",
+      "fiber_g": "1.1",
+      "sugar_g": "2.6",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nuoc_dua_tuoi",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 trái / ly (300 ml)",
+          "grams_per_unit": "306",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_sinh_to_bo",
+      "name_vi": "Sinh tố bơ",
+      "name_en": "Avocado smoothie",
+      "aliases": [
+        "sinh to bo",
+        "avocado smoothie"
+      ],
+      "category": "drinks",
+      "preparation_method": "blended",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "142",
+      "protein_g": "2.1",
+      "carbs_g": "14.5",
+      "fat_g": "8.4",
+      "fiber_g": "2.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_sinh_to_bo",
+      "source_version": "0.4.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa (350 ml)",
+          "grams_per_unit": "357",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_man_roi",
+      "name_vi": "Mận / Roi",
+      "name_en": "Rose apple / wax apple",
+      "aliases": [
+        "quả roi",
+        "trái mận",
+        "man roi",
+        "rose apple"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.95",
+      "density_g_per_ml": null,
+      "calories_kcal": "25",
+      "protein_g": "0.6",
+      "carbs_g": "5.7",
+      "fat_g": "0.3",
+      "fiber_g": "1.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_man_roi",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa",
+          "grams_per_unit": "70",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_coc",
+      "name_vi": "Cóc xanh",
+      "name_en": "Ambarella / hog plum",
+      "aliases": [
+        "quả cóc",
+        "trái cóc",
+        "coc xanh",
+        "ambarella"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.65",
+      "density_g_per_ml": null,
+      "calories_kcal": "44",
+      "protein_g": "0.8",
+      "carbs_g": "10.3",
+      "fat_g": "0.1",
+      "fiber_g": "2.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_coc",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa (gọt vỏ)",
+          "grams_per_unit": "60",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_le",
+      "name_vi": "Lê tươi",
+      "name_en": "Fresh pear",
+      "aliases": [
+        "quả lê",
+        "lê đường",
+        "pear"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.90",
+      "density_g_per_ml": null,
+      "calories_kcal": "57",
+      "protein_g": "0.4",
+      "carbs_g": "15.2",
+      "fat_g": "0.1",
+      "fiber_g": "3.1",
+      "sugar_g": "9.8",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_le",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa",
+          "grams_per_unit": "170",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dua_luoi",
+      "name_vi": "Dưa lưới",
+      "name_en": "Cantaloupe / honeydew melon",
+      "aliases": [
+        "dua luoi",
+        "cantaloupe",
+        "melon"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.65",
+      "density_g_per_ml": null,
+      "calories_kcal": "34",
+      "protein_g": "0.8",
+      "carbs_g": "8.2",
+      "fat_g": "0.2",
+      "fiber_g": "0.9",
+      "sugar_g": "7.9",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dua_luoi",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "1 miếng vừa",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_na_mang_cau",
+      "name_vi": "Na / Mãng cầu ta",
+      "name_en": "Sugar apple / custard apple",
+      "aliases": [
+        "quả na",
+        "mãng cầu ta",
+        "na dai",
+        "sugar apple"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.52",
+      "density_g_per_ml": null,
+      "calories_kcal": "94",
+      "protein_g": "2.1",
+      "carbs_g": "23.6",
+      "fat_g": "0.3",
+      "fiber_g": "4.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_na_mang_cau",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa (bỏ vỏ hạt)",
+          "grams_per_unit": "110",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_hong_xiem",
+      "name_vi": "Hồng xiêm / Sapoche",
+      "name_en": "Sapodilla",
+      "aliases": [
+        "sapoche",
+        "hồng xiêm",
+        "sa pô chê",
+        "sapodilla"
+      ],
+      "category": "fruits",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.80",
+      "density_g_per_ml": null,
+      "calories_kcal": "83",
+      "protein_g": "0.4",
+      "carbs_g": "20.0",
+      "fat_g": "1.1",
+      "fiber_g": "5.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_hong_xiem",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa",
+          "grams_per_unit": "100",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_ga_luoc",
+      "name_vi": "Gà luộc",
+      "name_en": "Poached chicken",
+      "aliases": [
+        "thịt gà luộc",
+        "ga luoc",
+        "boiled chicken"
+      ],
+      "category": "meat",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.78",
+      "density_g_per_ml": null,
+      "calories_kcal": "165",
+      "protein_g": "24.5",
+      "carbs_g": "0.0",
+      "fat_g": "7.0",
+      "fiber_g": "0.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ga_luoc",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 phần thịt chặt",
+          "grams_per_unit": "150",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_mi_pate",
+      "name_vi": "Bánh mì patê",
+      "name_en": "Vietnamese pate baguette",
+      "aliases": [
+        "bánh mì pate",
+        "banh mi pate"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "278",
+      "protein_g": "9.8",
+      "carbs_g": "31.5",
+      "fat_g": "12.2",
+      "fiber_g": "1.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_pate",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 ổ vừa",
+          "grams_per_unit": "175",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_bao",
+      "name_vi": "Bánh bao nhân thịt",
+      "name_en": "Steamed pork bun",
+      "aliases": [
+        "bánh bao",
+        "banh bao"
+      ],
+      "category": "snacks",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "235",
+      "protein_g": "8.2",
+      "carbs_g": "33.5",
+      "fat_g": "7.5",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_bao",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cái vừa",
+          "grams_per_unit": "140",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_moc",
+      "name_vi": "Bún mọc",
+      "name_en": "Pork meatball rice vermicelli soup",
+      "aliases": [
+        "bun moc"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "86",
+      "protein_g": "4.9",
+      "carbs_g": "11.2",
+      "fat_g": "2.4",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_moc",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_mi_vit_tiem",
+      "name_vi": "Mì vịt tiềm",
+      "name_en": "Braised duck egg noodle soup",
+      "aliases": [
+        "mi vit tiem"
+      ],
+      "category": "noodles",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "132",
+      "protein_g": "7.2",
+      "carbs_g": "13.0",
+      "fat_g": "5.6",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_mi_vit_tiem",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "520",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_chao_suon",
+      "name_vi": "Cháo sườn",
+      "name_en": "Pork rib rice porridge",
+      "aliases": [
+        "chao suon"
+      ],
+      "category": "rice",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "78",
+      "protein_g": "3.8",
+      "carbs_g": "10.5",
+      "fat_g": "2.3",
+      "fiber_g": "0.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_chao_suon",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "380",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_rang_dua_bo",
+      "name_vi": "Cơm rang dưa bò",
+      "name_en": "Pickled mustard greens beef fried rice",
+      "aliases": [
+        "cơm chiên dưa bò",
+        "com rang dua bo"
+      ],
+      "category": "rice",
+      "preparation_method": "fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "198",
+      "protein_g": "7.8",
+      "carbs_g": "24.5",
+      "fat_g": "7.6",
+      "fiber_g": "1.1",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_rang_dua_bo",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "320",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bo_kho",
+      "name_vi": "Bò kho",
+      "name_en": "Vietnamese spiced beef stew",
+      "aliases": [
+        "bo kho",
+        "beef stew"
+      ],
+      "category": "meat",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "112",
+      "protein_g": "10.2",
+      "carbs_g": "6.5",
+      "fat_g": "5.0",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bo_kho",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "320",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_canh_bi_do",
+      "name_vi": "Canh bí đỏ thịt bằm",
+      "name_en": "Pumpkin and minced pork soup",
+      "aliases": [
+        "canh bí đỏ",
+        "canh bi do"
+      ],
+      "category": "vegetables",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.01",
+      "calories_kcal": "42",
+      "protein_g": "2.2",
+      "carbs_g": "5.4",
+      "fat_g": "1.3",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_canh_bi_do",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 chén vừa",
+          "grams_per_unit": "220",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_canh_rau_ngot",
+      "name_vi": "Canh rau ngót thịt bằm",
+      "name_en": "Katuk leaf and minced pork soup",
+      "aliases": [
+        "canh rau ngót",
+        "canh rau ngot"
+      ],
+      "category": "vegetables",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.01",
+      "calories_kcal": "34",
+      "protein_g": "2.8",
+      "carbs_g": "3.0",
+      "fat_g": "1.2",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_canh_rau_ngot",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 chén vừa",
+          "grams_per_unit": "220",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_dau_hu_sot_ca",
+      "name_vi": "Đậu hũ sốt cà chua",
+      "name_en": "Tofu in tomato sauce",
+      "aliases": [
+        "đậu phụ sốt cà chua",
+        "dau hu sot ca"
+      ],
+      "category": "vegetarian",
+      "preparation_method": "braised",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "118",
+      "protein_g": "7.8",
+      "carbs_g": "6.2",
+      "fat_g": "6.8",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_dau_hu_sot_ca",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 phần vừa",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_trung_vit_lon",
+      "name_vi": "Trứng vịt lộn",
+      "name_en": "Balut / fertilized duck egg",
+      "aliases": [
+        "hột vịt lộn",
+        "trung vit lon",
+        "balut"
+      ],
+      "category": "snacks",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.85",
+      "density_g_per_ml": null,
+      "calories_kcal": "182",
+      "protein_g": "13.6",
+      "carbs_g": "2.0",
+      "fat_g": "13.2",
+      "fiber_g": "0.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_trung_vit_lon",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 quả vừa",
+          "grams_per_unit": "70",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_tra_chanh",
+      "name_vi": "Trà chanh",
+      "name_en": "Vietnamese iced lemon tea",
+      "aliases": [
+        "tra chanh",
+        "lemon iced tea"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "36",
+      "protein_g": "0.0",
+      "carbs_g": "9.0",
+      "fat_g": "0.0",
+      "fiber_g": "0.0",
+      "sugar_g": "8.6",
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tra_chanh",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa (350 ml)",
+          "grams_per_unit": "357",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_che_thai",
+      "name_vi": "Chè Thái",
+      "name_en": "Thai-style Vietnamese sweet fruit dessert",
+      "aliases": [
+        "che thai"
+      ],
+      "category": "snacks",
+      "preparation_method": "mixed",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.05",
+      "calories_kcal": "145",
+      "protein_g": "1.8",
+      "carbs_g": "24.5",
+      "fat_g": "4.4",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_che_thai",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa",
+          "grams_per_unit": "300",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_sua_dau_nanh",
+      "name_vi": "Sữa đậu nành",
+      "name_en": "Soy milk",
+      "aliases": [
+        "sua dau nanh",
+        "soy milk"
+      ],
+      "category": "drinks",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "54",
+      "protein_g": "3.3",
+      "carbs_g": "6.0",
+      "fat_g": "1.8",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_sua_dau_nanh",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa (250 ml)",
+          "grams_per_unit": "258",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_flan",
+      "name_vi": "Bánh flan / Caramel",
+      "name_en": "Creme caramel / flan",
+      "aliases": [
+        "bánh flan",
+        "caramen",
+        "banh flan"
+      ],
+      "category": "snacks",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "152",
+      "protein_g": "4.5",
+      "carbs_g": "22.0",
+      "fat_g": "5.1",
+      "fiber_g": "0.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_flan",
+      "source_version": "0.5.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cái vừa",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_gio",
+      "name_vi": "Bánh giò",
+      "name_en": "Vietnamese pyramid rice dumpling",
+      "aliases": [
+        "banh gio",
+        "bánh giò thịt"
+      ],
+      "category": "snacks",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "142",
+      "protein_g": "5.2",
+      "carbs_g": "19.5",
+      "fat_g": "4.8",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_gio",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cái vừa",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bun_mam",
+      "name_vi": "Bún mắm",
+      "name_en": "Fermented fish broth vermicelli soup",
+      "aliases": [
+        "bun mam",
+        "bún mắm miền tây"
+      ],
+      "category": "vermicelli",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "96",
+      "protein_g": "5.8",
+      "carbs_g": "11.2",
+      "fat_g": "3.1",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_mam",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "520",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nem_chua",
+      "name_vi": "Nem chua",
+      "name_en": "Vietnamese fermented pork roll",
+      "aliases": [
+        "nem chua"
+      ],
+      "category": "snacks",
+      "preparation_method": "fermented",
+      "is_cooked": false,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "158",
+      "protein_g": "17.5",
+      "carbs_g": "8.5",
+      "fat_g": "6.0",
+      "fiber_g": "0.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nem_chua",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cái vừa",
+          "grams_per_unit": "30",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_duc",
+      "name_vi": "Bánh đúc",
+      "name_en": "Steamed rice cake with minced pork",
+      "aliases": [
+        "banh duc",
+        "bánh đúc nóng"
+      ],
+      "category": "snacks",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "112",
+      "protein_g": "3.5",
+      "carbs_g": "18.0",
+      "fat_g": "2.9",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_duc",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 chén vừa",
+          "grams_per_unit": "220",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_pia",
+      "name_vi": "Bánh pía",
+      "name_en": "Soc Trang flaky mung bean durian pastry",
+      "aliases": [
+        "banh pia"
+      ],
+      "category": "snacks",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "392",
+      "protein_g": "6.5",
+      "carbs_g": "56.0",
+      "fat_g": "15.8",
+      "fiber_g": "2.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_pia",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cái nhỏ",
+          "grams_per_unit": "75",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_khot",
+      "name_vi": "Bánh khọt",
+      "name_en": "Crispy mini savory shrimp rice pancakes",
+      "aliases": [
+        "banh khot"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "pan_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "198",
+      "protein_g": "6.2",
+      "carbs_g": "21.0",
+      "fat_g": "9.9",
+      "fiber_g": "1.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_khot",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa 6 cái",
+          "grams_per_unit": "180",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_can",
+      "name_vi": "Bánh căn",
+      "name_en": "Grilled mini rice flour cakes",
+      "aliases": [
+        "banh can"
+      ],
+      "category": "central_specialties",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "164",
+      "protein_g": "6.5",
+      "carbs_g": "22.0",
+      "fat_g": "5.5",
+      "fiber_g": "0.7",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_can",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 phần 4 cặp",
+          "grams_per_unit": "190",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_tet",
+      "name_vi": "Bánh tét",
+      "name_en": "Cylindrical glutinous rice cake",
+      "aliases": [
+        "banh tet"
+      ],
+      "category": "rice",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "215",
+      "protein_g": "5.2",
+      "carbs_g": "32.0",
+      "fat_g": "7.3",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_tet",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "slice",
+          "label_vi": "1 khoanh vừa",
+          "grams_per_unit": "120",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_chao_long",
+      "name_vi": "Cháo lòng",
+      "name_en": "Pork offal rice porridge",
+      "aliases": [
+        "chao long"
+      ],
+      "category": "rice",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "88",
+      "protein_g": "5.4",
+      "carbs_g": "8.6",
+      "fat_g": "3.5",
+      "fiber_g": "0.3",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_chao_long",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "420",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_cu_do",
+      "name_vi": "Bánh cu đơ",
+      "name_en": "Ha Tinh peanut molasses rice wafer candy",
+      "aliases": [
+        "bánh cu đơ",
+        "banh cu do"
+      ],
+      "category": "snacks",
+      "preparation_method": "cooked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "445",
+      "protein_g": "10.5",
+      "carbs_g": "60.0",
+      "fat_g": "18.1",
+      "fiber_g": "3.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_cu_do",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 miếng nhỏ",
+          "grams_per_unit": "40",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_nem_nuong",
+      "name_vi": "Nem nướng",
+      "name_en": "Vietnamese grilled pork skewers",
+      "aliases": [
+        "nem nuong",
+        "nem nướng nha trang"
+      ],
+      "category": "meat",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "235",
+      "protein_g": "15.5",
+      "carbs_g": "12.0",
+      "fat_g": "13.9",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_nem_nuong",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 xiên / phần nhỏ",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_mi_cay",
+      "name_vi": "Bánh mì cay Hải Phòng",
+      "name_en": "Hai Phong spicy mini pate baguette",
+      "aliases": [
+        "banh mi cay",
+        "bánh mì que"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "285",
+      "protein_g": "10.0",
+      "carbs_g": "34.0",
+      "fat_g": "12.1",
+      "fiber_g": "1.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_cay",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 ổ que",
+          "grams_per_unit": "55",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_chay_gion",
+      "name_vi": "Cơm cháy chà bông",
+      "name_en": "Crispy scorched rice with pork floss",
+      "aliases": [
+        "cơm cháy",
+        "com chay gion",
+        "cơm cháy ninh bình"
+      ],
+      "category": "snacks",
+      "preparation_method": "fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "442",
+      "protein_g": "11.5",
+      "carbs_g": "64.0",
+      "fat_g": "15.5",
+      "fiber_g": "1.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_chay_gion",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "1 miếng / gói nhỏ",
+          "grams_per_unit": "50",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_bo_bia",
+      "name_vi": "Bò bía",
+      "name_en": "Vietnamese jicama and sausage rice paper roll",
+      "aliases": [
+        "bo bia"
+      ],
+      "category": "snacks",
+      "preparation_method": "raw",
+      "is_cooked": false,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "135",
+      "protein_g": "4.2",
+      "carbs_g": "20.5",
+      "fat_g": "4.0",
+      "fiber_g": "1.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bo_bia",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cuốn vừa",
+          "grams_per_unit": "65",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_dau_xanh",
+      "name_vi": "Bánh đậu xanh",
+      "name_en": "Hai Duong mung bean cake",
+      "aliases": [
+        "banh dau xanh"
+      ],
+      "category": "snacks",
+      "preparation_method": "processed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "418",
+      "protein_g": "9.5",
+      "carbs_g": "63.0",
+      "fat_g": "14.2",
+      "fiber_g": "2.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_dau_xanh",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 viên vuông nhỏ",
+          "grams_per_unit": "15",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_banh_da_cua",
+      "name_vi": "Bánh đa cua Hải Phòng",
+      "name_en": "Hai Phong red rice noodle crab soup",
+      "aliases": [
+        "bánh đa cua",
+        "banh da cua"
+      ],
+      "category": "noodles",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "89",
+      "protein_g": "5.1",
+      "carbs_g": "11.5",
+      "fat_g": "2.5",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_da_cua",
+      "source_version": "0.6.0-pending-review",
+      "verification_status": "pending_review",
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "500",
+          "source": "calolens_vn_seed"
+        }
+      ]
+    },
+    {
+      "food_id": "vn_com_chien_duong_chau",
+      "name_vi": "Cơm chiên Dương Châu",
+      "name_en": "Yangzhou fried rice",
+      "aliases": [
+        "cơm rang dương châu",
+        "com chien duong chau",
+        "com rang duong chau",
+        "fried rice"
+      ],
+      "category": "rice",
+      "preparation_method": "stir_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "175",
+      "protein_g": "6.5",
+      "carbs_g": "23.5",
+      "fat_g": "6.1",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "300",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_chien_duong_chau",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_bun_thang",
+      "name_vi": "Bún thang",
+      "name_en": "Hanoi vermicelli soup with chicken, egg & pork roll",
+      "aliases": [
+        "bun thang",
+        "bún thang hà nội"
+      ],
+      "category": "noodles",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "84",
+      "protein_g": "5.2",
+      "carbs_g": "10.8",
+      "fat_g": "2.2",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_thang",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_bun_oc",
+      "name_vi": "Bún ốc",
+      "name_en": "Vietnamese snail vermicelli soup",
+      "aliases": [
+        "bun oc",
+        "bún ốc hà nội"
+      ],
+      "category": "noodles",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "78",
+      "protein_g": "4.8",
+      "carbs_g": "10.5",
+      "fat_g": "1.9",
+      "fiber_g": "0.7",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "480",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bun_oc",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_chao_vit",
+      "name_vi": "Cháo vịt",
+      "name_en": "Duck rice porridge",
+      "aliases": [
+        "chao vit"
+      ],
+      "category": "rice",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "82",
+      "protein_g": "4.6",
+      "carbs_g": "10.2",
+      "fat_g": "2.5",
+      "fiber_g": "0.4",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô vừa",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_chao_vit",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_com_nieu",
+      "name_vi": "Cơm niêu",
+      "name_en": "Claypot rice",
+      "aliases": [
+        "com nieu",
+        "cơm niêu sài gòn"
+      ],
+      "category": "rice",
+      "preparation_method": "baked",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "142",
+      "protein_g": "2.9",
+      "carbs_g": "30.0",
+      "fat_g": "1.1",
+      "fiber_g": "0.5",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 niêu vừa",
+          "grams_per_unit": "220",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_nieu",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_com_chay_kho_quet",
+      "name_vi": "Cơm cháy kho quẹt",
+      "name_en": "Crispy scorched rice with caramelized dipping sauce",
+      "aliases": [
+        "com chay kho quet",
+        "cơm cháy chấm kho quẹt"
+      ],
+      "category": "snacks",
+      "preparation_method": "deep_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "295",
+      "protein_g": "6.8",
+      "carbs_g": "42.5",
+      "fat_g": "10.9",
+      "fiber_g": "1.0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "160",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_com_chay_kho_quet",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_banh_mi_chao",
+      "name_vi": "Bánh mì chảo",
+      "name_en": "Sizzling pan banh mi with egg & pate",
+      "aliases": [
+        "banh mi chao"
+      ],
+      "category": "banh_mi",
+      "preparation_method": "pan_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "205",
+      "protein_g": "9.2",
+      "carbs_g": "21.0",
+      "fat_g": "9.4",
+      "fiber_g": "1.1",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 chảo kèm bánh mì",
+          "grams_per_unit": "320",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_mi_chao",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_lau_thai",
+      "name_vi": "Lẩu Thái",
+      "name_en": "Thai hotpot (Vietnamese style)",
+      "aliases": [
+        "lau thai",
+        "lẩu thái chua cay"
+      ],
+      "category": "seafood",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "78",
+      "protein_g": "5.4",
+      "carbs_g": "5.8",
+      "fat_g": "3.7",
+      "fiber_g": "0.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 chén ăn",
+          "grams_per_unit": "350",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_lau_thai",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_lau_ga_la_e",
+      "name_vi": "Lẩu gà lá é",
+      "name_en": "Chicken hotpot with lemon basil",
+      "aliases": [
+        "lau ga la e",
+        "lẩu gà lá é đà lạt"
+      ],
+      "category": "meat",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "84",
+      "protein_g": "7.2",
+      "carbs_g": "3.5",
+      "fat_g": "4.6",
+      "fiber_g": "0.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô ăn",
+          "grams_per_unit": "350",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_lau_ga_la_e",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_goi_ga_xe_phay",
+      "name_vi": "Gỏi gà xé phay",
+      "name_en": "Shredded chicken Vietnamese salad",
+      "aliases": [
+        "goi ga xe phay",
+        "gỏi gà bắp cải"
+      ],
+      "category": "vegetables",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "124",
+      "protein_g": "12.5",
+      "carbs_g": "7.2",
+      "fat_g": "5.0",
+      "fiber_g": "1.6",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_goi_ga_xe_phay",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_goi_ngo_sen",
+      "name_vi": "Gỏi ngó sen tôm thịt",
+      "name_en": "Lotus stem salad with shrimp & pork",
+      "aliases": [
+        "gỏi ngó sen",
+        "goi ngo sen"
+      ],
+      "category": "vegetables",
+      "preparation_method": "mixed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "108",
+      "protein_g": "7.8",
+      "carbs_g": "9.5",
+      "fat_g": "4.3",
+      "fiber_g": "1.9",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 đĩa vừa",
+          "grams_per_unit": "200",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_goi_ngo_sen",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_bo_la_lot",
+      "name_vi": "Bò lá lốt",
+      "name_en": "Grilled beef wrapped in betel leaves",
+      "aliases": [
+        "bo la lot",
+        "bò nướng lá lốt"
+      ],
+      "category": "meat",
+      "preparation_method": "grilled",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "232",
+      "protein_g": "17.8",
+      "carbs_g": "4.5",
+      "fat_g": "15.9",
+      "fiber_g": "0.8",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "piece",
+          "label_vi": "1 cuốn nhỏ",
+          "grams_per_unit": "25",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bo_la_lot",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_bo_ne",
+      "name_vi": "Bò né",
+      "name_en": "Sizzling beef steak with egg & pate",
+      "aliases": [
+        "bo ne",
+        "bò né ốp la"
+      ],
+      "category": "meat",
+      "preparation_method": "pan_fried",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "192",
+      "protein_g": "14.5",
+      "carbs_g": "8.2",
+      "fat_g": "11.2",
+      "fiber_g": "0.7",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "plate",
+          "label_vi": "1 phần chảo (chưa tính bánh mì)",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bo_ne",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_oc_luoc",
+      "name_vi": "Ốc luộc",
+      "name_en": "Boiled snails with lemongrass",
+      "aliases": [
+        "oc luoc",
+        "ốc bươu luộc"
+      ],
+      "category": "seafood",
+      "preparation_method": "boiled",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "0.40",
+      "density_g_per_ml": null,
+      "calories_kcal": "92",
+      "protein_g": "16.1",
+      "carbs_g": "2.4",
+      "fat_g": "1.8",
+      "fiber_g": "0",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "bowl",
+          "label_vi": "1 tô cả vỏ (~100g thịt)",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_oc_luoc",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_ca_phe_den_da",
+      "name_vi": "Cà phê đen đá",
+      "name_en": "Vietnamese iced black coffee",
+      "aliases": [
+        "ca phe den da",
+        "cà phê đen",
+        "cafe đen đá"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.01",
+      "calories_kcal": "18",
+      "protein_g": "0.2",
+      "carbs_g": "4.2",
+      "fat_g": "0.0",
+      "fiber_g": null,
+      "sugar_g": "3.8",
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa (ít đường)",
+          "grams_per_unit": "250",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_ca_phe_den_da",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_tra_tac",
+      "name_vi": "Trà tắc",
+      "name_en": "Iced kumquat tea",
+      "aliases": [
+        "tra tac",
+        "trà quất"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.02",
+      "calories_kcal": "38",
+      "protein_g": "0.1",
+      "carbs_g": "9.4",
+      "fat_g": "0.0",
+      "fiber_g": null,
+      "sugar_g": "8.8",
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa",
+          "grams_per_unit": "400",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_tra_tac",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_bac_xiu",
+      "name_vi": "Bạc xỉu",
+      "name_en": "Vietnamese white iced coffee (heavy milk)",
+      "aliases": [
+        "bac xiu",
+        "bạc xỉu đá"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.04",
+      "calories_kcal": "116",
+      "protein_g": "2.4",
+      "carbs_g": "16.8",
+      "fat_g": "4.3",
+      "fiber_g": null,
+      "sugar_g": "15.0",
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa",
+          "grams_per_unit": "260",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_bac_xiu",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_matcha_latte",
+      "name_vi": "Matcha latte",
+      "name_en": "Iced matcha latte",
+      "aliases": [
+        "matcha sữa",
+        "trà xanh latte"
+      ],
+      "category": "drinks",
+      "preparation_method": "brewed",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": "1.03",
+      "calories_kcal": "82",
+      "protein_g": "2.8",
+      "carbs_g": "11.5",
+      "fat_g": "2.7",
+      "fiber_g": null,
+      "sugar_g": "9.5",
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly vừa",
+          "grams_per_unit": "350",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_matcha_latte",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_banh_trang_phoi_suong",
+      "name_vi": "Bánh tráng phơi sương",
+      "name_en": "Dew-wetted Tay Ninh rice paper",
+      "aliases": [
+        "banh trang phoi suong",
+        "bánh tráng tây ninh"
+      ],
+      "category": "snacks",
+      "preparation_method": "steamed",
+      "is_cooked": true,
+      "is_composite_dish": false,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "286",
+      "protein_g": "4.8",
+      "carbs_g": "63.0",
+      "fat_g": "1.6",
+      "fiber_g": "1.2",
+      "sugar_g": null,
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "package",
+          "label_vi": "1 phần ăn vặt",
+          "grams_per_unit": "80",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_banh_trang_phoi_suong",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    },
+    {
+      "food_id": "vn_che_buoi",
+      "name_vi": "Chè bưởi",
+      "name_en": "Vietnamese pomelo & mung bean sweet soup",
+      "aliases": [
+        "che buoi"
+      ],
+      "category": "snacks",
+      "preparation_method": "simmered",
+      "is_cooked": true,
+      "is_composite_dish": true,
+      "edible_portion_ratio": "1.0",
+      "density_g_per_ml": null,
+      "calories_kcal": "138",
+      "protein_g": "2.6",
+      "carbs_g": "23.4",
+      "fat_g": "3.8",
+      "fiber_g": "1.4",
+      "sugar_g": "14.5",
+      "sodium_mg": null,
+      "serving_units": [
+        {
+          "unit": "cup",
+          "label_vi": "1 ly/chén vừa",
+          "grams_per_unit": "260",
+          "source": "calolens_vn_seed"
+        }
+      ],
+      "data_source": "calolens_vn_seed",
+      "source_record_id": "seed-vn_che_buoi",
+      "source_version": "0.7.0-pending-review",
+      "verification_status": "pending_review"
+    }
+  ]
+}

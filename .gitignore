@@ -1,0 +1,85 @@
+# CaloLens .gitignore
+
+# Python
+.venv/
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Flutter / Dart
+apps/mobile/.dart_tool/
+apps/mobile/.packages
+apps/mobile/build/
+apps/mobile/.flutter-plugins
+apps/mobile/.flutter-plugins-dependencies
+apps/mobile/pubspec.lock
+apps/mobile/ios/Pods/
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+
+# Node / Admin
+node_modules/
+apps/admin/node_modules/
+apps/admin/dist/
+apps/admin/.next/
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*.keystore
+*.apk
+*.aab
+
+# Generated deployment build output & local link state
+deploy/vercel/dist/
+.vercel/
+
+# Datasets & Private User Media (NEVER commit user food photos or raw dumps)
+datasets/raw/
+datasets/private/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+dump*.sql
+
+# Model Weights & Large Binaries
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.weights
+*.safetensors
+*.ckpt
+*.bin
+*.h5
+
+# Graphify transient artifacts
+graphify-out/.graphify_*
+graphify-out/cache/
+graphify-out/.needs_update
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+.obsidian/workspace*.json
+.obsidian/cache

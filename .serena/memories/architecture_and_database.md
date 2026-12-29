@@ -1,0 +1,5 @@
+# Architecture & Database
+- Backend layers: `api/v1/` (auth, food, analysis, meals, nutrition, recipes, statistics, feedback), `core/` (config, logging with redaction, errors envelope), `middleware/request_id.py`, `schemas/` (common, nutrition, analysis), `services/` (ai_provider, nutrition_calculator), `models/`, `repositories/`, `workers/`.
+- Database (28 tables documented in `docs/CaloLens-Vault/04-Database/Tables.md`): profiles, nutrition_goals, dietary_preferences, food_categories, foods, food_aliases, nutrition_sources, food_nutrients, serving_units, recipes, recipe_ingredients, meals, meal_items, food_scans, scan_predictions, portion_estimates, user_corrections, packaged_products, barcode_records, nutrition_label_scans, favorite_foods, water_logs, weight_logs, notifications, model_versions, feedback, audit_logs, user_consents.
+- Offline Sync: Drift/SQLite local-first with UUID PKs and idempotent Guest -> Registered migration.
+- Private Storage: `meal-photos` and `nutrition-labels` buckets private, accessed via temporary signed URLs.

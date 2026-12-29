@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaloLens Admin Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <div>
+        <h1>CaloLens Admin</h1>
+        <p class="subtitle">Quản trị dữ liệu dinh dưỡng, kiểm duyệt món ăn &amp; phiên bản mô hình</p>
+      </div>
+    </div>
+    <div class="key-controls">
+      <label for="admin-key" class="sr-only">Admin API Key</label>
+      <input id="admin-key" type="password" value="dev-admin-key" placeholder="X-Admin-Key" />
+      <button id="btn-refresh" type="button" class="btn-primary">Làm mới</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="status-banner" class="banner" aria-live="polite">
+      Đang kết nối hệ thống...
+    </section>
+
+    <section class="kpi-grid" aria-label="Tổng quan hệ thống">
+      <article class="card kpi"><span class="label">Thực phẩm công khai</span><strong id="kpi-foods">—</strong></article>
+      <article class="card kpi"><span class="label">Đã xác minh</span><strong id="kpi-verified">—</strong></article>
+      <article class="card kpi"><span class="label">Chờ kiểm duyệt</span><strong id="kpi-pending">—</strong></article>
+      <article class="card kpi"><span class="label">Nhóm món Việt</span><strong id="kpi-cats">—</strong></article>
+      <article class="card kpi"><span class="label">Bữa đã xác nhận</span><strong id="kpi-meals">—</strong></article>
+      <article class="card kpi"><span class="label">Model versions</span><strong id="kpi-models">—</strong></article>
+    </section>
+
+    <section class="tabs" role="tablist">
+      <button class="tab active" data-tab="foods" role="tab">Thực phẩm</button>
+      <button class="tab" data-tab="models" role="tab">Phiên bản mô hình</button>
+      <button class="tab" data-tab="audit" role="tab">Audit Logs</button>
+      <button class="tab" data-tab="feedback" role="tab">Phản hồi</button>
+    </section>
+
+    <section id="panel-foods" class="card panel active">
+      <div class="panel-head">
+        <h2>Danh mục thực phẩm (16 nhóm món Việt)</h2>
+        <input id="food-search" type="search" placeholder="Tìm không dấu (vd: com tam, pho bo)..." />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mã</th>
+              <th>Tên món</th>
+              <th>Nhóm</th>
+              <th>kcal / 100g</th>
+              <th>Nguồn</th>
+              <th>Trạng thái</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody id="foods-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-models" class="card panel">
+      <h2>Đăng ký phiên bản mô hình AI</h2>
+      <form id="model-form" class="form-row">
+        <input id="m-name" required placeholder="model_name (vd: yolov8s-seg)" />
+        <input id="m-version" required placeholder="version (vd: 1.0.0)" />
+        <input id="m-task" required placeholder="task_type (vd: segmentation)" />
+        <input id="m-license" placeholder="license (vd: AGPL-3.0)" />
+        <button type="submit" class="btn-primary">Đăng ký</button>
+      </form>
+      <ul id="models-list" class="clean-list"></ul>
+    </section>
+
+    <section id="panel-audit" class="card panel">
+      <h2>Nhật ký kiểm toán (Audit Logs)</h2>
+      <ul id="audit-list" class="clean-list"></ul>
+    </section>
+
+    <section id="panel-feedback" class="card panel">
+      <h2>Góp ý người dùng</h2>
+      <ul id="feedback-list" class="clean-list"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

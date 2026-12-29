@@ -1,0 +1,250 @@
+{
+  "model_id": "VietTung04/vit-l-16-food-classifier",
+  "license": "apache-2.0",
+  "num_classes": 38,
+  "device": "cpu",
+  "torch_version": "2.16.0+cpu",
+  "transformers_version": "5.27.1",
+  "model_load_seconds": 3.0,
+  "sample_count": 4,
+  "in_taxonomy_count": 3,
+  "in_taxonomy_top1_correct": 3,
+  "results": [
+    {
+      "image": "com_ga_tra_sua.jpg",
+      "expected_food_id": "vn_com_ga",
+      "in_model_taxonomy": false,
+      "top1_match": false,
+      "top1_score": 0.9332,
+      "latency_ms": 2160.1,
+      "top_k": [
+        {
+          "raw_label": "Xoi xeo",
+          "name_vi": "Xôi xéo",
+          "food_id": "vn_xoi_xeo",
+          "probability": 0.9332
+        },
+        {
+          "raw_label": "Nem chua",
+          "name_vi": "Nem chua",
+          "food_id": "vn_nem_chua",
+          "probability": 0.0155
+        },
+        {
+          "raw_label": "Com tam",
+          "name_vi": "Cơm tấm sườn trứng",
+          "food_id": "vn_com_tam_suon_trung",
+          "probability": 0.0051
+        },
+        {
+          "raw_label": "Bun dau mam tom",
+          "name_vi": "Bún đậu mắm tôm",
+          "food_id": "vn_bun_dau_mam_tom",
+          "probability": 0.0044
+        },
+        {
+          "raw_label": "Pho",
+          "name_vi": "Phở bò",
+          "food_id": "vn_pho_bo",
+          "probability": 0.0036
+        }
+      ],
+      "deterministic_nutrition": {
+        "food_id": "vn_xoi_xeo",
+        "name_vi": "Xôi xéo",
+        "serving_prior_g": 200.0,
+        "weight_range_g": [
+          140.0,
+          270.0
+        ],
+        "calories_kcal": 430.0,
+        "calories_range_kcal": [
+          301.0,
+          580.5
+        ],
+        "protein_g": 11.6,
+        "carbs_g": 68.0,
+        "fat_g": 12.4,
+        "fiber_g": 4.8,
+        "source_record_id": "seed-vn_xoi_xeo"
+      }
+    },
+    {
+      "image": "com_tam_suon_trung.jpg",
+      "expected_food_id": "vn_com_tam_suon_trung",
+      "in_model_taxonomy": true,
+      "top1_match": true,
+      "top1_score": 0.9969,
+      "latency_ms": 2075.4,
+      "top_k": [
+        {
+          "raw_label": "Com tam",
+          "name_vi": "Cơm tấm sườn trứng",
+          "food_id": "vn_com_tam_suon_trung",
+          "probability": 0.9969
+        },
+        {
+          "raw_label": "Bun thit nuong",
+          "name_vi": "Bún thịt nướng",
+          "food_id": "vn_bun_thit_nuong",
+          "probability": 0.0015
+        },
+        {
+          "raw_label": "Banh can",
+          "name_vi": "Bánh căn",
+          "food_id": "vn_banh_can",
+          "probability": 0.0002
+        },
+        {
+          "raw_label": "Banh khot",
+          "name_vi": "Bánh khọt",
+          "food_id": "vn_banh_khot",
+          "probability": 0.0001
+        },
+        {
+          "raw_label": "Banh cuon",
+          "name_vi": "Bánh cuốn nhân thịt",
+          "food_id": "vn_banh_cuon",
+          "probability": 0.0001
+        }
+      ],
+      "deterministic_nutrition": {
+        "food_id": "vn_com_tam_suon_trung",
+        "name_vi": "Cơm tấm sườn trứng",
+        "serving_prior_g": 400.0,
+        "weight_range_g": [
+          320.0,
+          490.0
+        ],
+        "calories_kcal": 740.0,
+        "calories_range_kcal": [
+          592.0,
+          906.5
+        ],
+        "protein_g": 36.0,
+        "carbs_g": 84.0,
+        "fat_g": 28.8,
+        "fiber_g": 3.2,
+        "source_record_id": "seed-vn_com_tam_suon_trung"
+      }
+    },
+    {
+      "image": "mi_quang.jpg",
+      "expected_food_id": "vn_mi_quang",
+      "in_model_taxonomy": true,
+      "top1_match": true,
+      "top1_score": 0.9948,
+      "latency_ms": 1876.3,
+      "top_k": [
+        {
+          "raw_label": "Mi quang",
+          "name_vi": "Mì Quảng",
+          "food_id": "vn_mi_quang",
+          "probability": 0.9948
+        },
+        {
+          "raw_label": "Cao lau",
+          "name_vi": "Cao lầu",
+          "food_id": "vn_cao_lau",
+          "probability": 0.0017
+        },
+        {
+          "raw_label": "Bánh đa cua",
+          "name_vi": "Bánh đa cua Hải Phòng",
+          "food_id": "vn_banh_da_cua",
+          "probability": 0.0005
+        },
+        {
+          "raw_label": "Bun rieu",
+          "name_vi": "Bún riêu",
+          "food_id": "vn_bun_rieu",
+          "probability": 0.0003
+        },
+        {
+          "raw_label": "Banh trang nuong",
+          "name_vi": "Bánh tráng nướng",
+          "food_id": "vn_banh_trang_nuong",
+          "probability": 0.0002
+        }
+      ],
+      "deterministic_nutrition": {
+        "food_id": "vn_mi_quang",
+        "name_vi": "Mì Quảng",
+        "serving_prior_g": 400.0,
+        "weight_range_g": [
+          320.0,
+          500.0
+        ],
+        "calories_kcal": 500.0,
+        "calories_range_kcal": [
+          400.0,
+          625.0
+        ],
+        "protein_g": 26.0,
+        "carbs_g": 60.0,
+        "fat_g": 17.2,
+        "fiber_g": 3.6,
+        "source_record_id": "seed-vn_mi_quang"
+      }
+    },
+    {
+      "image": "pho_bo.jpg",
+      "expected_food_id": "vn_pho_bo",
+      "in_model_taxonomy": true,
+      "top1_match": true,
+      "top1_score": 0.643,
+      "latency_ms": 1875.0,
+      "top_k": [
+        {
+          "raw_label": "Pho",
+          "name_vi": "Phở bò",
+          "food_id": "vn_pho_bo",
+          "probability": 0.643
+        },
+        {
+          "raw_label": "Bun bo Hue",
+          "name_vi": "Bún bò Huế",
+          "food_id": "vn_bun_bo_hue",
+          "probability": 0.3476
+        },
+        {
+          "raw_label": "Bun rieu",
+          "name_vi": "Bún riêu",
+          "food_id": "vn_bun_rieu",
+          "probability": 0.0015
+        },
+        {
+          "raw_label": "Hu tieu",
+          "name_vi": "Hủ tiếu Nam Vang",
+          "food_id": "vn_hu_tieu",
+          "probability": 0.0011
+        },
+        {
+          "raw_label": "Banh canh",
+          "name_vi": "Bánh canh cua",
+          "food_id": "vn_banh_canh_cua",
+          "probability": 0.001
+        }
+      ],
+      "deterministic_nutrition": {
+        "food_id": "vn_pho_bo",
+        "name_vi": "Phở bò",
+        "serving_prior_g": 500.0,
+        "weight_range_g": [
+          400.0,
+          620.0
+        ],
+        "calories_kcal": 440.0,
+        "calories_range_kcal": [
+          352.0,
+          545.6
+        ],
+        "protein_g": 26.0,
+        "carbs_g": 57.5,
+        "fat_g": 11.5,
+        "fiber_g": 2.5,
+        "source_record_id": "seed-vn_pho_bo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "total_foods": 170,
+  "total_categories": 16,
+  "suites": {
+    "schema": {
+      "schema_issues": [],
+      "alias_collisions": {},
+      "empty_categories": [],
+      "liquids_missing_density": [],
+      "suspicious_zero_micros": [],
+      "null_micronutrient_counts": {
+        "sugar_g": 132,
+        "sodium_mg": 163,
+        "fiber_g": 11
+      },
+      "category_counts": {
+        "rice": 18,
+        "vermicelli": 9,
+        "noodles": 11,
+        "pho": 5,
+        "banh_mi": 6,
+        "central_specialties": 7,
+        "snacks": 22,
+        "drinks": 13,
+        "seafood": 9,
+        "meat": 15,
+        "vegetables": 10,
+        "fruits": 24,
+        "condiments": 8,
+        "vegetarian": 5,
+        "fast_food": 3,
+        "packaged": 5
+      }
+    },
+    "atwater": {
+      "ok_count": 170,
+      "incomplete_count": 0,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "search": {
+      "exact_name_top1": "170/170",
+      "exact_miss": [],
+      "unaccented_top1": "170/170",
+      "unaccented_top3": "170/170",
+      "unacc_top1_miss": [],
+      "unacc_top3_miss": [],
+      "alias_total": 398,
+      "alias_top1_miss_count": 0,
+      "alias_top3_miss": [],
+      "alias_top1_miss_sample": [],
+      "homograph_ok": "13/13",
+      "homograph_failed": []
+    },
+    "units": {
+      "serving_units_tested": 175,
+      "whole_vs_edible_tested": 43,
+      "errors": []
+    },
+    "portion_estimator": {
+      "anomalies": [],
+      "unusual_default_100g_main_dishes": [
+        {
+          "food_id": "vn_pizza",
+          "name_vi": "Pizza",
+          "category": "fast_food",
+          "estimated_g": 110.0,
+          "estimated_kcal": 292.6,
+          "uncertainty": "medium"
+        }
+      ]
+    },
+    "matcher": {
+      "passed": "6/6",
+      "results": [
+        {
+          "case": "Com_ga_plus_Tra_sua",
+          "strategy": "composite_dish",
+          "kept": [
+            "Cơm gà",
+            "Trà sữa"
+          ],
+          "ok": true
+        },
+        {
+          "case": "Hu_tieu_plus_2_fruits",
+          "strategy": "composite_dish",
+          "kept": [
+            "Hủ tiếu Nam Vang",
+            "Sầu riêng",
+            "Dưa hấu"
+          ],
+          "ok": true
+        },
+        {
+          "case": "Com_tam_plus_components_no_double_count",
+          "strategy": "ingredient_breakdown",
+          "kept": [
+            "Cơm trắng",
+            "Sườn nướng",
+            "Trứng chiên",
+            "Trà sữa"
+          ],
+          "ok": true
+        },
+        {
+          "case": "Pho_bo_plus_Nuoc_mia",
+          "strategy": "composite_dish",
+          "kept": [
+            "Phở bò",
+            "Nước mía"
+          ],
+          "ok": true
+        },
+        {
+          "case": "Banh_mi_plus_Ca_phe_sua_da_plus_Chuoi",
+          "strategy": "composite_dish",
+          "kept": [
+            "Bánh mì pate",
+            "Cà phê sữa đá",
+            "Chuối tiêu"
+          ],
+          "ok": true
+        },
+        {
+          "case": "Bun_bo_Hue_plus_Che_ba_mau",
+          "strategy": "composite_dish",
+          "kept": [
+            "Bún bò Huế",
+            "Chè ba màu"
+          ],
+          "ok": true
+        }
+      ]
+    },
+    "clarification": {
+      "rice_portion_g": [
+        135.0,
+        180.0,
+        234.0
+      ],
+      "rice_monotonic": true,
+      "pho_broth_g": [
+        440.0,
+        460.0,
+        485.0,
+        500.0
+      ],
+      "pho_monotonic": true,
+      "milk_tea_sugar_g": [
+        340.0,
+        390.0,
+        425.0,
+        460.0,
+        500.0
+      ],
+      "milk_tea_monotonic": true,
+      "durian_whole_250g_to_edible_g": 80.0,
+      "durian_ok": true
+    },
+    "live_vercel_parity": {
+      "url": "https://calolens-v6.vercel.app",
+      "items_compared": 170,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "live_totals_kcal_150_x_100g": 26172
+    }
+  }
+}
