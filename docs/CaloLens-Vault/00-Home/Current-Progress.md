@@ -25,6 +25,10 @@ verification_status: verified
 # Current Progress
 
 - **Trạng thái tổng thể:** Đã triển khai toàn bộ mã nguồn từ [[Phase-01]] → [[Phase-12]] theo yêu cầu người dùng.
+- **Xác minh thực tế ngày `2026-12-29` (CaloLens v2.2.0 — UI Polish, AI Scan History, Daily Share, 57 Food-101 Mappings, GitHub Push):**
+  - **Live Vercel Production v2.2.0:** `https://calolens-v6.vercel.app` (`version: 2.2.0`, `calolens-pwa-v22`, **`170 món / 16 nhóm`**, nút 1 dòng `🤖 Nhận diện AI (ONNX q4)`, tăng padding đáy chống che bởi FAB, thêm **Lịch sử quét AI gần đây** lưu cục bộ 8 mục, nút **Chia sẻ hôm nay** trên Nhật ký, mở rộng `FOOD101_TO_VI` lên **`57` lớp / `44` ID hợp lệ (`0` thiếu)**, cập nhật `README.md`).
+  - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).
+  - **Kiểm thử:** `verify_cloudflare_preview.py` **`250/250` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`83 passed`**, Graphify **`2,318` nodes / `4,764` edges**. Chi tiết: [[Session-027-Upgrade-v2.2-AIHistory-Share-UI]].
 - **Xác minh thực tế ngày `2026-12-29` (CaloLens v2.1.0 — Fix triệt để Camera DOM, ONNX `q4`, `FOOD101_TO_VI`, ZXing cleanup):**
   - **Live Vercel Production v2.1.0:** `https://calolens-v6.vercel.app` (`version: 2.1.0`, `schema: 0.7.0`, `calolens-pwa-v21`, **`170 món / 16 nhóm`**, sửa lỗi `processImageFile`/`resetCameraBox` xóa mất `#cam-live-video`, chuyển AI trên máy từ `q8` 89 MB sang **`q4` 57.6 MB** chạy **cold 12.0–14.6s / warm 2.1–3.0s**, sửa 8 ID lỗi trong `FOOD101_TO_VI` → **`28/28` hợp lệ**, gom `stopBarcodeCamera()`, thêm `reader.onerror`/`imgEl.onerror` + `numThreads=1` fallback).
   - **Kiểm thử:** `verify_live_v21.mjs` PASS (`0` JS error, `Phở bò → pho 86.2%`, `Cơm tấm → pork_chop 47.2%`), `verify_cloudflare_preview.py` **`247/247` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`83 passed`**, Graphify **`2,308` nodes / `4,758` edges**. Chi tiết: [[Session-026-PhoneRootCauseFix-v2.1-ONNX-q4]].

@@ -1,38 +1,43 @@
 # Graph Report - Project(2)Stillinthinking  (2026-12-29)
 
 ## Corpus Check
-- 305 files · ~208,044 words
+- 306 files · ~209,593 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 56 file(s) not represented in the graph (top: (none) 54, .aab 1, .apk 1)
+- Unclassified: 54 file(s) not represented in the graph (top: (none) 54)
 
 ## Summary
-- 2308 nodes · 4758 edges · 147 communities (118 shown, 29 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 278 edges (avg confidence: 0.9)
+- 2318 nodes · 4764 edges · 146 communities (117 shown, 29 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 276 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
+## Graph Freshness
+- Built from commit: `1918a5f8`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
+
 ## Community Hubs (Navigation)
-- typing
+- AppError
 - SQLiteStore
 - backend
 - app_colors.dart
 - dependencies
-- Nutrition-API.md
+- Decimal
 - nutrition_preferences_screen.dart
 - project.yml
 - nutrition_calculator.py
 - steps
 - metrics
-- AppError
+- v1/analysis.py
 - AI Pipeline & Nutrition Rules
 - with
 - home_dashboard_screen.dart
-- test_audit_fixes.py
-- colorize_depth
+- test_rate_limit_middleware_enforces_429_and_exempts_health
+- verify_food
 - test_health.py
 - re
-- AGENTS.md — CaloLens Development Agent Operating Guide
+- System-Architecture.md
 - rules
-- FoodAnalysisResponse
+- test_vlm_pipeline_upgrade.py
 - onboarding_screen.dart
 - barcode_lookup.py
 - Design System
@@ -47,15 +52,15 @@
 - RateLimitMiddleware
 - hybrid_router.py
 - FoodItemPrediction
-- interfaces.py
+- BoundingBox
 - data_export_account_screen.dart
-- AuthenticatedUser
+- FoodRecognitionProvider
 - CaloLens Datasets
 - Session 011 — Multi-Model AI Lab v5, Hybrid Router & Visual Screenshot Audit
 - food_item_card.dart
 - feedback.py
 - app.js
-- recipes.py
+- v1/nutrition.py
 - Model-Evaluation.md
 - package:flutter/material.dart
 - ai_clarification_screen.dart
@@ -66,9 +71,10 @@
 - food_detection_overlay.dart
 - build
 - food_search_screen.dart
+- HuggingFaceLocalProvider
 - create_app
-- pathlib
-- register_exception_handlers
+- typing
+- multi_model_benchmark.py
 - CaloLens Web Administration Dashboard
 - infrastructure/README.md
 - api_contracts_and_testing.md
@@ -87,13 +93,13 @@
 - api_client.dart
 - nutrition_label_ocr_screen.dart
 - holdout_accuracy_test.py
-- test_vlm_pipeline_upgrade.py
+- json
 - get_daily_nutrition
 - image_quality.py
-- run_food_demo.py
+- confirm_scan
 - run_experiment.py
 - ../../core/constants/app_colors.dart
-- _draw_logo
+- pil
 - privacy_settings_screen.dart
 - Session 022 — CaloLens v1.6
 - AuthenticatedUser
@@ -104,48 +110,46 @@
 - CaloLens — AI Nutrition & Food Scanner
 - Current-Progress.md
 - barcode_scanner_screen.dart
-- Session 013 — CaloLens v7
-- test_meals_stats_personalization.py
+- generate_daily_insights
+- Current Status & Limitations (2026-12-29 — CaloLens v2.1.0)
 - Food Classification
 - Unit-Tests.md
 - logging.py
 - food_item_card.dart
 - ai_nutrition_assistant_screen.dart
-- Session 025 — CaloLens v2.0 (Sửa tận gốc lỗi dùng trên điện thoại & quét thật)
+- delete_scan
 - Functional-Requirements.md
-- hf_food_classifier.py
+- run_food_demo.py
 - ConsumerState
 - confirmation_bottom_sheet.dart
 - splitter.py
 - Model Evaluation Protocol
-- build_worker.py
+- delete_recipe
 - Screen-Inventory.md
 - Food Detection
-- build_worker.py
+- holdout_accuracy_test.py
 - food_search_input.dart
 - Security-Policies.md
 - portion_selector.dart
-- CaloLens — AI Nutrition & Food Scanner
+- Session 001 — Phase 01 Foundation
+- Session 015 — CaloLens v9
 - validate_barcode
 - Vietnamese Food Dataset
+- Session 020 — CaloLens v1.4
 - Phase-01.md
 - main.dart
 - Session 012 — CaloLens v6 (Depth Anything V2 + Vercel Live WebP + Real Photo Upload E2E)
-- Session 019 — CaloLens v1.3 & Android APK / AAB
+- AI Architecture (Hybrid Computer Vision + Multimodal AI)
+- Backend Architecture (FastAPI)
 - DepthSummary
 - Session 017 — CaloLens v1.1
 - DetectedFoodInstance
-- generate_feature_graphic.py
 - CaloLens Android APK & Google Play (CH Play) Guide
 - Session 018 — CaloLens v1.2
 - Session 023 — Nâng cấp Native Flutter (`apps/mobile/`) sẵn sàng biên dịch APK thật (~30–55 MB)
 - Session 021 — CaloLens v1.5 & Hồ sơ CH Play đầy đủ
 - Session 024 — Kiểm toán sâu toàn bộ 65 file Dart trước khi build APK thật
 - v1/auth.py
-- Food Segmentation
-- Session 014 — CaloLens v8
-- reset_store_for_tests
-- ._seed_foods_if_empty
 
 ## God Nodes (most connected - your core abstractions)
 1. `SQLiteStore` - 126 edges
@@ -162,27 +166,27 @@
 ## Surprising Connections (you probably didn't know these)
 - `Session 002 — Phases 02 to 12 Full Implementation` --references--> `SQLiteStore`  [INFERRED]
   docs/CaloLens-Vault/10-Session-Logs/Session-002-Phases-02-to-12.md → backend/app/repositories/sqlite_store.py
-- `Hướng tiếp cận` --references--> `DetectedFoodInstance`  [INFERRED]
-  docs/CaloLens-Vault/03-AI-Research/Food-Segmentation.md → ai/inference/interfaces.py
+- `Quản lý lỗi & khả năng quan sát` --references--> `AppError`  [INFERRED]
+  docs/CaloLens-Vault/02-Architecture/Backend-Architecture.md → backend/app/core/errors.py
 - `Food Analysis & OCR API` --references--> `FoodAnalysisResponse`  [INFERRED]
   docs/CaloLens-Vault/05-API/Food-Analysis-API.md → backend/app/schemas/analysis.py
-- `Kiểm soát chi phí AI & hạ tầng` --references--> `Settings`  [INFERRED]
-  docs/CaloLens-Vault/02-Architecture/Deployment-Architecture.md → backend/app/core/config.py
 - `ADR-002: Hybrid AI Pipeline & Provider Abstraction` --references--> `FoodRecognitionProvider`  [INFERRED]
   docs/CaloLens-Vault/09-Decisions/ADR-002-AI-Pipeline.md → backend/app/services/ai_provider.py
+- `Đã hoàn thành` --references--> `FoodRecognitionProvider`  [INFERRED]
+  docs/CaloLens-Vault/10-Session-Logs/Session-010-HuggingFace-ViT-And-150-Foods.md → backend/app/services/ai_provider.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (147 total, 29 thin omitted)
+## Communities (146 total, 29 thin omitted)
 
-### Community 0 - "typing"
-Cohesion: 0.09
-Nodes (9): ModelVersionRequest, require_admin(), VerifyFoodRequest, list_recipes(), get_current_user(), _verify_supabase_token(), get_settings(), get_store() (+1 more)
+### Community 0 - "AppError"
+Cohesion: 0.08
+Nodes (15): require_admin(), get_food(), get_food_nutrition(), get_food_servings(), list_food_categories(), list_foods(), lookup_barcode(), search_foods_endpoint() (+7 more)
 
 ### Community 1 - "SQLiteStore"
-Cohesion: 0.09
-Nodes (18): admin_list_audit_logs(), admin_list_feedback(), admin_list_model_versions(), admin_overview(), admin_register_model_version(), verify_food(), get_food(), get_food_nutrition() (+10 more)
+Cohesion: 0.14
+Nodes (5): _dec_str(), _now_iso(), _opt_dec(), SQLiteStore, test_idempotent_seed_sync_preserves_verified_rows_and_adds_new_foods()
 
 ### Community 2 - "backend"
 Cohesion: 0.05
@@ -196,9 +200,9 @@ Nodes (17): accentOrange, accentYellow, AppColors, backgroundCream, carbs, cardW
 Cohesion: 0.07
 Nodes (28): dependencies, camera, dio, drift, fl_chart, flutter, flutter_riverpod, go_router (+20 more)
 
-### Community 5 - "Nutrition-API.md"
+### Community 5 - "Decimal"
 Cohesion: 0.17
-Nodes (7): Meal, Recipe & Feedback API, Nutrition, Food Catalog & Barcode API, Statistics & System Health API, 6 bước triển khai, Phase 09 — OCR & Barcode Scanner, 6 bước triển khai, Phase 11 — Personalization & Advanced AI
+Nodes (6): compare_before_after_meal(), _extract_decimal(), parse_nutrition_label_text(), test_ocr_label_servings_and_half_package_and_warnings(), test_before_after_excludes_non_edible_and_flags_anomaly(), test_ocr_parser_vietnamese_comma_and_kj_conversion()
 
 ### Community 6 - "nutrition_preferences_screen.dart"
 Cohesion: 0.10
@@ -209,8 +213,8 @@ Cohesion: 0.08
 Nodes (25): activation_command, activation_command_timeout, added_modes, agent_interface, default_modes, encoding, excluded_apis, excluded_tools (+17 more)
 
 ### Community 8 - "nutrition_calculator.py"
-Cohesion: 0.09
-Nodes (30): _calculate_items(), FoodNutritionRecord, NutrientProfile, NutritionCalculationResult, ServingConversion, calculate_consumed_portion(), calculate_daily_totals(), calculate_estimation_range() (+22 more)
+Cohesion: 0.10
+Nodes (20): answer_nutrition_question(), _week_summary(), calculate_consumed_portion(), calculate_daily_totals(), calculate_estimation_range(), calculate_food_calories(), calculate_food_macros(), calculate_recipe_nutrition() (+12 more)
 
 ### Community 9 - "steps"
 Cohesion: 0.09
@@ -220,13 +224,13 @@ Nodes (24): name, runs-on, steps, run, jobs, backend, mobile, defaults (+16 more
 Cohesion: 0.09
 Nodes (21): experiments, goal, id, method, status, metrics, calories, detection (+13 more)
 
-### Community 11 - "AppError"
-Cohesion: 0.09
-Nodes (20): before_after_scan(), BeforeAfterRequest, clarify_scan(), ClarifyScanRequest, confirm_scan(), ConfirmScanRequest, delete_scan(), get_scan() (+12 more)
+### Community 11 - "v1/analysis.py"
+Cohesion: 0.17
+Nodes (12): BeforeAfterRequest, clarify_scan(), ClarifyScanRequest, ConfirmScanRequest, create_scan(), get_models_status(), get_scan(), get_scan_stages() (+4 more)
 
 ### Community 12 - "AI Pipeline & Nutrition Rules"
-Cohesion: 0.24
-Nodes (5): HybridInferenceResult, PortionEstimate, VLMFoodHypothesis, fuse_hybrid_outputs(), AI Pipeline & Nutrition Rules
+Cohesion: 0.26
+Nodes (4): HybridInferenceResult, PortionEstimate, VLMFoodHypothesis, fuse_hybrid_outputs()
 
 ### Community 13 - "with"
 Cohesion: 0.07
@@ -236,41 +240,37 @@ Nodes (29): default, description, type, defaults, runs-on, steps, run, build_aab
 Cohesion: 0.07
 Nodes (23): _asDouble, _calories, _carbs, createState, _error, _fat, _fiber, initState (+15 more)
 
-### Community 15 - "test_audit_fixes.py"
-Cohesion: 0.12
-Nodes (12): answer_nutrition_question(), _week_summary(), to_local_date_str(), _StubProvider, test_assistant_week_comparison_and_swap_simulation(), test_pagination_delete_endpoints_multi_angle_and_items_override(), test_rate_limit_middleware_enforces_429_and_exempts_health(), test_timezone_utc_plus_7_boundary_in_stats_and_assistant() (+4 more)
-
-### Community 16 - "colorize_depth"
-Cohesion: 0.24
-Nodes (6): colorize_depth(), compute_region_proxies(), load_dino_boxes(), main(), colorize_depth(), main()
+### Community 16 - "verify_food"
+Cohesion: 0.15
+Nodes (8): admin_list_audit_logs(), admin_list_feedback(), admin_list_model_versions(), admin_overview(), admin_register_model_version(), ModelVersionRequest, verify_food(), VerifyFoodRequest
 
 ### Community 17 - "test_health.py"
 Cohesion: 0.36
 Nodes (6): _client(), test_health_endpoint_returns_ok_and_request_id(), test_health_propagates_incoming_request_id(), test_openapi_schema_exposes_all_versioned_routes(), test_protected_endpoint_requires_auth(), test_ready_reports_honest_configuration_status()
 
 ### Community 18 - "re"
-Cohesion: 0.07
-Nodes (19): _extract_json_loose(), main(), run_food101_vit(), run_grounding_dino(), run_smolvlm2_food_extract(), _extract_decimal(), parse_nutrition_label_text(), test_ocr_label_servings_and_half_package_and_warnings() (+11 more)
+Cohesion: 0.13
+Nodes (8): test_signed_android_apk_and_aab_structure(), test_twa_manifest_assetlinks_privacy_and_sw(), test_every_table_in_initial_schema_enables_rls(), test_no_forbidden_secrets_and_flutter_structural_integrity(), main(), main(), check_dom_ids(), check_js_syntax()
 
-### Community 19 - "AGENTS.md — CaloLens Development Agent Operating Guide"
-Cohesion: 0.25
-Nodes (7): 1. Session Startup Checklist, 2. Three-Tool Development Workflow, 3. Hard Architectural Invariants, 4. 30 Mandatory Development Rules, 5. Verification Commands (Windows PowerShell 5.1), 6. Phase Completion Report Template, AGENTS.md — CaloLens Development Agent Operating Guide
+### Community 19 - "System-Architecture.md"
+Cohesion: 0.09
+Nodes (19): 1. Session Startup Checklist, 2. Three-Tool Development Workflow, 3. Hard Architectural Invariants, 4. 30 Mandatory Development Rules, 5. Verification Commands (Windows PowerShell 5.1), 6. Phase Completion Report Template, AGENTS.md — CaloLens Development Agent Operating Guide, Các luồng kiến trúc cốt lõi (+11 more)
 
 ### Community 20 - "rules"
 Cohesion: 0.29
 Nodes (6): include, linter, rules, avoid_print, prefer_const_constructors, prefer_final_locals
 
-### Community 21 - "FoodAnalysisResponse"
+### Community 21 - "test_vlm_pipeline_upgrade.py"
 Cohesion: 0.06
-Nodes (16): FoodAnalysisResponse, ImagePayload, GeminiVisionProvider, _map_http_error(), OpenAIVisionProvider, _sanitize_vlm_payload(), UnconfiguredFoodRecognitionProvider, test_food_analysis_response_accepts_section_8_2_example() (+8 more)
+Nodes (26): _resolve_provider(), ImagePayload, discover_local_model_weights(), _extract_json_block(), GeminiVisionProvider, get_gemini_model_warning(), get_recognition_provider(), inspect_ai_runtime() (+18 more)
 
 ### Community 22 - "onboarding_screen.dart"
 Cohesion: 0.10
 Nodes (18): chips, _controller, createState, description, dispose, icon, OnboardingScreen, _OnboardingScreenState (+10 more)
 
 ### Community 23 - "barcode_lookup.py"
-Cohesion: 0.21
-Nodes (7): is_valid_gs1_barcode(), lookup_open_food_facts(), _opt_float(), parse_off_product(), test_gs1_barcode_validation(), test_parse_off_product_preserves_missing_as_none_and_converts_salt(), test_parse_off_product_returns_none_when_not_found()
+Cohesion: 0.17
+Nodes (8): is_valid_gs1_barcode(), lookup_open_food_facts(), _opt_float(), parse_off_product(), test_gs1_barcode_validation(), test_parse_off_product_preserves_missing_as_none_and_converts_salt(), test_parse_off_product_returns_none_when_not_found(), test_food_item_rejects_weight_outside_range()
 
 ### Community 24 - "Design System"
 Cohesion: 0.29
@@ -285,8 +285,8 @@ Cohesion: 0.12
 Nodes (13): _avgKcal, build, createState, initState, _loading, _loadStats, _macroPct, _preset (+5 more)
 
 ### Community 27 - "Session XXX — [Title]"
-Cohesion: 0.33
-Nodes (6): Bước tiếp theo, Công việc đã làm, Hạn chế & Rủi ro phát hiện, Kiểm thử & Xác minh thực tế, Session XXX — [Title], Trạng thái công cụ
+Cohesion: 0.10
+Nodes (16): Build & Phát hành Android APK + AAB THẬT, Hạn chế trung thực (CH Play), Kiểm thử, Session 019 — CaloLens v1.3 & Android APK / AAB, Tính năng mới trong CaloLens v1.3, 3 nguyên nhân gốc đã phát hiện khi kiểm tra điện thoại thật, 5 bản sửa tận gốc trong v2.0 (`https://calolens-v6.vercel.app`), Kiểm thử (+8 more)
 
 ### Community 28 - "steps"
 Cohesion: 0.09
@@ -309,28 +309,24 @@ Cohesion: 0.18
 Nodes (4): AppTheme, AppTypography, buildTextTheme, numeric
 
 ### Community 33 - "RateLimitMiddleware"
-Cohesion: 0.11
-Nodes (10): RateLimitMiddleware, RequestIdMiddleware, SecurityHeadersMiddleware, 6 bước triển khai, Phase 12 — Testing, Optimization & Deployment, Kiểm thử & Xác minh, Lỗi phát hiện & đã sửa, Session 003 — Full Audit, Bug Fixes & Verification (+2 more)
+Cohesion: 0.07
+Nodes (16): register_exception_handlers(), handle_app_error(), handle_unexpected_error(), RateLimitMiddleware, RequestIdMiddleware, SecurityHeadersMiddleware, ErrorDetail, ErrorResponse (+8 more)
 
 ### Community 34 - "hybrid_router.py"
-Cohesion: 0.07
-Nodes (16): build_analysis_from_hf_predictions(), HuggingFaceLocalProvider, map_hf_label_to_catalog(), normalize_hf_label(), fuse_multi_model_predictions(), HybridFusionDecision, map_english_object_to_vn(), test_build_analysis_honest_uncertainty_and_no_fake_calories() (+8 more)
+Cohesion: 0.08
+Nodes (16): build_analysis_from_hf_predictions(), HuggingFaceInferenceProvider, map_hf_label_to_catalog(), normalize_hf_label(), fuse_multi_model_predictions(), HybridFusionDecision, map_english_object_to_vn(), _make_jpeg_bytes() (+8 more)
 
 ### Community 35 - "FoodItemPrediction"
-Cohesion: 0.09
-Nodes (31): ClarificationQuestion, FoodItemPrediction, apply_clarification_answers(), _parse_custom_number(), RuleBasedClarificationEngine, compare_composite_vs_components(), enrich_analysis_with_nutrition(), _find_best_food() (+23 more)
-
-### Community 36 - "interfaces.py"
-Cohesion: 0.16
-Nodes (4): YOLOSegmentationAdapter, BoundingBox, DetectedFoodInstance, attach_mask_ref()
+Cohesion: 0.10
+Nodes (20): ClarificationQuestion, FoodAnalysisResponse, FoodItemPrediction, apply_clarification_answers(), _parse_custom_number(), RuleBasedClarificationEngine, enrich_analysis_with_nutrition(), resolve_counting_strategy() (+12 more)
 
 ### Community 37 - "data_export_account_screen.dart"
 Cohesion: 0.16
 Nodes (10): accessTokenProvider, build, createState, DataExportAccountScreen, _DataExportAccountScreenState, _deleteAccount, _error, _exportData (+2 more)
 
-### Community 38 - "AuthenticatedUser"
-Cohesion: 0.15
-Nodes (4): create_scan(), _prepare_vlm_payload(), FoodRecognitionProvider, Interface thay thế Provider (`FoodRecognitionProvider`)
+### Community 38 - "FoodRecognitionProvider"
+Cohesion: 0.10
+Nodes (4): FoodRecognitionProvider, UnconfiguredFoodRecognitionProvider, _StubProvider, Interface thay thế Provider (`FoodRecognitionProvider`)
 
 ### Community 40 - "Session 011 — Multi-Model AI Lab v5, Hybrid Router & Visual Screenshot Audit"
 Cohesion: 0.40
@@ -341,20 +337,20 @@ Cohesion: 0.07
 Nodes (23): build, createState, _totalMl, build, CalorieProgressRing, consumedKcal, neutralMode, size (+15 more)
 
 ### Community 42 - "feedback.py"
-Cohesion: 0.17
+Cohesion: 0.20
 Nodes (8): AssistantQueryRequest, CorrectionRequest, FeedbackRequest, get_memory_suggestions(), query_assistant(), submit_correction(), submit_feedback(), build_personal_suggestions()
 
 ### Community 43 - "app.js"
 Cohesion: 0.64
 Nodes (9): adminHeaders(), fetchJson(), loadAudit(), loadFeedback(), loadFoods(), loadModels(), loadOverviewAndHealth(), refreshAll() (+1 more)
 
-### Community 44 - "recipes.py"
-Cohesion: 0.33
-Nodes (5): _build_recipe_record(), create_recipe(), RecipeIngredientInput, RecipeRequest, update_recipe()
+### Community 44 - "v1/nutrition.py"
+Cohesion: 0.08
+Nodes (27): _calculate_items(), calculate_nutrition(), CalculateItemRequest, CalculateMealRequest, recalculate_nutrition(), _build_recipe_record(), create_recipe(), RecipeIngredientInput (+19 more)
 
 ### Community 45 - "Model-Evaluation.md"
 Cohesion: 0.12
-Nodes (15): AI Architecture (Hybrid Computer Vision + Multimodal AI), Chiến lược MVP vs Nghiên cứu, Pipeline suy luận tổng thể, Experiment Results, Nutrition Matching, Quy tắc khớp bắt buộc, Nguyên tắc trung thực, Portion Estimation (+7 more)
+Nodes (15): Experiment Results, Nutrition Matching, Quy tắc khớp bắt buộc, Nguyên tắc trung thực, Portion Estimation, Food Analysis & OCR API, Meal, Recipe & Feedback API, Nutrition, Food Catalog & Barcode API (+7 more)
 
 ### Community 46 - "package:flutter/material.dart"
 Cohesion: 0.05
@@ -365,8 +361,8 @@ Cohesion: 0.06
 Nodes (29): AiCameraScannerScreen, _AiCameraScannerScreenState, createState, _cycleFlash, _flashMode, _isFrontCamera, _modeIndex, _modes (+21 more)
 
 ### Community 48 - "test_scans_portion_clarify.py"
-Cohesion: 0.20
-Nodes (9): estimate_by_reference_object(), estimate_by_segmentation_area(), estimate_by_serving_prior(), estimate_multi_angle(), estimate_user_assisted(), estimate_with_monocular_depth(), PortionEstimateResult, test_portion_estimator_priors_cover_common_vn_dishes_and_fruits() (+1 more)
+Cohesion: 0.13
+Nodes (13): main(), estimate_by_reference_object(), estimate_by_segmentation_area(), estimate_by_serving_prior(), estimate_multi_angle(), estimate_user_assisted(), estimate_with_monocular_depth(), PortionEstimateResult (+5 more)
 
 ### Community 49 - "local_database.dart"
 Cohesion: 0.06
@@ -388,21 +384,29 @@ Nodes (8): build, build, build, build, build, build, build, build
 Cohesion: 0.12
 Nodes (14): build, _controller, createState, dispose, FoodSearchScreen, _FoodSearchScreenState, _initCatalog, initState (+6 more)
 
+### Community 55 - "HuggingFaceLocalProvider"
+Cohesion: 0.20
+Nodes (3): HuggingFaceLocalProvider, Current Progress, Hạn chế môi trường còn tồn tại (báo cáo trung thực)
+
 ### Community 56 - "create_app"
-Cohesion: 0.15
-Nodes (6): create_app(), health(), ready(), HealthResponse, PaginationMeta, ReadyResponse
+Cohesion: 0.09
+Nodes (19): create_app(), health(), ready(), reset_store_for_tests(), HealthResponse, ReadyResponse, test_pagination_delete_endpoints_multi_angle_and_items_override(), test_timezone_utc_plus_7_boundary_in_stats_and_assistant() (+11 more)
 
-### Community 57 - "pathlib"
-Cohesion: 0.12
-Nodes (5): _contains_at_word_start(), score_food_match(), search_foods(), main(), main()
+### Community 57 - "typing"
+Cohesion: 0.14
+Nodes (5): _contains_at_word_start(), normalize_vi(), score_food_match(), search_foods(), main()
 
-### Community 58 - "register_exception_handlers"
-Cohesion: 0.33
-Nodes (5): register_exception_handlers(), handle_app_error(), handle_unexpected_error(), ErrorDetail, ErrorResponse
+### Community 58 - "multi_model_benchmark.py"
+Cohesion: 0.40
+Nodes (5): _extract_json_loose(), main(), run_food101_vit(), run_grounding_dino(), run_smolvlm2_food_extract()
 
 ### Community 59 - "CaloLens Web Administration Dashboard"
 Cohesion: 0.50
 Nodes (3): Authentication, CaloLens Web Administration Dashboard, Features
+
+### Community 68 - "ClarificationEngine"
+Cohesion: 0.22
+Nodes (3): ClarificationEngine, PortionEstimator, AI Pipeline & Nutrition Rules
 
 ### Community 77 - "Hồ sơ Đăng tải Google Play Console (CH Play) — CaloLens v1.5.0"
 Cohesion: 0.25
@@ -411,10 +415,6 @@ Nodes (7): 1. Thông tin cơ bản (Store Listing), 2. Full Description (tiếng
 ### Community 78 - "test_ai_research.py"
 Cohesion: 0.21
 Nodes (7): box_iou(), calorie_range_metrics(), macro_f1(), mask_iou_and_dice(), regression_metrics(), top_k_accuracy(), test_ai_metrics_suite()
-
-### Community 79 - "_RecordingMultiAngleProvider"
-Cohesion: 0.28
-Nodes (3): _make_large_jpeg(), _RecordingMultiAngleProvider, test_create_scan_preprocesses_forwards_multi_angle_and_exposes_model_status()
 
 ### Community 80 - "api_client.dart"
 Cohesion: 0.25
@@ -441,20 +441,24 @@ Cohesion: 0.18
 Nodes (11): build, createState, dispose, _error, _loading, NutritionLabelOcrScreen, _NutritionLabelOcrScreenState, _ocrInput (+3 more)
 
 ### Community 86 - "holdout_accuracy_test.py"
-Cohesion: 0.16
-Nodes (3): main(), compute_pixel_qc(), main()
+Cohesion: 0.14
+Nodes (6): colorize_depth(), compute_region_proxies(), load_dino_boxes(), main(), colorize_depth(), main()
 
-### Community 87 - "test_vlm_pipeline_upgrade.py"
-Cohesion: 0.07
-Nodes (20): get_models_status(), _resolve_provider(), Settings, HuggingFaceInferenceProvider, audit_atwater_consistency(), discover_local_model_weights(), _extract_json_block(), get_gemini_model_warning() (+12 more)
+### Community 87 - "json"
+Cohesion: 0.14
+Nodes (13): audit_atwater_consistency(), compare_composite_vs_components(), _find_best_food(), _food_to_record(), _load_seed(), test_134_foods_schema_atwater_and_zero_collisions(), test_150_catalog_covers_all_38_hf_classes_and_atwater_clean(), _load_seed() (+5 more)
 
 ### Community 88 - "get_daily_nutrition"
-Cohesion: 0.26
-Nodes (7): calculate_nutrition(), CalculateItemRequest, CalculateMealRequest, get_daily_nutrition(), get_monthly_nutrition(), get_weekly_nutrition(), recalculate_nutrition()
+Cohesion: 0.60
+Nodes (3): get_daily_nutrition(), get_monthly_nutrition(), get_weekly_nutrition()
 
 ### Community 89 - "image_quality.py"
-Cohesion: 0.07
-Nodes (20): aggregate_seed_results(), format_markdown_table(), generate_daily_insights(), _analyze_pixels_with_pillow(), detect_image_format(), ImageQualityReport, inspect_image_quality(), _parse_jpeg_size() (+12 more)
+Cohesion: 0.09
+Nodes (20): aggregate_seed_results(), format_markdown_table(), _analyze_pixels_with_pillow(), detect_image_format(), ImageQualityReport, inspect_image_quality(), _parse_jpeg_size(), _parse_png_size() (+12 more)
+
+### Community 90 - "confirm_scan"
+Cohesion: 0.43
+Nodes (4): before_after_scan(), confirm_scan(), retry_scan(), scan_nutrition_label()
 
 ### Community 91 - "run_experiment.py"
 Cohesion: 0.25
@@ -464,9 +468,9 @@ Nodes (3): dry_run_summary(), load_experiments_config(), validate_manifest_file(
 Cohesion: 0.07
 Nodes (24): build, CameraCaptureButton, onPressed, size, build, ConfidenceIndicator, uncertainty, build (+16 more)
 
-### Community 93 - "_draw_logo"
-Cohesion: 0.43
-Nodes (5): _draw_logo(), quad(), tx(), ty(), main()
+### Community 93 - "pil"
+Cohesion: 0.19
+Nodes (7): _draw_logo(), quad(), tx(), ty(), main(), _load_font(), main()
 
 ### Community 94 - "privacy_settings_screen.dart"
 Cohesion: 0.33
@@ -477,8 +481,8 @@ Cohesion: 0.40
 Nodes (4): Giải thích trung thực: Vì sao APK chỉ `1.14 MB`?, Kiểm thử, Nâng cấp chính trong v1.6, Session 022 — CaloLens v1.6
 
 ### Community 96 - "AuthenticatedUser"
-Cohesion: 0.14
-Nodes (16): add_favorite(), add_water_log(), add_weight_log(), delete_favorite(), delete_water_log(), delete_weight_log(), FavoriteRequest, get_statistics_summary() (+8 more)
+Cohesion: 0.12
+Nodes (17): list_recipes(), add_favorite(), add_water_log(), add_weight_log(), delete_favorite(), delete_water_log(), delete_weight_log(), FavoriteRequest (+9 more)
 
 ### Community 97 - "recipe_analyzer_screen.dart"
 Cohesion: 0.15
@@ -494,30 +498,26 @@ Nodes (3): Bản đồ điều hướng Vault, CaloLens — AI Nutrition & Food 
 
 ### Community 102 - "Current-Progress.md"
 Cohesion: 0.07
-Nodes (23): Development Dashboard, Trạng thái 12 Phases (72 bước), Next Actions, Bước tiếp theo, Kiểm thử & Xác minh thực tế, Session 001 — Phase 01 Foundation, Trạng thái công cụ, Session 002 — Phases 02 to 12 Full Implementation (+15 more)
+Nodes (25): Development Dashboard, Trạng thái 12 Phases (72 bước), Next Actions, 6 bước triển khai, Bằng chứng kiểm thử, Phase 01 — Project Foundation & Knowledge Management, Session 002 — Phases 02 to 12 Full Implementation, Giới hạn trung thực (+17 more)
 
 ### Community 103 - "barcode_scanner_screen.dart"
 Cohesion: 0.15
 Nodes (13): apiClientProvider, _barcodeInput, BarcodeScannerScreen, _BarcodeScannerScreenState, createState, dispose, _error, _loading (+5 more)
 
-### Community 104 - "Session 013 — CaloLens v7"
-Cohesion: 0.50
-Nodes (3): Ghi chú trung thực, Nâng cấp đã thực hiện, Session 013 — CaloLens v7
-
-### Community 105 - "test_meals_stats_personalization.py"
-Cohesion: 0.47
-Nodes (3): _setup(), test_before_after_memory_consent_and_assistant_guardrails(), test_meals_water_favorites_recipes_and_stats()
+### Community 105 - "Current Status & Limitations (2026-12-29 — CaloLens v2.1.0)"
+Cohesion: 0.33
+Nodes (5): Current Status & Limitations (2026-12-29 — CaloLens v2.1.0), Honest Known Limitations, Live Production, v2.1.0 Root-Cause Phone Fixes (verified live), Verified Checks (2026-12-29)
 
 ### Community 106 - "Food Classification"
 Cohesion: 0.67
 Nodes (3): Chỉ số đánh giá, Food Classification, Hướng thử nghiệm
 
 ### Community 107 - "Unit-Tests.md"
-Cohesion: 0.12
-Nodes (12): Bug Tracker, Integration Tests, Các tầng kiểm thử, Test Plan, Unit & Integration Tests (Local Verified), Các nâng cấp & sửa lỗi sai số, Kiểm thử & Xác minh, Kết quả chạy `scripts/run_food_demo.py` trên 4 ảnh mẫu (+4 more)
+Cohesion: 0.14
+Nodes (11): Unit & Integration Tests (Local Verified), Các nâng cấp & sửa lỗi sai số, Kiểm thử & Xác minh, Kết quả chạy `scripts/run_food_demo.py` trên 4 ảnh mẫu, Session 005 — Multi-Dish Accuracy Upgrades & Calorie Discrepancy Test, Các nâng cấp đã thực hiện, Kết quả xác minh, Session 007 — Expanded 112-Item Vietnamese Food & Fruit Catalog Audit (+3 more)
 
 ### Community 108 - "logging.py"
-Cohesion: 0.21
+Cohesion: 0.19
 Nodes (3): configure_logging(), JsonFormatter, redact_sensitive()
 
 ### Community 109 - "food_item_card.dart"
@@ -528,17 +528,13 @@ Nodes (9): build, caloriesKcal, FoodItemCard, name, onDelete, onEdit, sourceLabe
 Cohesion: 0.20
 Nodes (7): _ask, build, createState, dispose, _input, _loading, _prompts
 
-### Community 111 - "Session 025 — CaloLens v2.0 (Sửa tận gốc lỗi dùng trên điện thoại & quét thật)"
-Cohesion: 0.33
-Nodes (5): 3 nguyên nhân gốc đã phát hiện khi kiểm tra điện thoại thật, 5 bản sửa tận gốc trong v2.0 (`https://calolens-v6.vercel.app`), Kiểm thử, Lưu ý trung thực về độ chính xác trên điện thoại, Session 025 — CaloLens v2.0 (Sửa tận gốc lỗi dùng trên điện thoại & quét thật)
-
 ### Community 112 - "Functional-Requirements.md"
-Cohesion: 0.12
-Nodes (14): Acceptance Criteria, 1. Xác thực & Hồ sơ (FR-AUTH), 2. Camera & Kiểm tra ảnh (FR-CAM), 3. Nhận diện, Khẩu phần & Làm rõ AI (FR-AI), 4. Dinh dưỡng, OCR, Barcode & Công thức (FR-NUT), 5. Nhật ký, Thống kê & Cá nhân hóa (FR-LOG), Functional Requirements, Non-Functional Requirements (+6 more)
+Cohesion: 0.10
+Nodes (16): Acceptance Criteria, 1. Xác thực & Hồ sơ (FR-AUTH), 2. Camera & Kiểm tra ảnh (FR-CAM), 3. Nhận diện, Khẩu phần & Làm rõ AI (FR-AI), 4. Dinh dưỡng, OCR, Barcode & Công thức (FR-NUT), 5. Nhật ký, Thống kê & Cá nhân hóa (FR-LOG), Functional Requirements, Non-Functional Requirements (+8 more)
 
-### Community 113 - "hf_food_classifier.py"
-Cohesion: 0.33
-Nodes (4): _load_catalog(), _load_label_map(), _normalize_label(), run_benchmark()
+### Community 113 - "run_food_demo.py"
+Cohesion: 0.10
+Nodes (5): _load_catalog(), _load_label_map(), _normalize_label(), run_benchmark(), _load_catalog()
 
 ### Community 114 - "ConsumerState"
 Cohesion: 0.32
@@ -553,40 +549,52 @@ Cohesion: 0.67
 Nodes (3): Giao thức tái lập, Model Evaluation Protocol, Nhóm chỉ số đánh giá tách biệt
 
 ### Community 120 - "Screen-Inventory.md"
-Cohesion: 0.11
-Nodes (16): Chiến lược Offline Sync (Guest ↔ Cloud), Mobile Architecture (Flutter), Ngăn xếp công nghệ, Phân tầng Feature-First, Color Palette, Reusable UI Components, Screen Inventory (32 màn hình), Luồng chính: Chụp ảnh → Nhận diện → Làm rõ → Xác nhận → Lưu nhật ký (+8 more)
+Cohesion: 0.07
+Nodes (22): Chiến lược Offline Sync (Guest ↔ Cloud), Mobile Architecture (Flutter), Ngăn xếp công nghệ, Phân tầng Feature-First, Color Palette, Reusable UI Components, Screen Inventory (32 màn hình), Luồng chính: Chụp ảnh → Nhận diện → Làm rõ → Xác nhận → Lưu nhật ký (+14 more)
 
 ### Community 121 - "Food Detection"
 Cohesion: 0.50
 Nodes (4): Chỉ số đánh giá, Food Detection, Tình huống thách thức cần xử lý, Ứng viên mô hình thử nghiệm
+
+### Community 122 - "holdout_accuracy_test.py"
+Cohesion: 0.15
+Nodes (6): compute_pixel_qc(), main(), _dec_map(), main(), main(), req_json()
 
 ### Community 123 - "food_search_input.dart"
 Cohesion: 0.29
 Nodes (5): build, controller, FoodSearchInput, hintText, onChanged
 
 ### Community 124 - "Security-Policies.md"
-Cohesion: 0.10
-Nodes (17): CaloLens Database (Supabase PostgreSQL), Quy ước bắt buộc (bắt đầu triển khai từ Phase 03), Database Architecture (Supabase PostgreSQL + Drift/SQLite), Nguyên tắc thiết kế, Phân nhóm 28 bảng, Entity-Relationship Diagram (28 bảng), Migration History, Relationships & Indexing Strategy (+9 more)
+Cohesion: 0.09
+Nodes (19): CaloLens Database (Supabase PostgreSQL), Quy ước bắt buộc (bắt đầu triển khai từ Phase 03), Database Architecture (Supabase PostgreSQL + Drift/SQLite), Nguyên tắc thiết kế, Phân nhóm 28 bảng, Entity-Relationship Diagram (28 bảng), Migration History, Relationships & Indexing Strategy (+11 more)
 
 ### Community 125 - "portion_selector.dart"
 Cohesion: 0.20
 Nodes (7): AiProcessingScreen, _stages, build, onChanged, PortionSelector, _presets, weightG
 
-### Community 126 - "CaloLens — AI Nutrition & Food Scanner"
-Cohesion: 0.33
-Nodes (6): CaloLens — AI Nutrition & Food Scanner, Cấu trúc thư mục, Hai hướng phát triển song song, Quick Start (Backend), Toolchain phát triển & trạng thái môi trường, Tài liệu quan trọng
+### Community 126 - "Session 001 — Phase 01 Foundation"
+Cohesion: 0.50
+Nodes (4): Bước tiếp theo, Kiểm thử & Xác minh thực tế, Session 001 — Phase 01 Foundation, Trạng thái công cụ
+
+### Community 127 - "Session 015 — CaloLens v9"
+Cohesion: 0.50
+Nodes (3): Kiểm thử, Nâng cấp chính, Session 015 — CaloLens v9
 
 ### Community 128 - "validate_barcode"
-Cohesion: 0.29
-Nodes (4): BarcodeValidation, _ean_checksum_ok(), validate_barcode(), test_barcode_validation_and_unknown_honest_404()
+Cohesion: 0.32
+Nodes (3): BarcodeValidation, _ean_checksum_ok(), validate_barcode()
 
 ### Community 129 - "Vietnamese Food Dataset"
 Cohesion: 0.50
 Nodes (4): 16 nhóm món ăn ưu tiên, Nguồn dữ liệu dinh dưỡng tham chiếu, Quy tắc chống rò rỉ dữ liệu & quyền riêng tư, Vietnamese Food Dataset
 
+### Community 130 - "Session 020 — CaloLens v1.4"
+Cohesion: 0.50
+Nodes (3): Kiểm thử, Nâng cấp chính, Session 020 — CaloLens v1.4
+
 ### Community 131 - "Phase-01.md"
-Cohesion: 0.08
-Nodes (22): Deployment Architecture, Kiểm soát chi phí AI & hạ tầng, Môi trường, Các luồng kiến trúc cốt lõi, System Architecture, Sơ đồ tổng thể, 6 bước triển khai, Bằng chứng kiểm thử (+14 more)
+Cohesion: 0.12
+Nodes (15): Deployment Architecture, Kiểm soát chi phí AI & hạ tầng, Môi trường, Chạy backend local (không cần Docker), Chạy bằng Docker Compose (sau khi mở Docker Desktop), Deployment Guide, Nguyên tắc triển khai Production (Phase 12), 1. Flutter SDK (cần cho Phase 02+) (+7 more)
 
 ### Community 132 - "main.dart"
 Cohesion: 0.33
@@ -596,9 +604,13 @@ Nodes (3): build, CaloLensApp, main
 Cohesion: 0.29
 Nodes (6): Kiểm thử & xác minh, Kết quả thực đo Depth Anything V2 Small (CPU, `ai/.venv`), Lưu ý trung thực, Mục tiêu phiên, Nâng cấp UI/API CaloLens v6, Session 012 — CaloLens v6 (Depth Anything V2 + Vercel Live WebP + Real Photo Upload E2E)
 
-### Community 135 - "Session 019 — CaloLens v1.3 & Android APK / AAB"
-Cohesion: 0.33
-Nodes (5): Build & Phát hành Android APK + AAB THẬT, Hạn chế trung thực (CH Play), Kiểm thử, Session 019 — CaloLens v1.3 & Android APK / AAB, Tính năng mới trong CaloLens v1.3
+### Community 134 - "AI Architecture (Hybrid Computer Vision + Multimodal AI)"
+Cohesion: 0.67
+Nodes (3): AI Architecture (Hybrid Computer Vision + Multimodal AI), Chiến lược MVP vs Nghiên cứu, Pipeline suy luận tổng thể
+
+### Community 135 - "Backend Architecture (FastAPI)"
+Cohesion: 0.67
+Nodes (3): Backend Architecture (FastAPI), Phân tầng mô-đun, Quản lý lỗi & khả năng quan sát
 
 ### Community 136 - "DepthSummary"
 Cohesion: 0.19
@@ -607,6 +619,10 @@ Nodes (6): summarize_depth_region(), DepthSummary, estimate_volume_from_mask_dep
 ### Community 139 - "Session 017 — CaloLens v1.1"
 Cohesion: 0.40
 Nodes (4): Hạn chế báo cáo trung thực, Kiểm thử, Nâng cấp chính (bổ sung vào tab `Thống kê` `#tab-stats`), Session 017 — CaloLens v1.1
+
+### Community 140 - "DetectedFoodInstance"
+Cohesion: 0.16
+Nodes (6): DetectedFoodInstance, attach_mask_ref(), SAMMaskRefiner, Chỉ số đánh giá, Food Segmentation, Hướng tiếp cận
 
 ### Community 142 - "CaloLens Android APK & Google Play (CH Play) Guide"
 Cohesion: 0.40
@@ -632,41 +648,25 @@ Nodes (4): 7 lỗi nghiêm trọng đã phát hiện và sửa triệt để, C�
 Cohesion: 0.17
 Nodes (7): delete_account(), export_account_data(), get_current_profile(), GuestMigrationRequest, migrate_guest_meals(), ProfileUpdateRequest, update_current_profile()
 
-### Community 148 - "Food Segmentation"
-Cohesion: 0.67
-Nodes (3): Chỉ số đánh giá, Food Segmentation, Hướng tiếp cận
-
-### Community 151 - "Session 014 — CaloLens v8"
-Cohesion: 0.50
-Nodes (3): Kiểm thử, Nâng cấp đã triển khai & xác minh live, Session 014 — CaloLens v8
-
-### Community 154 - "reset_store_for_tests"
-Cohesion: 0.14
-Nodes (10): reset_store_for_tests(), _setup(), test_guest_migration_prevents_duplicates(), test_user_isolation_and_profile_lifecycle(), test_categories_endpoint_pagination_search_and_calculate_api(), _setup(), test_diacritic_insensitive_vietnamese_search_and_custom_food(), _StubVLMProvider (+2 more)
-
-### Community 155 - "._seed_foods_if_empty"
-Cohesion: 0.29
-Nodes (3): Các nâng cấp chính, Session 008 — Deep 134-Item Catalog Upgrade, Fruit Edible-Basis & Matcher Bugfix, Xác minh
-
 ## Knowledge Gaps
 - **313 isolated node(s):** `_barcodeInput`, `createState`, `dispose`, `_error`, `_loading` (+308 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1130 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1138 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **29 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `SQLiteStore` connect `SQLiteStore` to `typing`, `AuthenticatedUser`, `create_custom_food`, `FoodItemPrediction`, `RateLimitMiddleware`, `AuthenticatedUser`, `Current-Progress.md`, `nutrition_calculator.py`, `feedback.py`, `AppError`, `recipes.py`, `v1/auth.py`, `update_meal`, `get_daily_nutrition`, `reset_store_for_tests`, `._seed_foods_if_empty`?**
-  _High betweenness centrality (0.040) - this node is a cross-community bridge._
+- **Why does `SQLiteStore` connect `SQLiteStore` to `AppError`, `AuthenticatedUser`, `create_custom_food`, `create_app`, `RateLimitMiddleware`, `Current-Progress.md`, `feedback.py`, `v1/analysis.py`, `v1/nutrition.py`, `delete_scan`, `verify_food`, `v1/auth.py`, `update_meal`, `delete_recipe`, `json`, `get_daily_nutrition`, `confirm_scan`, `._seed_foods_if_empty`?**
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **Are the 51 inferred relationships involving `SQLiteStore` (e.g. with `admin_list_audit_logs()` and `admin_list_feedback()`) actually correct?**
   _`SQLiteStore` has 51 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `_barcodeInput`, `createState`, `dispose` to the rest of the system?**
   _313 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `typing` be split into smaller, more focused modules?**
-  _Cohesion score 0.09071117561683599 - nodes in this community are weakly interconnected._
-- **Why does `FoodRecognitionProvider` connect `AuthenticatedUser` to `typing`, `hybrid_router.py`, `Current-Progress.md`, `AI Pipeline & Nutrition Rules`, `Model-Evaluation.md`, `test_audit_fixes.py`, `test_scans_portion_clarify.py`, `_RecordingMultiAngleProvider`, `FoodAnalysisResponse`, `test_vlm_pipeline_upgrade.py`, `image_quality.py`, `reset_store_for_tests`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+- **Should `AppError` be split into smaller, more focused modules?**
+  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
+- **Why does `FoodRecognitionProvider` connect `FoodRecognitionProvider` to `hybrid_router.py`, `FoodItemPrediction`, `ClarificationEngine`, `Current-Progress.md`, `v1/analysis.py`, `Model-Evaluation.md`, `_RecordingMultiAngleProvider`, `test_scans_portion_clarify.py`, `test_vlm_pipeline_upgrade.py`, `HuggingFaceLocalProvider`, `image_quality.py`?**
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **Are the 11 inferred relationships involving `FoodAnalysisResponse` (e.g. with `HuggingFaceInferenceProvider` and `HuggingFaceLocalProvider`) actually correct?**
   _`FoodAnalysisResponse` has 11 INFERRED edges - model-reasoned connections that need verification._
 - **Should `SQLiteStore` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1404040404040404 - nodes in this community are weakly interconnected._

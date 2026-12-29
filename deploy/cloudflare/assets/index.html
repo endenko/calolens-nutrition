@@ -61,7 +61,7 @@
   .status-bar { display: none; height: 34px; padding: 8px 24px 0; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 700; flex-shrink: 0; position: relative; background: var(--bg); }
   .island { width: 94px; height: 22px; background: #101A15; border-radius: 999px; position: absolute; left: 50%; transform: translateX(-50%); top: 7px; }
 
-  .screen-wrap { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 10px 16px calc(98px + var(--safe-b)); scroll-behavior: smooth; }
+  .screen-wrap { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 10px 16px calc(122px + var(--safe-b)); scroll-behavior: smooth; }
   .screen-wrap::-webkit-scrollbar { width: 0; height: 0; }
   .screen { display: none; animation: fadeIn .18s ease; }
   .screen.active { display: block; }
@@ -370,7 +370,7 @@
 <body>
 <div class="stage">
   <div class="stage-bar">
-    <span><strong>CaloLens v2.1</strong> · AI ONNX q4 (57 MB) · Camera &amp; Barcode fix · Network-first SW · 170 món</span>
+    <span><strong>CaloLens v2.2</strong> · AI ONNX q4 · Lịch sử quét AI · Chia sẻ ngày · 170 món</span>
     <button class="stage-btn" id="btn-fullscreen" type="button">Toàn màn hình</button>
     <button class="stage-btn" id="btn-theme-top" type="button">Dark / Light</button>
   </div>
@@ -383,7 +383,7 @@
       <!-- TAB 1: HOME -->
       <section class="screen active" id="tab-home">
         <div class="app-top">
-          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.1</span></div>
+          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.2</span></div>
           <div style="display:flex;gap:8px">
             <button class="icon-btn" id="btn-theme" type="button" title="Đổi giao diện">🌓</button>
             <button class="icon-btn" id="btn-bell" type="button" title="Trạng thái AI & Thông báo">🔔<span class="dot"></span></button>
@@ -475,7 +475,10 @@
 
       <!-- TAB 2: DIARY -->
       <section class="screen" id="tab-diary">
-        <h1 class="greet" style="font-size:24px;margin-bottom:10px">Nhật ký</h1>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px">
+          <h1 class="greet" style="font-size:24px;margin:0">Nhật ký</h1>
+          <button class="stage-btn" id="btn-share-today" type="button" style="white-space:nowrap">📋 Chia sẻ hôm nay</button>
+        </div>
         <div class="week-strip" id="diary-week"></div>
         <div class="date-nav">
           <button class="icon-btn" id="d-prev" type="button" style="width:34px;height:34px">‹</button>
@@ -528,7 +531,7 @@
         <!-- CAMERA VIEWFINDER (MOCKUP 2) -->
         <div id="scan-pane-camera">
           <div class="honest-note">
-            <strong>AI nhận diện thật trên máy (v2.1 · q4 ~57 MB):</strong> Chụp/chọn ảnh → nhấn <strong>🤖 Nhận diện món ăn thật</strong> (chạy trực tiếp <code>swin-finetuned-food101-ONNX</code> bản <code>q4</code> nhanh hơn ~4× so với q8). <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
+            <strong>AI nhận diện thật trên máy (v2.2 · q4 ~57 MB):</strong> Chụp/chọn ảnh → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong> (chạy trực tiếp <code>swin-finetuned-food101-ONNX</code> bản <code>q4</code> nhanh hơn ~4× so với q8). <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
           </div>
           <div class="cam-shell">
             <div class="cam-top-bar">
@@ -583,9 +586,10 @@
             <label class="stage-btn" style="flex-shrink:0;display:inline-flex;align-items:center">Thêm<input id="angle-input" type="file" accept="image/*" hidden /></label>
           </div>
 
-          <button class="lime-btn" style="width:100%;padding:12px;font-size:13px" onclick="setScanMode('demo')" type="button">
+          <button class="lime-btn" style="width:100%;padding:12px;font-size:13px;margin-bottom:10px" onclick="setScanMode('demo')" type="button">
             Xem kết quả quét (10 ảnh món Việt thật + ghim phân vùng)
           </button>
+          <div id="ai-history-box" style="margin-top:4px"></div>
         </div>
 
         <!-- INTERACTIVE SAMPLE SCAN WITH REAL WEBP PHOTOS + SEGMENTATION HIGHLIGHT -->
@@ -1271,6 +1275,7 @@ const defaultState = () => ({
   prefs: [],
   favorites: [],
   recent: [],
+  aiScanHistory: [],
   combos: [],
   logs: {},
   water: {},
@@ -1290,6 +1295,7 @@ function loadState() {
       ...raw,
       macros: { ...defaultState().macros, ...(raw.macros || {}) },
       prefs: Array.isArray(raw.prefs) ? raw.prefs : [],
+      aiScanHistory: Array.isArray(raw.aiScanHistory) ? raw.aiScanHistory.slice(0, 8) : [],
       combos: Array.isArray(raw.combos) ? raw.combos : [],
       weights: raw.weights && typeof raw.weights === "object" ? raw.weights : {},
     };
@@ -1520,7 +1526,7 @@ function processImageFile(file) {
       let serverCls = "";
       const aiControlsHtml = `
         <div style="margin-top:8px;display:flex;gap:6px">
-          <button class="primary-btn" id="btn-run-real-ai" type="button" style="flex:1;min-height:42px;border-radius:12px;font-size:12.5px">🤖 Nhận diện món ăn thật (ONNX q4)</button>
+          <button class="primary-btn" id="btn-run-real-ai" type="button" style="flex:1;min-height:42px;border-radius:12px;font-size:12.5px;white-space:nowrap;padding:0 10px">🤖 Nhận diện AI (ONNX q4)</button>
           <button class="stage-btn" id="btn-qc-search" type="button" style="min-height:42px;border-radius:12px;font-size:12px;white-space:nowrap">🔎 170 món</button>
         </div>
         <div id="ondevice-ai-out" style="margin-top:7px"></div>
@@ -1687,42 +1693,100 @@ function updateOnlineBanner() {
 window.addEventListener("online", updateOnlineBanner);
 window.addEventListener("offline", updateOnlineBanner);
 
-// v2.1: REAL On-Device Food Recognition (Hugging Face Transformers.js v3 + Food-101 ONNX q4 ~57.6 MB)
+// v2.2: REAL On-Device Food Recognition (Hugging Face Transformers.js v3 + Food-101 ONNX q4 ~57.6 MB)
 // Every non-null food_id below is verified against backend/app/data/vietnamese_foods_seed.json (170 foods).
 const FOOD101_TO_VI = {
   pho: ["vn_pho_bo", "Phở bò"],
   spring_rolls: ["vn_goi_cuon", "Gỏi cuốn"],
   ramen: ["vn_mi_quang", "Mì nước / Mì Quảng (gần giống)"],
+  pad_thai: ["vn_mi_xao", "Mì xào (gần giống)"],
+  spaghetti_bolognese: ["vn_mi_xao", "Mì xào / Spaghetti (gần giống)"],
+  spaghetti_carbonara: ["vn_mi_xao", "Mì xào / Spaghetti (gần giống)"],
   fried_rice: ["vn_com_chien_duong_chau", "Cơm chiên Dương Châu"],
+  risotto: ["vn_com_chien", "Cơm nấu kiểu risotto (gần giống)"],
+  paella: ["vn_com_chien_duong_chau", "Cơm hải sản (gần giống)"],
   dumplings: ["vn_banh_bao", "Bánh bao / Há cảo"],
   gyoza: ["vn_banh_bao", "Bánh xếp / Há cảo"],
+  takoyaki: ["vn_ca_vien_chien", "Viên chiên (gần giống)"],
+  samosa: ["vn_cha_gio", "Chả giò / Bánh chiên (gần giống)"],
   omelette: ["vn_trung_chien", "Trứng chiên"],
+  deviled_eggs: ["vn_trung_luoc", "Trứng luộc"],
+  eggs_benedict: ["vn_trung_luoc", "Trứng chần (gần giống)"],
   steak: ["vn_thit_bo_xao", "Thịt bò"],
   filet_mignon: ["vn_thit_bo_xao", "Thịt bò"],
   prime_rib: ["vn_thit_bo_xao", "Thịt bò"],
+  beef_tartare: ["vn_thit_bo_xao", "Thịt bò (gần giống)"],
   pork_chop: ["vn_suon_nuong", "Sườn nướng"],
+  baby_back_ribs: ["vn_suon_nuong", "Sườn nướng"],
   grilled_salmon: ["vn_ca_hap", "Cá (gần giống)"],
+  fish_and_chips: ["vn_ca_vien_chien", "Cá chiên (gần giống)"],
   french_fries: ["vn_khoai_tay_chien", "Khoai tây chiên"],
   pizza: ["vn_pizza", "Pizza"],
   hamburger: ["vn_hamburger_bo", "Hamburger bò"],
-  hot_dog: [null, "Xúc xích (chưa có trong 170 món)"],
-  donuts: [null, "Bánh donut (chưa có trong 170 món)"],
-  ice_cream: [null, "Kem (chưa có trong 170 món)"],
   chicken_wings: ["vn_ga_nuong", "Gà nướng"],
-  sushi: [null, "Sushi / Cơm cuộn (chưa có trong 170 món)"],
+  chicken_curry: ["vn_chao_ga", "Món gà / Cà ri (gần giống)"],
+  fried_calamari: ["vn_muc_luoc", "Mực (gần giống)"],
+  peking_duck: ["vn_thit_vit", "Thịt vịt"],
+  bibimbap: ["vn_com_tam_suon_trung", "Cơm thập cẩm (gần giống)"],
   seaweed_salad: ["vn_rau_song", "Rau / Salad"],
   caesar_salad: ["vn_rau_song", "Salad rau"],
   greek_salad: ["vn_rau_song", "Salad rau"],
+  caprese_salad: ["vn_ca_chua", "Salad cà chua"],
+  beet_salad: ["vn_rau_song", "Salad rau"],
   edamame: ["vn_dau_phong_rang", "Đậu / hạt (gần giống)"],
   hot_and_sour_soup: ["vn_canh_chua_ca", "Canh chua"],
   miso_soup: ["vn_canh_chua_ca", "Canh / Súp"],
-  bibimbap: ["vn_com_tam_suon_trung", "Cơm thập cẩm (gần giống)"],
-  peking_duck: ["vn_thit_vit", "Thịt vịt"],
-  fried_calamari: ["vn_muc_luoc", "Mực (gần giống)"],
+  clam_chowder: ["vn_canh_chua_ca", "Súp hải sản (gần giống)"],
   grilled_cheese_sandwich: ["vn_banh_mi_thit", "Bánh mì kẹp"],
   club_sandwich: ["vn_banh_mi_thit", "Bánh mì thịt"],
   pulled_pork_sandwich: ["vn_banh_mi_thit", "Bánh mì thịt"],
+  hot_dog: [null, "Xúc xích (chưa có trong 170 món)"],
+  donuts: [null, "Bánh donut (chưa có trong 170 món)"],
+  ice_cream: [null, "Kem (chưa có trong 170 món)"],
+  sushi: [null, "Sushi / Cơm cuộn (chưa có trong 170 món)"],
+  sashimi: [null, "Sashimi (chưa có trong 170 món)"],
+  tiramisu: [null, "Tiramisu (chưa có trong 170 món)"],
+  cheesecake: [null, "Bánh phô mai (chưa có trong 170 món)"],
+  chocolate_cake: [null, "Bánh sô cô la (chưa có trong 170 món)"],
+  cup_cakes: [null, "Bánh cupcake (chưa có trong 170 món)"],
+  macarons: [null, "Bánh macaron (chưa có trong 170 món)"],
+  waffles: [null, "Bánh waffle (chưa có trong 170 món)"],
+  pancakes: [null, "Bánh pancake (chưa có trong 170 món)"],
+  tacos: [null, "Tacos (chưa có trong 170 món)"],
 };
+function saveAiScanHistory(entry) {
+  state.aiScanHistory = [entry, ...(state.aiScanHistory || [])].slice(0, 8);
+  saveState();
+  renderAiScanHistory();
+}
+function renderAiScanHistory() {
+  const box = document.getElementById("ai-history-box");
+  if (!box) return;
+  const rows = state.aiScanHistory || [];
+  if (!rows.length) { box.innerHTML = ""; return; }
+  box.innerHTML = `
+    <div class="card" style="padding:11px 12px;margin-top:4px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+        <strong style="font-size:12px">🕘 Lịch sử quét AI gần đây (${rows.length})</strong>
+        <button class="stage-btn" id="btn-clear-ai-hist" type="button" style="min-height:26px;padding:2px 8px;font-size:10.5px">Xóa</button>
+      </div>
+      ${rows.map((r) => {
+        const f = r.food_id ? allFoods.find((x) => x.food_id === r.food_id) : null;
+        return `<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:5px 0;border-top:1px solid var(--border)">
+          <div style="min-width:0">
+            <strong style="font-size:12px">${esc(r.name_vi || r.label)}</strong>
+            <div style="font-size:10px;color:var(--muted)"><code>${esc(r.label)}</code> · ${esc(r.pct)}% · ${esc(r.model || "q4")} · ${esc(r.time || "")}</div>
+          </div>
+          ${f ? `<button class="lime-btn" data-hist-add="${esc(f.food_id)}" type="button" style="padding:2px 8px;min-height:26px;font-size:10.5px;flex-shrink:0">Mở</button>` : ""}
+        </div>`;
+      }).join("")}
+    </div>`;
+  const clr = document.getElementById("btn-clear-ai-hist");
+  if (clr) clr.onclick = () => { state.aiScanHistory = []; saveState(); renderAiScanHistory(); toast("Đã xóa lịch sử quét AI"); };
+  box.querySelectorAll("[data-hist-add]").forEach((b) => {
+    b.onclick = () => { const f = allFoods.find((x) => x.food_id === b.dataset.histAdd); if (f) openAddSheet(f); };
+  });
+}
 let _tfClassifierPromise = null;
 let _aiRunToken = 0;
 function _resizeImgToDataUrl(imgEl, maxSide = 512) {
@@ -1845,6 +1909,19 @@ async function runOnDeviceFoodAI(imgEl) {
     out.querySelectorAll("[data-ai-search]").forEach((b) => {
       b.onclick = () => setScanMode("search");
     });
+    if (top1) {
+      const k1 = String(top1.label || "").toLowerCase().trim();
+      const m1 = Object.prototype.hasOwnProperty.call(FOOD101_TO_VI, k1) ? FOOD101_TO_VI[k1] : undefined;
+      const f1 = m1 ? (m1[0] ? allFoods.find((x) => x.food_id === m1[0]) : null) : searchFoodsOffline(k1.replace(/_/g, " "), 1)[0];
+      saveAiScanHistory({
+        label: k1,
+        name_vi: f1 ? f1.name_vi : (m1?.[1] || k1.replace(/_/g, " ")),
+        food_id: f1 ? f1.food_id : null,
+        pct: (Number(top1.score || 0) * 100).toFixed(1),
+        model: "q4",
+        time: new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" }),
+      });
+    }
   } catch (e) {
     _tfClassifierPromise = null;
     if (myToken !== _aiRunToken) return;
@@ -3077,7 +3154,7 @@ document.getElementById("btn-force-refresh").onclick = async () => {
     setTimeout(() => location.reload(), 600);
   } catch { location.reload(); }
 };
-document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.1", `
+document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.2", `
   <p><strong>1. 8 chế độ quét &amp; nhập món:</strong> Chụp ảnh QC cục bộ, 10 ảnh mẫu Việt thật, AI Lab (5 model Apache-2.0 + Depth V2), Trước/Sau, Quét mã vạch live, Công thức, Tìm 170 món, OCR nhãn song ngữ.</p>
   <p><strong>2. Thống kê &amp; Theo dõi dài hạn:</strong> Biểu đồ Tuần/Tháng/Năm, ngưỡng vi chất WHO (chỉ tính ngày có dữ liệu), biểu đồ xu hướng cân nặng &amp; BMI tham khảo phi y tế.</p>
   <p><strong>3. Trợ lý dinh dưỡng (dữ liệu thật):</strong> Trả lời trực tiếp từ nhật ký &amp; catalog 170 món, không bịa AI.</p>
@@ -4145,7 +4222,26 @@ async function boot() {
   renderDiscView();
   if (aiLabData) renderAiLab();
   renderAll();
+  renderAiScanHistory();
   updateOnlineBanner();
+  const shareTodayBtn = document.getElementById("btn-share-today");
+  if (shareTodayBtn) shareTodayBtn.onclick = async () => {
+    const t = dayTotals(selectedDate);
+    const items = state.logs[selectedDate] || [];
+    const lines = [
+      `CaloLens — Nhật ký ngày ${selectedDate}`,
+      `Tổng ước tính: ${Math.round(t.kcal).toLocaleString("vi-VN")} kcal (${t.count} món) · Nước: ${state.water[selectedDate] || 0} ml`,
+      `Đạm: ${t.p === null ? "—" : Math.round(t.p)} g · Carb: ${t.c === null ? "—" : Math.round(t.c)} g · Béo: ${t.f === null ? "—" : Math.round(t.f)} g · Xơ: ${t.fb === null ? "—" : Math.round(t.fb)} g`,
+      ...items.slice(0, 12).map((x) => `- ${x.name_vi} (${Math.round(x.edible_weight_g || 0)}g): ~${Math.round(x.nutrients?.calories_kcal || 0)} kcal`),
+      "(Số liệu chỉ mang tính ước tính theo dõi cá nhân, phi y tế.)",
+    ];
+    const txt = lines.join("\n");
+    try {
+      if (navigator.share) { await navigator.share({ title: `CaloLens ${selectedDate}`, text: txt }); toast("Đã mở chia sẻ!"); return; }
+    } catch {}
+    try { await navigator.clipboard.writeText(txt); toast("Đã sao chép tóm tắt ngày hôm nay!"); }
+    catch { toast("Không sao chép tự động được — hãy chọn văn bản thủ công."); }
+  };
   const qp = new URLSearchParams(location.search);
   const initTab = qp.get("tab");
   const initMode = qp.get("mode");
