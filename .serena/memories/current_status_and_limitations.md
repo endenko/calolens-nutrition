@@ -1,23 +1,19 @@
-# Current Status & Limitations (2026-12-29 — CaloLens v2.2.0)
+# Current Status & Limitations (2026-12-29 — CaloLens v2.3.0)
 
 ## Live Production & GitHub
-- **URL (Vercel, HTTPS):** `https://calolens-v6.vercel.app` (`version: 2.2.0`, `schema: 0.7.0`, `calolens-pwa-v22`, `170` foods / `16` categories, `10` real WebP photos + `10` Depth Anything V2 maps, `1,250,206 B` dist).
+- **URL (Vercel, HTTPS):** `https://calolens-v6.vercel.app` (`version: 2.3.0`, `calolens-pwa-v23`, `170` foods / `16` categories, `10` real WebP photos + `10` Depth Anything V2 maps, `1,253,844 B` dist).
 - **GitHub Source Repo (Public):** `https://github.com/endenko/calolens-nutrition` (`.github/workflows/` kept local unstaged due to missing `workflow` scope in `gh` token).
-- **Android TWA APK/AAB (GitHub Releases):** `https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0` (loads live `v2.2.0` UI).
+- **Android TWA APK/AAB (GitHub Releases):** `https://github.com/endenko/calolens-android-apk/releases/tag/v1.3.0` (loads live `v2.3.0` UI).
 
-## v2.2.0 Upgrades
-- Fixed `#btn-run-real-ai` single-line label (`🤖 Nhận diện AI (ONNX q4)`) and `.screen-wrap` bottom padding (`122px + var(--safe-b)`) so bottom button clears the floating camera FAB.
-- Added persisted local `aiScanHistory` (max 8 entries) with 1-tap `Mở` and `Xóa` on Camera tab.
-- Added `#btn-share-today` (`📋 Chia sẻ hôm nay`) in Diary using `navigator.share` / clipboard fallback.
-- Expanded `FOOD101_TO_VI` to `57` classes / `44` verified non-null seed IDs (`0` missing; honest `null` for unmatched Western/sweet dishes).
-- Refreshed `README.md` with v2.2.0 live links, verified ONNX q4 benchmarks, and architecture invariants.
+## v2.3.0 Deep Upgrades
+- Camera preview Rotate `90°`, Center Square Crop `1:1`, Restore Original (`_applyQcTransform()`) feeding directly into Pixel QC and on-device ONNX `q4`.
+- Official Vietnamese Circular 29/2023/TT-BYT OCR parser upgrade (`Chất bột đường`, `Đường tổng số`, `Chất xơ tổng số`, `Chất béo tổng số`) + **fixed real regex bug** where `đường` matched inside `bột đường` (negative lookbehind `(?<!bột\s)đường`) in both `backend/app/services/ocr_parser.py` and `deploy/vercel/build_vercel.py`.
+- Dark mode contrast fix (`#B45309` / `#7C5200` -> `var(--warn-text)`).
+- Keyboard `Escape` closes all modals/sheets; 45° angle photo clear button (`#angle-clear-btn`) + `reader.onerror`.
+- Added `backend/tests/test_v23_integrity.py` (6 regression & integrity tests).
 
 ## Verified Checks (2026-12-29)
-- `verify_cloudflare_preview.py`: `250/250` DOM IDs (`0` missing), `15/15` routes HTTP 200, `node --check` OK.
+- `verify_cloudflare_preview.py`: `254/254` DOM IDs (`0` missing), `15/15` routes HTTP 200, `node --check` OK.
 - `ruff check`: `All checks passed!`.
-- `pytest backend/tests -q` (`PYTHONPATH=.`): `83 passed, 1 warning in 15.14s`.
-- Graphify (`graphify-out/`): `2,318` nodes, `4,764` edges, `146` communities, `0` missing/dangling/collapsed edges.
-
-## Honest Known Limitations
-- On-device Food-101 (`q4`, 57.6 MB) only covers 101 international classes; configure `GEMINI_API_KEY` on Vercel for Vietnamese multi-dish VLM (`gemini-3.5-flash-lite`).
-- Native Flutter APK (~35 MB) cannot be built locally yet (no Flutter/Dart/Java/Android SDK, Docker stopped, `gh` token lacks `workflow` scope).
+- `pytest backend/tests -q` (`PYTHONPATH=.`): `89 passed, 1 warning`.
+- Graphify (`graphify-out/`): `2,330` nodes, `4,786` edges, `157` communities, `0` missing/dangling/collapsed edges.

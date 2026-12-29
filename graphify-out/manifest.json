@@ -288,9 +288,9 @@
     "semantic_hash": ""
   },
   ".serena/memories/current_status_and_limitations.md": {
-    "mtime": 1798527561.1406057,
-    "seen": 1798527935.3050084,
-    "ast_hash": "877e8b758454f0b576a7ffaed0d1842d",
+    "mtime": 1798527959.5573163,
+    "seen": 1798532624.1151755,
+    "ast_hash": "769be52ec9b31d7cdf7a7b5760788791",
     "semantic_hash": ""
   },
   ".serena/memories/memory_maintenance.md": {
@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/00-Home/Current-Progress.md": {
-    "mtime": 1798527561.2352037,
-    "seen": 1798527935.3063061,
-    "ast_hash": "67dc11e0a05fbc682c5daaef96931e25",
+    "mtime": 1798527959.2977235,
+    "seen": 1798532624.1166437,
+    "ast_hash": "b30ba2c7b8cb1c22637e149826421d88",
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/00-Home/Development-Dashboard.md": {
@@ -1212,9 +1212,9 @@
     "semantic_hash": ""
   },
   "backend/app/services/ocr_parser.py": {
-    "mtime": 1798309134.7721286,
-    "seen": 1798309163.415654,
-    "ast_hash": "1e1bd34d24442ccca0d9100b25b54b7d",
+    "mtime": 1798532596.2724829,
+    "seen": 1798532624.1073804,
+    "ast_hash": "463e4b1b416ca3e4c25f0083f9be8796",
     "semantic_hash": ""
   },
   "backend/app/services/personal_memory.py": {
@@ -1482,9 +1482,9 @@
     "semantic_hash": ""
   },
   "deploy/cloudflare/assets/index.html": {
-    "mtime": 1798527903.9355836,
-    "seen": 1798527935.3062034,
-    "ast_hash": "4012ac85b1a47b8ddf0c89b34ada86b1",
+    "mtime": 1798532574.5083952,
+    "seen": 1798532624.1165283,
+    "ast_hash": "d358f34262e4cb2d1638e4fd2a1a50b3",
     "semantic_hash": ""
   },
   "deploy/cloudflare/mobile_app.html": {
@@ -1578,9 +1578,9 @@
     "semantic_hash": ""
   },
   "deploy/vercel/build_vercel.py": {
-    "mtime": 1798527904.005381,
-    "seen": 1798527935.3032317,
-    "ast_hash": "9924bbb908869eb2e89dfef9f7728136",
+    "mtime": 1798532574.5899923,
+    "seen": 1798532624.1125546,
+    "ast_hash": "1cc68b99bca44587b8fa7cb8f90cf0a2",
     "semantic_hash": ""
   },
   "docs/CaloLens-Vault/10-Session-Logs/Session-012-Vercel-DepthV2-v6.md": {
@@ -1851,6 +1851,18 @@
     "mtime": 1798527561.1736798,
     "seen": 1798527935.3153698,
     "ast_hash": "707b3b7c2ec01ecf80571ab041762841",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_v23_integrity.py": {
+    "mtime": 1798532617.0041227,
+    "seen": 1798532624.1113467,
+    "ast_hash": "efa9f0f4dedba4dda089932f4765c7f0",
+    "semantic_hash": ""
+  },
+  "docs/CaloLens-Vault/10-Session-Logs/Session-027-Upgrade-v2.2-AIHistory-Share-UI.md": {
+    "mtime": 1798527959.1942973,
+    "seen": 1798532624.1256843,
+    "ast_hash": "8d92414a66f26b1a74690a51eb446727",
     "semantic_hash": ""
   }
 }

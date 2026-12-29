@@ -370,7 +370,7 @@
 <body>
 <div class="stage">
   <div class="stage-bar">
-    <span><strong>CaloLens v2.2</strong> · AI ONNX q4 · Lịch sử quét AI · Chia sẻ ngày · 170 món</span>
+    <span><strong>CaloLens v2.3</strong> · Xoay/cắt 1:1 · ONNX q4 · OCR TT-BYT · Dark mode fix · 170 món</span>
     <button class="stage-btn" id="btn-fullscreen" type="button">Toàn màn hình</button>
     <button class="stage-btn" id="btn-theme-top" type="button">Dark / Light</button>
   </div>
@@ -383,7 +383,7 @@
       <!-- TAB 1: HOME -->
       <section class="screen active" id="tab-home">
         <div class="app-top">
-          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.2</span></div>
+          <div class="brand-row"><img src="/icon.svg" alt="CaloLens" /><span>CaloLens</span><span class="verdict-ok" style="font-size:10px;padding:1px 6px">v2.3</span></div>
           <div style="display:flex;gap:8px">
             <button class="icon-btn" id="btn-theme" type="button" title="Đổi giao diện">🌓</button>
             <button class="icon-btn" id="btn-bell" type="button" title="Trạng thái AI & Thông báo">🔔<span class="dot"></span></button>
@@ -531,7 +531,7 @@
         <!-- CAMERA VIEWFINDER (MOCKUP 2) -->
         <div id="scan-pane-camera">
           <div class="honest-note">
-            <strong>AI nhận diện thật trên máy (v2.2 · q4 ~57 MB):</strong> Chụp/chọn ảnh → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong> (chạy trực tiếp <code>swin-finetuned-food101-ONNX</code> bản <code>q4</code> nhanh hơn ~4× so với q8). <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
+            <strong>AI nhận diện thật trên máy (v2.3 · q4 ~57 MB):</strong> Chụp/chọn ảnh → có thể <strong>↻ Xoay 90° / ✂ Cắt vuông 1:1</strong> để rõ món hơn → nhấn <strong>🤖 Nhận diện AI (ONNX q4)</strong>. <em>Lưu ý:</em> Food-101 gồm 101 món quốc tế; món Việt nhiều thành phần nên kiểm tra lại trong <strong>170 món</strong> hoặc gắn <code>GEMINI_API_KEY</code> trên server.
           </div>
           <div class="cam-shell">
             <div class="cam-top-bar">
@@ -583,7 +583,10 @@
                 <span style="font-size:11px;color:var(--muted)" id="angle-meta">Giúp ước lượng độ dày/khẩu phần khi bật VLM</span>
               </div>
             </div>
-            <label class="stage-btn" style="flex-shrink:0;display:inline-flex;align-items:center">Thêm<input id="angle-input" type="file" accept="image/*" hidden /></label>
+            <div style="display:flex;gap:5px;flex-shrink:0;align-items:center">
+              <button class="stage-btn" id="angle-clear-btn" type="button" style="display:none;padding:0 10px" title="Xóa ảnh góc nghiêng">✕</button>
+              <label class="stage-btn" style="flex-shrink:0;display:inline-flex;align-items:center">Thêm<input id="angle-input" type="file" accept="image/*" hidden /></label>
+            </div>
           </div>
 
           <button class="lime-btn" style="width:100%;padding:12px;font-size:13px;margin-bottom:10px" onclick="setScanMode('demo')" type="button">
@@ -1465,8 +1468,45 @@ async function bytesHeaderB64(file) {
   } catch { return null; }
 }
 
+let _qcOrigSrc = null;
+let _qcOrigFile = null;
+let _qcRotDeg = 0;
+let _qcSquareCrop = false;
+
+function _applyQcTransform() {
+  if (!_qcOrigSrc) return;
+  const imgEl = document.getElementById("qc-img");
+  if (!imgEl) return;
+  const base = new Image();
+  base.onload = () => {
+    const rot = ((_qcRotDeg % 360) + 360) % 360;
+    const swap = rot === 90 || rot === 270;
+    let sw = base.naturalWidth, sh = base.naturalHeight, sx = 0, sy = 0;
+    if (_qcSquareCrop) {
+      const side = Math.min(sw, sh);
+      sx = Math.round((sw - side) / 2);
+      sy = Math.round((sh - side) / 2);
+      sw = side; sh = side;
+    }
+    const maxS = 1024;
+    const sc = Math.min(1, maxS / Math.max(sw, sh));
+    const dw = Math.max(32, Math.round(sw * sc));
+    const dh = Math.max(32, Math.round(sh * sc));
+    const cv = document.createElement("canvas");
+    cv.width = swap ? dh : dw;
+    cv.height = swap ? dw : dh;
+    const ctx = cv.getContext("2d");
+    ctx.translate(cv.width / 2, cv.height / 2);
+    ctx.rotate((rot * Math.PI) / 180);
+    ctx.drawImage(base, sx, sy, sw, sh, -dw / 2, -dh / 2, dw, dh);
+    imgEl.src = cv.toDataURL("image/jpeg", 0.9);
+  };
+  base.src = _qcOrigSrc;
+}
+
 function resetCameraBox() {
   stopLiveCamera();
+  _qcOrigSrc = null; _qcOrigFile = null; _qcRotDeg = 0; _qcSquareCrop = false;
   const camBox = document.getElementById("cam-box");
   const prevImg = document.getElementById("qc-img");
   if (prevImg) { prevImg.onload = null; prevImg.onerror = null; prevImg.style.display = "none"; prevImg.removeAttribute("src"); }
@@ -1481,6 +1521,7 @@ function resetCameraBox() {
 function processImageFile(file) {
   if (!file) return;
   stopLiveCamera();
+  _qcOrigFile = file; _qcRotDeg = 0; _qcSquareCrop = false;
   const camBox = document.getElementById("cam-box");
   const ph = document.getElementById("cam-placeholder");
   const hintEl = camBox ? camBox.querySelector(".cam-hint") : null;
@@ -1493,6 +1534,7 @@ function processImageFile(file) {
     toast("Không đọc được file ảnh!");
   };
   reader.onload = () => {
+    _qcOrigSrc = reader.result;
     const imgEl = document.getElementById("qc-img");
     if (!imgEl) return;
     imgEl.style.display = "block";
@@ -1525,7 +1567,12 @@ function processImageFile(file) {
       let serverHtml = "";
       let serverCls = "";
       const aiControlsHtml = `
-        <div style="margin-top:8px;display:flex;gap:6px">
+        <div style="margin-top:8px;display:flex;gap:5px">
+          <button class="stage-btn" id="btn-qc-rot" type="button" style="flex:1;min-height:32px;font-size:11px">↻ Xoay 90°${_qcRotDeg ? ` (${_qcRotDeg}°)` : ""}</button>
+          <button class="stage-btn" id="btn-qc-crop" type="button" style="flex:1;min-height:32px;font-size:11px">${_qcSquareCrop ? "✓ Đã cắt 1:1" : "✂ Cắt vuông 1:1"}</button>
+          <button class="stage-btn" id="btn-qc-orig" type="button" style="min-height:32px;font-size:11px;padding:0 10px" ${_qcRotDeg || _qcSquareCrop ? "" : "disabled"}>↺ Gốc</button>
+        </div>
+        <div style="margin-top:7px;display:flex;gap:6px">
           <button class="primary-btn" id="btn-run-real-ai" type="button" style="flex:1;min-height:42px;border-radius:12px;font-size:12.5px;white-space:nowrap;padding:0 10px">🤖 Nhận diện AI (ONNX q4)</button>
           <button class="stage-btn" id="btn-qc-search" type="button" style="min-height:42px;border-radius:12px;font-size:12px;white-space:nowrap">🔎 170 món</button>
         </div>
@@ -1580,6 +1627,12 @@ function processImageFile(file) {
       if (goSearch) goSearch.onclick = () => setScanMode("search");
       const runAiBtn = document.getElementById("btn-run-real-ai");
       if (runAiBtn) runAiBtn.onclick = () => runOnDeviceFoodAI(imgEl);
+      const rotBtn = document.getElementById("btn-qc-rot");
+      if (rotBtn) rotBtn.onclick = () => { _qcRotDeg = (_qcRotDeg + 90) % 360; _applyQcTransform(); };
+      const cropBtn = document.getElementById("btn-qc-crop");
+      if (cropBtn) cropBtn.onclick = () => { _qcSquareCrop = !_qcSquareCrop; _applyQcTransform(); };
+      const origBtn = document.getElementById("btn-qc-orig");
+      if (origBtn) origBtn.onclick = () => { _qcRotDeg = 0; _qcSquareCrop = false; _applyQcTransform(); };
       toast("Đã kiểm tra ảnh! Nhấn 🤖 để nhận diện món ăn.");
     };
     imgEl.src = reader.result;
@@ -1888,8 +1941,8 @@ async function runOnDeviceFoodAI(imgEl) {
     const top1 = preds[0];
     const lowConf = !top1 || top1.score < 0.35;
     out.innerHTML =
-      `<div style="font-size:10.5px;color:var(--muted);margin-bottom:4px"><strong>Model thật:</strong> <code>swin-finetuned-food101-ONNX (q4)</code> · ${ms} ms · ${lowConf ? '<span style="color:#B45309;font-weight:700">⚠ Độ tin cậy thấp (OOD?)</span>' : "OK"}</div>` +
-      (lowConf ? `<div style="font-size:11px;color:#7C5200;margin-bottom:4px">Ảnh có thể là món Việt ngoài 101 lớp Food-101 hoặc không rõ món — vui lòng xác nhận hoặc chọn thủ công trong 170 món.</div>` : "") +
+      `<div style="font-size:10.5px;color:var(--muted);margin-bottom:4px"><strong>Model thật:</strong> <code>swin-finetuned-food101-ONNX (q4)</code> · ${ms} ms · ${lowConf ? '<span style="color:var(--warn-text);font-weight:700">⚠ Độ tin cậy thấp (OOD?)</span>' : "OK"}</div>` +
+      (lowConf ? `<div style="font-size:11px;color:var(--warn-text);margin-bottom:4px">Ảnh có thể là món Việt ngoài 101 lớp Food-101 hoặc không rõ món — vui lòng xác nhận hoặc chọn thủ công trong 170 món.</div>` : "") +
       preds.map((p) => {
         const key = String(p.label || "").toLowerCase().trim();
         const mapped = Object.prototype.hasOwnProperty.call(FOOD101_TO_VI, key) ? FOOD101_TO_VI[key] : undefined;
@@ -1962,14 +2015,32 @@ document.getElementById("angle-input").onchange = (e) => {
   const file = e.target.files?.[0];
   if (!file) return;
   const r = new FileReader();
+  r.onerror = () => toast("Không đọc được ảnh góc nghiêng!");
   r.onload = () => {
     document.getElementById("angle-thumb").innerHTML = `<img src="${r.result}" alt="Góc nghiêng" style="width:100%;height:100%;object-fit:cover;border-radius:10px" />`;
     document.getElementById("angle-meta").textContent = `${file.name} (${Math.round(file.size / 1024)} KB) — sẵn sàng khi bật VLM`;
+    const clr = document.getElementById("angle-clear-btn");
+    if (clr) clr.style.display = "inline-flex";
     toast("Đã thêm ảnh góc nghiêng 45°");
   };
   r.readAsDataURL(file);
   e.target.value = "";
 };
+const _angleClr = document.getElementById("angle-clear-btn");
+if (_angleClr) _angleClr.onclick = () => {
+  document.getElementById("angle-thumb").textContent = "📐";
+  document.getElementById("angle-meta").textContent = "Giúp ước lượng độ dày/khẩu phần khi bật VLM";
+  _angleClr.style.display = "none";
+  toast("Đã xóa ảnh góc nghiêng");
+};
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    ["sheet-bg", "onb-bg", "info-bg"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove("open");
+    });
+  }
+});
 
 function dayTotals(iso) {
   const items = state.logs[iso] || [];
@@ -2441,7 +2512,7 @@ function renderDiscView() {
       <div style="font-size:12px;color:var(--muted);margin-bottom:8px">${esc(s.note)}</div>
       <div style="font-size:12px;background:var(--bg);border-radius:12px;padding:8px 10px;margin-bottom:8px" class="num">
         Món gộp (${s.composite.total_g}g): <strong>${compKcal} kcal</strong> · Thành phần: <strong>${partsKcal} kcal</strong>
-        ${extraKcal ? ` · Đồ uống: <strong>+${extraKcal} kcal</strong>` : ""} · Chênh: <strong style="color:${Math.abs(deltaPct || 0) >= 10 ? "#B45309" : "var(--primary)"}">${sign}${delta} (${sign}${deltaPct}%)</strong>
+        ${extraKcal ? ` · Đồ uống: <strong>+${extraKcal} kcal</strong>` : ""} · Chênh: <strong style="color:${Math.abs(deltaPct || 0) >= 10 ? "var(--warn-text)" : "var(--primary)"}">${sign}${delta} (${sign}${deltaPct}%)</strong>
       </div>
       ${clarifyHtml ? `<div class="clarify-box"><div class="assistant-title" style="font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px">Câu hỏi bổ sung (tính lại tức thì)</div>${clarifyHtml}</div>` : ""}
       <div style="font-size:12.5px;font-weight:800;margin:10px 0 2px">Chỉnh khẩu phần</div>
@@ -3154,7 +3225,7 @@ document.getElementById("btn-force-refresh").onclick = async () => {
     setTimeout(() => location.reload(), 600);
   } catch { location.reload(); }
 };
-document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.2", `
+document.getElementById("btn-open-guide").onclick = () => openInfo("Hướng dẫn CaloLens v2.3", `
   <p><strong>1. 8 chế độ quét &amp; nhập món:</strong> Chụp ảnh QC cục bộ, 10 ảnh mẫu Việt thật, AI Lab (5 model Apache-2.0 + Depth V2), Trước/Sau, Quét mã vạch live, Công thức, Tìm 170 món, OCR nhãn song ngữ.</p>
   <p><strong>2. Thống kê &amp; Theo dõi dài hạn:</strong> Biểu đồ Tuần/Tháng/Năm, ngưỡng vi chất WHO (chỉ tính ngày có dữ liệu), biểu đồ xu hướng cân nặng &amp; BMI tham khảo phi y tế.</p>
   <p><strong>3. Trợ lý dinh dưỡng (dữ liệu thật):</strong> Trả lời trực tiếp từ nhật ký &amp; catalog 170 món, không bịa AI.</p>

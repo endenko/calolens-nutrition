@@ -25,6 +25,10 @@ verification_status: verified
 # Current Progress
 
 - **Trạng thái tổng thể:** Đã triển khai toàn bộ mã nguồn từ [[Phase-01]] → [[Phase-12]] theo yêu cầu người dùng.
+- **Xác minh thực tế ngày `2026-12-29` (CaloLens v2.3.0 — Xoay/Cắt 1:1, Fix OCR TT-BYT `bột đường`, Dark Mode, 89 Tests):**
+  - **Live Vercel Production v2.3.0:** `https://calolens-v6.vercel.app` (`version: 2.3.0`, `calolens-pwa-v23`, **`170 món / 16 nhóm`**, thêm `↻ Xoay 90° / ✂ Cắt vuông 1:1 / ↺ Gốc`, sửa lỗi thật `sugar_g` bắt nhầm `bột đường` trong OCR TT-BYT cả Python & JS, sửa màu Dark Mode `var(--warn-text)`, `Escape` đóng modal, xóa ảnh 45°, thêm `test_v23_integrity.py`).
+  - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).
+  - **Kiểm thử:** `verify_cloudflare_preview.py` **`254/254` DOM IDs**, `ruff` `All checks passed!`, `pytest` **`89 passed`**, Graphify **`2,330` nodes / `4,786` edges**. Chi tiết: [[Session-028-DeepUpgrade-v2.3-RotateCrop-OCR-TTBYT]].
 - **Xác minh thực tế ngày `2026-12-29` (CaloLens v2.2.0 — UI Polish, AI Scan History, Daily Share, 57 Food-101 Mappings, GitHub Push):**
   - **Live Vercel Production v2.2.0:** `https://calolens-v6.vercel.app` (`version: 2.2.0`, `calolens-pwa-v22`, **`170 món / 16 nhóm`**, nút 1 dòng `🤖 Nhận diện AI (ONNX q4)`, tăng padding đáy chống che bởi FAB, thêm **Lịch sử quét AI gần đây** lưu cục bộ 8 mục, nút **Chia sẻ hôm nay** trên Nhật ký, mở rộng `FOOD101_TO_VI` lên **`57` lớp / `44` ID hợp lệ (`0` thiếu)**, cập nhật `README.md`).
   - **GitHub Repository:** `https://github.com/endenko/calolens-nutrition` (nhánh `main`).

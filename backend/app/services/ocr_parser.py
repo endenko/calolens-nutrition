@@ -70,23 +70,28 @@ def parse_nutrition_label_text(
             warnings.append("Giá trị kcal và kJ trên nhãn không nhất quán — vui lòng kiểm tra lại.")
 
     protein_g = _extract_decimal(
-        r"(?:protein|đạm|chất\s*đạm)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
+        r"(?:protein|chất\s*đạm|đạm)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
     )
     carbs_g = _extract_decimal(
-        r"(?:total\s*carbohydrates?|carbohydrates?|carbs?|tinh\s*bột|glucid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
+        r"(?:total\s*carbohydrates?|tổng\s*carbohydrate|carbohydrates?|carbs?|chất\s*bột\s*đường|tinh\s*bột|glucid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
         raw_text,
     )
     fat_g = _extract_decimal(
-        r"(?:total\s*fat|fat|chất\s*béo|lipid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
+        r"(?:total\s*fat|fat|chất\s*béo(?:\s*tổng\s*số)?|lipid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
+        raw_text,
     )
     sat_fat_g = _extract_decimal(
-        r"(?:saturated\s*fat|béo\s*bão\s*hòa)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
+        r"(?:saturated\s*fat|(?:chất\s*)?béo\s*bão\s*hòa)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
+        raw_text,
     )
     fiber_g = _extract_decimal(
-        r"(?:dietary\s*fiber|fiber|chất\s*xơ)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
+        r"(?:dietary\s*fiber|fiber|chất\s*xơ(?:\s*tổng\s*số)?)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
+        raw_text,
     )
     sugar_g = _extract_decimal(
-        r"(?:total\s*sugars?|sugars?|đường)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g", raw_text
+        r"(?:total\s*sugars?|sugars?|(?<!bột\s)đường(?:\s*tổng\s*số)?)"
+        r"[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g",
+        raw_text,
     )
     sodium_mg = _extract_decimal(r"(?:sodium|natri)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*mg", raw_text)
 

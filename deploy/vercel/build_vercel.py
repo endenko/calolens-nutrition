@@ -114,7 +114,7 @@ PRIVACY_HTML = r"""<!DOCTYPE html>
 <body>
 <div class="wrap">
   <h1>Chính sách quyền riêng tư — CaloLens</h1>
-  <div class="meta">Cập nhật lần cuối: 2026-12-29 · Phiên bản ứng dụng: v2.2.0 · Package Android: <code>com.calolens.app</code></div>
+  <div class="meta">Cập nhật lần cuối: 2026-12-29 · Phiên bản ứng dụng: v2.3.0 · Package Android: <code>com.calolens.app</code></div>
   <div class="box"><strong>Tóm tắt nhanh:</strong> CaloLens ưu tiên lưu trữ ngoại tuyến (Offline-first). Toàn bộ nhật ký ăn uống, cân nặng, nước uống và tùy chọn cá nhân hiện được lưu <strong>cục bộ trên thiết bị của bạn</strong> (<code>localStorage</code>). Ứng dụng không bán dữ liệu, không gắn quảng cáo và không theo dõi hành vi bên thứ ba.</div>
 
   <h2>1. Dữ liệu chúng tôi xử lý</h2>
@@ -143,7 +143,7 @@ PRIVACY_HTML = r"""<!DOCTYPE html>
 </html>
 """
 
-SW_JS = r"""const CACHE = "calolens-pwa-v22";
+SW_JS = r"""const CACHE = "calolens-pwa-v23";
 const SHELL = [
   "/", "/privacy", "/manifest.webmanifest", "/icon.svg",
   "/icon-192.png", "/icon-512.png", "/icon-512-maskable.png",
@@ -860,7 +860,7 @@ export default async function handler(req, res) {
     return sendJson(res, {
       status: "ok",
       service: "CaloLens v2.0 (On-Device ONNX AI + Network-First SW + ZXing Barcode + Gemini Hook)",
-      version: "2.2.0",
+      version: "2.3.0",
       environment: "vercel-production",
       seed_schema_version: SCHEMA_VERSION,
       foods_total: FOODS.length,
@@ -1065,10 +1065,10 @@ export default async function handler(req, res) {
         if (Math.abs(kj - expKj) > Math.max(25, expKj * 0.15)) warnings.push("Giá trị kcal và kJ trên nhãn không nhất quán — vui lòng kiểm tra lại.");
       }
       const proteinG = ext(/(?:protein|chất\s*đạm|đạm)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
-      const carbsG = ext(/(?:total\s*carbohydrates?|carbohydrates?|carbs?|tinh\s*bột|glucid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
-      const fatG = ext(/(?:total\s*fat|fat|chất\s*béo|lipid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
-      const fiberG = ext(/(?:dietary\s*fiber|fiber|chất\s*xơ)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
-      const sugarG = ext(/(?:total\s*sugars?|sugars?|đường)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
+      const carbsG = ext(/(?:total\s*carbohydrates?|tổng\s*carbohydrate|carbohydrates?|carbs?|chất\s*bột\s*đường|tinh\s*bột|glucid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
+      const fatG = ext(/(?:total\s*fat|fat|chất\s*béo(?:\s*tổng\s*số)?|lipid)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
+      const fiberG = ext(/(?:dietary\s*fiber|fiber|chất\s*xơ(?:\s*tổng\s*số)?)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
+      const sugarG = ext(/(?:total\s*sugars?|sugars?|(?<!bột\s)đường(?:\s*tổng\s*số)?)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
       let sodiumMg = ext(/(?:sodium|natri)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*mg/i);
       if (sodiumMg === null) {
         const saltG = ext(/(?:salt|muối)[:\s]*([0-9]+(?:[.,][0-9]+)?)\s*g/i);
